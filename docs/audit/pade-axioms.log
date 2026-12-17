@@ -1,0 +1,31 @@
+Project: $FORMAL_CONJECTURES_DIR
+Source hashes:
+740eb3672861911ed76f6211cc0d4417d7372abdfd34d1ef34331302379c6072  ./proofs/PadeHeight.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Auditing declarations against the imported upstream type.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+'OMA.PadeHeight.clear_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.clear_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.nonzero_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.clear_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.growth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.pade_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.mono_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.aa_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.bb_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.bb_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.partC_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.partH_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.partI_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.five_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.five_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.five_root_height' depends on axioms: [propext, Classical.choice, Quot.sound]

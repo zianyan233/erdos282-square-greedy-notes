@@ -1,0 +1,330 @@
+Erdős 282 square-greedy research checks, Round 2
+Working directory .
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0] SymPy 1.14.0 PyMuPDF 2.2
+atg 104 pages. Arithmetic tensor geometry
+sim-adelic 162 pages. Simultaneous adelic comparison and arithmetic tensor geometry
+spec-height 207 pages. Absolute spectral height inequalities on the projective line
+External papers identified only. No verification of external ATG or Vojta results by this script.
+532b755b3da3966c6bcca40d8fc0ecbace19c87170c0ee0eb41456185f763a68  atg-ref/atg.pdf
+d400b721522aebdc2983d95606d46dbabc8948c830ad9e5718b8d01ff70caa02  atg-ref/sim-adelic.pdf
+ceb103a5340739235684658f612f1eeebae88ffa1ba492c72710cf0fd58598b1  atg-ref/spec-height.pdf
+d75b2a0dbe3898abb59cca1e465dff045cdba2611954220679f07edd1b6e84c4  verify_r2.sh
+9fc5f4c2f76172621793725ec2e2aa41bcab09ebe28223ba2517c8688347f153  proofs/PrimeSlice.lean
+3df2a22485af9bb104072170a1616ff0de0f0b2250b751e2d1012fd9618cbb64  r2/audit/checks.py
+b315fc067cd90459cd556ae22d0329a4ee773ed18377f01270eb67f4570dcc8d  r2/experiments/checks.py
+694fa85a46072acf637446e5507943985a451b4bde8a3be8d8eca54ae7545162  r2/polynomial/checks.py
+0c22b6f9541b582b0fad189bcf696494cc153073aa602132569cfa0a4aab5e68  r2/polynomial/density_check.py
+7a411f1fa58795d94a2f655b69d862a0e683a521fd1ee58230ac0ad38dacc0be  r2/polynomial/sparse_check.py
+2a5ceed003ab321381fa780e8966f6106f5042fc188fa7a9512c8fc111464d42  r2/slices/checks.py
+9c23a367d25ff8d224b1871509851fe750b9e45dba1a57a4f2fed5518c7a0403  r2/audit/verify.sh
+0a2b59a746cb6683f754d34f9992ebcdb94fe7082f7ffaf508aa9c10cdce83d9  r2/experiments/orbits.sh
+7cadb956c57111bffd41fbc308a8ea9283adcdf18c6b3dc21bfbf1f188f6bc47  r2/experiments/orbits.cpp
+999d7688a321c8086e2ac0980210df590bc93e844987c4ebc82eb5dd4823116a  r2/experiments/orbits.csv
+367622f5eb6c0ad5e3ce819f4c3f7e0d5d99ff4c5e59716bef5d5b52981819b2  r2/polynomial/checks.out
+48942f48436c656c4987d647d2ec2790745c96e04425a60f208c487e9a2ec754  r2/polynomial/density_check.out
+e3e759af94f293b9d68dc23a7a52e4c8119f4f0949b01e6365c38566271db450  r2/polynomial/sparse_check.out
+
+$ python3 r2/audit/checks.py
+S two-term exponent at 45/19 18/19 three-term 1
+S inert prime, x=7/3 25/27
+G L 4736/32805 worst exponent 2755388281/1377810000 margin below 2-sigma 46969/688905000
+S2 four-bin cover threshold 159/65 largest u2+V_I 140441/142155
+s 1 equal-weight identities through 1000, center cases 10008 alpha 5/4 - sqrt(17)/4 threshold 1.86987059893260
+s 2 equal-weight identities through 1000, center cases 10008 alpha 4/3 - sqrt(10)/3 threshold 1.87987346332398
+PASS (exit 0)
+
+$ python3 r2/slices/checks.py
+S2 valuation layers including unbounded tails: 4083
+S2 threshold 159/65 and fourth-root pattern cost 25/8 checked
+G2/G3 finite graph tests: 4095 nonzero weighted graphs, 24 orders per graph
+G2/G3 superlevel identities: k=1..200
+Joint prime recovery: 720 orders, nonmaximal pivots 468 simultaneous pivot events 696 last root bits 250
+PASS (exit 0)
+
+$ python3 r2/polynomial/checks.py
+SymPy 1.14.0
+f=5 | N U up to scalar: (t + 2)*(t**2 + 1)*(t**3 + 2*t**2 + t + 1)
+f=5 | P mod (t^2+1)^2: 11*t**3 + 3*t - 6
+f=6 | pivots verified: 2d (4), 3 (3), -1/(2d) (1)
+f=6, B=0 | residual degrees: 6 8 gcd=1
+f=6, B!=0 | residual bidegrees in X,d: [(2, 7), (2, 7), (3, 9)]
+f=6, B!=0 | resultant degrees: [24, 33, 33]
+f=6, B!=0 | monic resultant gcd: d**4*(d + 1)**4
+All algebraic certificates passed.
+PASS (exit 0, identical to r2/polynomial/checks.out)
+
+$ python3 r2/polynomial/sparse_check.py
+Every-prime window test, inputs 4136
+Square-modulus test, inputs 230 fourth roots divisible by ell 0
+Pell family b 4 q 1295 last predicted root bits 98
+Pell family b 5 q 5183 last predicted root bits 229
+Pell family b 6 q 20735 last predicted root bits 522
+Pell family b 7 q 82943 last predicted root bits 1173
+Pell family b 8 q 331775 last predicted root bits 2603
+Pell family b 9 q 1327103 last predicted root bits 5719
+Pell family b 10 q 5308415 last predicted root bits 12462
+Pell family b 11 q 21233663 last predicted root bits 26972
+Pell family b 12 q 84934655 last predicted root bits 58040
+PASS (exit 0, identical to r2/polynomial/sparse_check.out)
+
+$ python3 r2/polynomial/density_check.py
+offset 0 tested 108445 third root multiples 0 fourth root multiples after excluding third 0
+offset 1 tested 108445 third root multiples 0 fourth root multiples after excluding third 1
+offset 2 tested 108445 third root multiples 0 fourth root multiples after excluding third 0
+offset 3 tested 108445 third root multiples 0 fourth root multiples after excluding third 0
+PASS (exit 0, identical to r2/polynomial/density_check.out)
+
+$ bash r2/experiments/orbits.sh
+q,i,n_bits,a_bits,M_bits,g,d,n_mod_1000000007,gap_ok,overlap_ok,num_nondecr,nonterminal
+2,0,2,2,2,2,1,2,1,0,0,1
+2,1,2,1,2,1,1,3,1,1,1,1
+2,2,3,3,3,2,1,4,1,0,1,1
+2,3,3,4,4,1,1,5,1,1,1,1
+2,4,3,8,6,6,1,6,1,0,0,1
+2,5,4,5,6,1,1,11,1,1,1,1
+2,6,6,8,10,6,1,54,1,0,0,1
+2,7,10,8,13,3,1,519,0,0,1,1
+2,8,16,9,20,1,1,59429,1,1,1,1
+2,9,25,23,36,3,1,22852059,1,1,1,1
+2,10,38,42,59,540,1,10720072,1,0,1,1
+2,11,57,63,88,1,1,152583539,1,1,1,1
+2,12,86,118,144,12,1,646453632,1,1,1,1
+2,13,128,196,226,12,1,133796826,1,1,1,1
+2,14,193,316,350,65,1,521225047,1,1,1,1
+2,15,288,497,536,6,1,66294928,1,1,1,1
+2,16,432,780,822,33345,1,142236739,1,1,1,1
+2,17,647,1181,1238,77,1,433188217,1,1,1,1
+2,18,971,1815,1878,145,1,7871683,1,1,1,1
+2,19,1457,2770,2842,3,1,757059717,1,1,1,1
+2,20,2185,4224,4297,8,1,147506486,1,1,1,1
+2,21,3277,6403,6479,725,1,296121813,1,1,1,1
+2,22,4916,9661,9746,78,1,818781706,1,1,1,1
+2,23,7373,14564,14654,5,1,230059638,1,1,1,1
+2,24,11060,21929,22024,16,1,963696036,1,1,1,1
+2,25,16589,32981,33080,4,1,736153237,1,1,1,1
+2,26,24884,49566,49666,1,1,13909595,1,1,1,1
+2,27,37327,74447,74550,4626,1,317385400,1,1,1,1
+2,28,55990,111748,111864,1,1,305498190,1,1,1,1
+2,29,83985,167737,167854,371,1,377332742,1,1,1,1
+2,30,125979,251702,251830,3,1,419525288,1,1,1,1
+2,31,188968,377678,377807,68,1,803490605,1,1,1,1
+2,32,283452,566633,566769,1102,1,65682618,1,1,1,1
+2,33,425178,850066,850210,13101305,1,419182866,1,1,1,1
+2,34,637766,1275196,1275364,48,1,547800049,1,1,1,1
+2,35,956654,1912941,1913124,1,1,729267012,1,1,1,1
+2,36,1434980,2869595,2869777,572,1,527917908,1,1,1,1
+2,37,2152469,4304556,4304747,3,1,309579186,1,1,1,1
+2,38,3228703,6457022,6457214,77,1,787069038,1,1,1,1
+2,39,4843055,9685710,9685910,31,1,800672189,1,1,1,1
+3,0,2,2,2,1,1,2,0,1,1,1
+3,1,3,2,3,2,1,4,1,0,1,1
+3,2,3,2,4,1,1,7,0,1,1,1
+3,3,6,2,7,7,1,49,1,0,1,1
+3,4,9,2,10,4,1,340,1,0,1,1
+3,5,13,7,16,21,1,6153,1,0,1,1
+3,6,19,11,24,5,1,362275,1,0,1,1
+3,7,28,25,40,129,1,234314697,1,0,1,1
+3,8,42,38,61,3,3,311976898,1,1,1,1
+3,9,63,74,100,1,1,474339344,1,1,1,1
+3,10,95,137,163,1,1,543573509,1,1,1,1
+3,11,144,227,257,1,1,959029976,1,1,1,1
+3,12,215,371,400,1,1,647807266,1,1,1,1
+3,13,322,585,615,1,1,875665140,1,1,1,1
+3,14,483,907,936,172,1,236269923,1,1,1,1
+3,15,725,1373,1411,1,1,984282988,1,1,1,1
+3,16,1088,2096,2136,6,1,923389397,1,1,1,1
+3,17,1631,3180,3221,12,2,240748424,1,1,1,1
+3,18,2446,4802,4847,3,1,664354392,1,1,1,1
+3,19,3671,7242,7291,215,1,852797553,1,1,1,1
+3,20,5506,10897,10954,10,2,34559042,1,1,1,1
+3,21,8259,16393,16455,489,1,777335948,1,1,1,1
+3,22,12388,24634,24705,184,1,341238986,1,1,1,1
+3,23,18582,37007,37085,344,1,581390094,1,1,1,1
+3,24,27872,55572,55658,4,1,88259657,1,1,1,1
+3,25,41808,83441,83528,344,1,902970774,1,1,1,1
+3,26,62712,125231,125327,636,1,144309714,1,1,1,1
+3,27,94068,187923,188029,1,1,492760049,1,1,1,1
+3,28,141101,281992,282097,232,1,754851754,1,1,1,1
+3,29,211652,423077,423190,609,1,853406194,1,1,1,1
+3,30,317479,634707,634832,1,1,213103535,1,1,1,1
+3,31,476218,952184,952310,1,1,601845851,1,1,1,1
+3,32,714327,1428403,1428528,690,1,114485834,1,1,1,1
+3,33,1071490,2142711,2142845,1,1,714761745,1,1,1,1
+3,34,1607235,3214200,3214334,8,1,723747866,1,1,1,1
+3,35,2410851,4821429,4821566,6,1,134843596,1,1,1,1
+3,36,3616276,7232275,7232414,14950,1,788317569,1,1,1,1
+3,37,5424415,10848523,10848676,21,1,261111249,1,1,1,1
+3,38,8136622,16272929,16273086,48,1,430866447,1,1,1,1
+3,39,12204932,24409539,24409701,58,1,573237943,1,1,1,1
+5,0,2,3,3,1,1,3,1,1,1,1
+5,1,3,5,4,1,1,4,1,1,1,1
+5,2,3,7,6,1,1,7,1,1,1,1
+5,3,4,11,9,1,1,13,0,1,1,1
+5,4,7,11,13,42,1,126,1,0,0,1
+5,5,11,8,14,28,1,1316,1,0,1,1
+5,6,16,8,20,78,1,59046,1,0,1,1
+5,7,24,11,30,1,1,15411313,1,1,1,1
+5,8,36,36,53,1,1,583735594,1,1,1,1
+5,9,54,71,89,4,1,499912288,1,1,1,1
+5,10,80,121,140,21,1,248739096,1,1,1,1
+5,11,120,190,215,18,1,658916221,1,1,1,1
+5,12,180,301,330,2,1,231396310,1,1,1,1
+5,13,270,478,508,1,1,943378,1,1,1,1
+5,14,408,740,777,1,1,879487231,1,1,1,1
+5,15,611,1147,1185,21472,1,218145317,1,1,1,1
+5,16,917,1730,1781,14,1,434281844,1,1,1,1
+5,17,1375,2637,2693,6,1,167087861,1,1,1,1
+5,18,2062,4007,4065,188,1,788141786,1,1,1,1
+5,19,3094,6051,6119,7,1,45626854,1,1,1,1
+5,20,4640,9140,9210,36,1,820449376,1,1,1,1
+5,21,6960,13768,13844,6,1,301274212,1,1,1,1
+5,22,10440,20723,20802,77,1,593589005,1,1,1,1
+5,23,15660,31151,31235,1,1,593276613,1,1,1,1
+5,24,23490,46810,46895,566835,1,821430813,1,1,1,1
+5,25,35234,70262,70365,27,1,221209294,1,1,1,1
+5,26,52851,105485,105593,1,1,965600136,1,1,1,1
+5,27,79276,158334,158443,2,1,913386864,1,1,1,1
+5,28,118914,237608,237718,14,1,975837338,1,1,1,1
+5,29,178372,356512,356628,1,1,411712934,1,1,1,1
+5,30,267558,534884,534999,4,1,265741889,1,1,1,1
+5,31,401336,802438,802555,1,1,100117131,1,1,1,1
+5,32,602004,1203774,1203890,1,1,940196297,1,1,1,1
+5,33,903007,1805775,1805894,1,1,128296424,1,1,1,1
+5,34,1354509,2708782,2708900,28487,1,619134651,1,1,1,1
+5,35,2031763,4063262,4063394,2,1,188167916,1,1,1,1
+5,36,3047645,6095022,6095156,743499,1,620432687,1,1,1,1
+5,37,4571467,9142628,9142781,205,1,220085878,1,1,1,1
+5,38,6857200,13714079,13714240,1,1,567811420,1,1,1,1
+5,39,10285804,20571271,20571439,45,1,210866861,1,1,1,1
+7,0,2,3,3,1,1,3,1,1,1,1
+7,1,3,4,5,3,1,6,1,0,0,1
+7,2,5,3,6,2,1,16,1,0,1,1
+7,3,7,3,9,1,1,127,0,1,1,1
+7,4,14,3,16,127,1,16129,1,0,1,1
+7,5,21,3,23,16,1,2048320,1,0,1,1
+7,6,32,16,40,14,1,928664200,1,1,1,1
+7,7,47,41,67,8,1,715848300,1,1,1,1
+7,8,71,80,111,15,1,622267513,1,1,1,1
+7,9,106,144,178,1,1,901310818,1,1,1,1
+7,10,159,249,284,24,1,976698243,1,1,1,1
+7,11,239,399,438,5,1,89055990,1,1,1,1
+7,12,357,633,673,2,1,675825160,1,1,1,1
+7,13,536,987,1029,1,1,968936246,1,1,1,1
+7,14,804,1522,1565,4,1,893359724,1,1,1,1
+7,15,1207,2320,2367,279,1,526863852,1,1,1,1
+7,16,1812,3507,3565,13,1,255839609,1,1,1,1
+7,17,2717,5311,5373,7995,1,608881477,1,1,1,1
+7,18,4077,7999,8076,21,1,394706817,1,1,1,1
+7,19,6115,12067,12148,494,1,828749196,1,1,1,1
+7,20,9172,18164,18253,1,1,54142123,1,1,1,1
+7,21,13758,27335,27425,5,1,948624945,1,1,1,1
+7,22,20638,41085,41180,30,1,113645322,1,1,1,1
+7,23,30956,61713,61812,1,1,203803248,1,1,1,1
+7,24,46433,92669,92767,2,1,336803036,1,1,1,1
+7,25,69648,139100,139198,90,1,644646116,1,1,1,1
+7,26,104472,208735,208839,18,1,542422071,1,1,1,1
+7,27,156707,313198,313306,1064,1,298834099,1,1,1,1
+7,28,235060,469886,470003,2,1,382958712,1,1,1,1
+7,29,352590,704943,705062,1,1,562011495,1,1,1,1
+7,30,528885,1057533,1057652,2,1,260407510,1,1,1,1
+7,31,793330,1586410,1586535,3,1,789832483,1,1,1,1
+7,32,1189996,2379735,2379864,7,1,672978416,1,1,1,1
+7,33,1784994,3569725,3569857,33,1,910246849,1,1,1,1
+7,34,2677491,5354710,5354846,12,1,861175322,1,1,1,1
+7,35,4016236,8032194,8032333,15,1,508133552,1,1,1,1
+7,36,6024353,12048422,12048564,3,1,837093206,1,1,1,1
+7,37,9036529,18072773,18072915,15,1,397058597,1,1,1,1
+7,38,13554793,27109294,27109440,1,1,760295345,1,1,1,1
+7,39,20332189,40664088,40664232,1135,1,184886227,1,1,1,1
+PASS (exit 0, identical to r2/experiments/orbits.csv)
+
+$ python3 r2/experiments/checks.py
+1/2 exact Python Fraction matched i=0..22. GMP i=0..39 positive. All three bounds hold i=11..39. n_39 has 4843055 bits.
+1/3 exact Python Fraction matched i=0..22. GMP i=0..39 positive. All three bounds hold i=8..39. n_39 has 12204932 bits.
+1/5 exact Python Fraction matched i=0..22. GMP i=0..39 positive. All three bounds hold i=7..39. n_39 has 10285804 bits.
+1/7 exact Python Fraction matched i=0..22. GMP i=0..39 positive. All three bounds hold i=6..39. n_39 has 20332189 bits.
+CC^T, determinant and Smith form verified for 355 primitive vectors (2..5 coordinates).
+Six-root abc margin at x=9/4: 19/1620
+Six-root abc margin at x=7/3: 787/28350
+Height arithmetic, conic and cubic substitutions, singular family and clearing monomials through D=9 passed.
+Chebyshev construction: 7 reduced squarefree composite examples with prescribed inert prime, s=8.
+Uniform offset exponents: determinant -43/1000 in Y, exceptions 499/500 in X, root exponent 243/64.
+PASS (exit 0)
+
+$ bash r2/audit/verify.sh
+Project $FORMAL_CONJECTURES_DIR
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+9fc5f4c2f76172621793725ec2e2aa41bcab09ebe28223ba2517c8688347f153  ./proofs/PrimeSlice.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Compiling ./proofs/PrimeSlice.lean
+Checking target and all theorem dependencies
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+OMA.PrimeSlice.upstream_count {ℓ : ℕ} [hp : Fact (Nat.Prime ℓ)] {m X : ℕ} (hℓ : ℓ % 4 = 3) (hl : 64 ≤ ℓ) (hm : ¬ℓ ∣ m)
+  (hX : ℓ ^ 2 ≤ X) (hX' : X ^ 2 ≤ ℓ ^ 5) (P : Finset ℕ)
+  (hP : ∀ p ∈ P, ¬ℓ ∣ p ∧ ↑p / (↑ℓ * ↑m) < 1 / 9 ∧ ∃ t, OMA.PrimeSlice.Stops {n | IsSquare n} (↑p / (↑ℓ * ↑m)) X t) :
+  P.card ^ 9 * ℓ ^ 36 ≤ 4 ^ 17 * m ^ 9 * X ^ 19
+OMA.PrimeSlice.upstream_seven_thirds {ℓ : ℕ} [hp : Fact (Nat.Prime ℓ)] {X : ℕ} (hℓ : ℓ % 4 = 3) (hl : 64 ≤ ℓ)
+  (hX : ℓ ^ 2 ≤ X) (hX' : X ^ 3 ≤ ℓ ^ 7) (P : Finset ℕ)
+  (hP : ∀ p ∈ P, 0 < p ∧ ↑p / ↑ℓ ≤ 1 / 12 ∧ ∃ t, OMA.PrimeSlice.Stops {n | IsSquare n} (↑p / ↑ℓ) X t) :
+  P.card ^ 27 ≤ 4 ^ 51 * ℓ ^ 25
+OMA.PrimeSlice.pivot_difference {ℓ : ℕ} [hp : Fact (Nat.Prime ℓ)] {d a b e t : ℕ} (ht : t ≤ e) (hd : ℓ ^ e ∣ d)
+  (hd0 : 0 < d) (ha : 0 < a) (hb : 0 < b)
+  (hr : OMA.PrimeSlice.Regular ℓ (↑ℓ ^ (2 * t) * (1 / (↑d * ↑a) ^ 2 - 1 / (↑d * ↑b) ^ 2))) :
+  a ^ 2 ≡ b ^ 2 [MOD ℓ ^ (2 * (e - t))]
+'OMA.PrimeSlice.regular_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Regular.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Regular.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.regular_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.regular_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.numerator_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.irregular_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cut_pos' depends on axioms: [propext]
+'OMA.PrimeSlice.cut_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.top_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cut_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.three_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cofactor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cofactor_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.side_lt' depends on axioms: [propext, Quot.sound]
+'OMA.PrimeSlice.resolve_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.recover_nat' depends on axioms: [propext]
+'OMA.PrimeSlice.box_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.recover_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.le_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_twentyseven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.word_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.count_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.slice_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.pair_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Ordinary.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.ordinary_seven_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Regular.zero_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.pivot_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.next_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.represents_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.stopped_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.initial_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.upstream_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.upstream_seven_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. The Lean compiler checked 47 theorems with standard axioms only.
+PASS (exit 0)
+Scope of Lean check: proofs/PrimeSlice.lean. No formal claim on the unrestricted conjecture.
+
+Combined verification exit code 0

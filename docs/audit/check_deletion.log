@@ -1,0 +1,4 @@
+tail=4736/32805, exponent=2755388281/1377810000, margin=46969/688905000
+verified 7 perfect matchings and all 6561 bin assignments
+a=1000033, b=2500000001, c=40000021*40000033
+verified 16 strict greedy endpoints with a disjoint omitted pair

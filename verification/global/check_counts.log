@@ -1,0 +1,6 @@
+0 < p/q <= 5/8, q <= 1000, coprime inputs tested = 190116
+endpoints found within 8 steps by length = {1: 30, 2: 90, 3: 160, 4: 211, 5: 185, 6: 108, 7: 55, 8: 25}
+of these by encoding branch = {'empty': 320, 'single': 541, 'CRT': 3}
+extra 8 constructed CRT examples, last roots = [11332360, 17116385, 55824860, 1334094385, 24057215, 573539590, 10709465, 1890517590]
+integral square-gap transitions checked = 165937
+finite checks passed

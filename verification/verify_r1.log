@@ -1,0 +1,235 @@
+Erdős 282 square-greedy research checks
+Working directory .
+Upstream $FORMAL_CONJECTURES_DIR
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0] SymPy 1.14.0
+900b104f3ed46c1113e0932bf49b6726bb6c68eaaa30c02dae498a0062a8ed64  verify.sh
+8f16bcd67af9f8d86fef1cd7e5eeca7a6c8df015c36dbe020d4ba3306aefab1d  proofs/GreedyTransfer.lean
+740eb3672861911ed76f6211cc0d4417d7372abdfd34d1ef34331302379c6072  proofs/PadeHeight.lean
+e90e3f7c8716f0e1ebfed2608f4de721f6dcab37d0c81e44585846cfd5dd19cf  proofs/PairMod.lean
+e9b32c3afd0fa5e42c0a9197ff3324964c2bcc572c56cc1457c7e01b92b80af1  experiments/build_pade_lean.py
+bc9f0e61732b7bc52fa7a2db9fe2e61c75fd75bf2fbe10be841b80b0f221294a  experiments/framework_checks.py
+26a72b44c714cb318fa662d3a13638949f799e49e28fc5f765fafed61c6ce55e  experiments/pade.py
+1d612235e14b145ee1c25290793d40f7b18f75ae36c049a0cd60c10ac06be792  experiments/prime_slice.py
+b98b68630b69aec0a286b3225dec2c33f64b3ed25ef3394846cebc54548908b4  global/check_counts.py
+740fd87f294f4d5d0fa6eb1444d83e0e1a40184b1eb42e0ed742161b2150edc7  audit/check_deletion.py
+df9912a73a26334ea64f62ca5ecfc3019daadba1d795a35d1c5961cdbec18ec8  inverse/block_search.py
+1f4d46150e7b83891735a0bc3138533471664407a7a7c3282825ef1ec0feaedc  inverse/cubic_check.py
+
+$ python3 inverse/block_search.py
+SymPy 1.14.0
+U lower coefficients: {a: -s/2, b: (16*h + 3*s**2 - 4*u - 4)/8, c: -s*(16*h + 5*s**2 - 12*u + 4)/16}
+W_4 = -(128*h**2 - 128*h*u + 96*h*x + 48*u**2 - 120*u*x - 32*u + 35*x**2 + 8*x - 16)/64
+W_3/s = (-64*h*u + 16*h*x + 48*u**2 - 40*u*x + 7*x**2 + 16)/32
+s != 0, common root of N,S implies x**2*(189*x**2 + 108*x + 16) = 0
+  rational x roots: [0]
+s != 0, common root of N,U implies x**4*(x + 4)*(16*x**2 + 9*x + 4) = 0
+  rational x roots: [-4, 0]
+s != 0, common root of H,U implies x**5*(3*x**3 - 32*x**2 - 20*x - 4)*(16*x**3 - 25*x**2 - 28*x + 176)**2 = 0
+  rational x roots: [0]
+s = 0, W_4 with u=h^2: -(h - 1)**3*(3*h + 1)/4
+  h = 1 gives W = 0
+  h = -1/3 gives W = 256*t**2/729
+  fourth power required for leading coefficient of G: 729/256
+No rational polynomial block survives at degrees (2,3,3).
+PASS (exit 0, identical to inverse/block_search.out)
+
+$ python3 inverse/cubic_check.py
+finite words inputs 8008 triples 32032 exceptions 0 lcm tests 72072
+greedy prefixes inputs 183 triples 1274 exceptions 168 lcm tests 8157
+PASS (exit 0, identical to inverse/cubic_check.out)
+
+$ python3 global/check_counts.py
+0 < p/q <= 5/8, q <= 1000, coprime inputs tested = 190116
+endpoints found within 8 steps by length = {1: 30, 2: 90, 3: 160, 4: 211, 5: 185, 6: 108, 7: 55, 8: 25}
+of these by encoding branch = {'empty': 320, 'single': 541, 'CRT': 3}
+extra 8 constructed CRT examples, last roots = [11332360, 17116385, 55824860, 1334094385, 24057215, 573539590, 10709465, 1890517590]
+integral square-gap transitions checked = 165937
+finite checks passed
+PASS (exit 0, identical to global/check_counts.log)
+
+$ python3 audit/check_deletion.py
+tail=4736/32805, exponent=2755388281/1377810000, margin=46969/688905000
+verified 7 perfect matchings and all 6561 bin assignments
+a=1000033, b=2500000001, c=40000021*40000033
+verified 16 strict greedy endpoints with a disjoint omitted pair
+PASS (exit 0, identical to audit/check_deletion.log)
+
+$ python3 experiments/framework_checks.py
+d=  5, h=5, 3/2 < lambda < 3/2 + 261882646649/1099511627776
+d=  9, h=13, 3/2 < lambda < 3/2 + 37739257561/2199023255552
+d= 17, h=329, 3/2 < lambda < 3/2 + 548164323/1099511627776
+d= 33, h=215721, 3/2 < lambda < 3/2 + 1117693/2199023255552
+d= 65, h=93070186441, 3/2 < lambda < 3/2 + 1/1099511627776
+d=129, h=17324119207854702237561, 3/2 < lambda < 3/2 + 1/2199023255552
+R1 formal iteration: 256 rational gap lists, 1792 subproducts, 49 polynomial squares
+R2 symbolic cubic and discriminant factor checked
+prefix prime charging: 3128 finite root sets
+1/2: tested=23 zero=False first=[2, 3, 4, 5, 6, 11, 54, 519] last_root_bits=4916 next_num_bits=14562
+1/3: tested=23 zero=False first=[2, 4, 7, 49, 340, 6153, 362275, 234314697] last_root_bits=12388 next_num_bits=37006
+1/5: tested=23 zero=False first=[3, 4, 7, 13, 126, 1316, 59046, 15411313] last_root_bits=10440 next_num_bits=31145
+1/10: tested=23 zero=False first=[4, 6, 11, 27, 108, 1879, 73902, 14540312] last_root_bits=10994 next_num_bits=32861
+1/15: tested=23 zero=False first=[4, 16, 62, 1921, 3690241, 7088952001, 596821961691336, 10442606717775420289431] last_root_bits=32085 next_num_bits=96022
+1/20: tested=2 zero=True first=[5, 10] last_root_bits=4 next_num_bits=0
+2/5: tested=5 zero=True first=[2, 3, 6, 10, 30] last_root_bits=5 next_num_bits=0
+3/2: tested=23 zero=False first=[1, 2, 3, 4, 5, 6, 11, 54] last_root_bits=3277 next_num_bits=9659
+p/q in (0,5/8], Q=100, first index n>=sqrt(Q), -1 means stopped earlier: {-1: 18, 0: 19, 1: 246, 2: 494, 3: 447, 4: 226, 5: 72, 6: 71, 7: 49, 8: 260}
+p/q in (0,5/8], Q=300, first index n>=sqrt(Q), -1 means stopped earlier: {-1: 73, 0: 11, 1: 1057, 2: 3269, 3: 4523, 4: 3145, 5: 1346, 6: 655, 7: 464, 8: 339, 9: 274, 10: 226, 11: 191, 12: 162, 13: 140, 14: 121, 15: 110, 16: 1018}
+p/q in (0,5/8], Q=600, first index n>=sqrt(Q), -1 means stopped earlier: {-1: 146, 0: 24, 1: 2728, 2: 10630, 3: 17830, 4: 14551, 5: 6853, 6: 2890, 7: 2059, 8: 1518, 9: 1161, 10: 905, 11: 756, 12: 650, 13: 564, 14: 483, 15: 427, 16: 379, 17: 334, 18: 308, 19: 276, 20: 229, 21: 242, 22: 209, 23: 2286}
+1/2 i= 0 bits(n)=    2 bits(a)=    2 g=    2 d=1 numerator_nondecreasing=False s^2>=n=True g^8<=n=False
+1/2 i= 1 bits(n)=    2 bits(a)=    1 g=    1 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i= 2 bits(n)=    3 bits(a)=    3 g=    2 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=False
+1/2 i= 3 bits(n)=    3 bits(a)=    4 g=    1 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i= 4 bits(n)=    3 bits(a)=    8 g=    6 d=1 numerator_nondecreasing=False s^2>=n=True g^8<=n=False
+1/2 i= 5 bits(n)=    4 bits(a)=    5 g=    1 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i= 6 bits(n)=    6 bits(a)=    8 g=    6 d=1 numerator_nondecreasing=False s^2>=n=True g^8<=n=False
+1/2 i= 7 bits(n)=   10 bits(a)=    8 g=    3 d=1 numerator_nondecreasing=True s^2>=n=False g^8<=n=False
+1/2 i= 8 bits(n)=   16 bits(a)=    9 g=    1 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i= 9 bits(n)=   25 bits(a)=   23 g=    3 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=10 bits(n)=   38 bits(a)=   42 g=  540 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=False
+1/2 i=11 bits(n)=   57 bits(a)=   63 g=    1 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=12 bits(n)=   86 bits(a)=  118 g=   12 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=13 bits(n)=  128 bits(a)=  196 g=   12 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=14 bits(n)=  193 bits(a)=  316 g=   65 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=15 bits(n)=  288 bits(a)=  497 g=    6 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=16 bits(n)=  432 bits(a)=  780 g=33345 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=17 bits(n)=  647 bits(a)= 1181 g=   77 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=18 bits(n)=  971 bits(a)= 1815 g=  145 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=19 bits(n)= 1457 bits(a)= 2770 g=    3 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=20 bits(n)= 2185 bits(a)= 4224 g=    8 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=21 bits(n)= 3277 bits(a)= 6403 g=  725 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=22 bits(n)= 4916 bits(a)= 9661 g=   78 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=23 bits(n)= 7373 bits(a)=14564 g=    5 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=24 bits(n)=11060 bits(a)=21929 g=   16 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+1/2 i=25 bits(n)=16589 bits(a)=32981 g=    4 d=1 numerator_nondecreasing=True s^2>=n=True g^8<=n=True
+PASS (exit 0)
+
+$ python3 experiments/prime_slice.py
+Greedy endpoints by (number of multiples, prime mod 4) or full cancellation: {'full cancellation': 12, (2, 1): 40, (3, 3): 84, (3, 1): 64}
+size 2 weight 5/3 threshold 12/5
+size 3 weight 19/9 threshold 45/19
+PASS (exit 0)
+
+$ python3 experiments/pade.py
+Padé matrix rows,columns,nullity = 89 72 1
+A, rows in u, columns in v = [[0, 0, -38, -2, 0, 0], [0, 0, -16, -120, -60, -3], [-38, -2, -18, -34, -154, -126], [-16, -120, -76, -22, -88, -66], [20, -32, -96, -124, 30, -10], [0, 25, -16, -34, -20, -11]]
+B, rows in u, columns in v = [[38, 2, 0, 0, 0, 0], [16, 120, 60, 3, 0, 0], [-20, 32, 116, 124, 0, 0], [0, -25, 16, 19, 20, 1], [0, 0, 0, 0, 10, 0], [0, 0, 0, 0, 0, -5]]
+coordinatewise minimal terms = {(9, 7): -5, (6, 8): -92, (5, 9): 1}
+l1 norms B, residual excluding minimal terms = 627 30069
+24 rational evaluations, including both ends of the tail error interval, passed
+PASS (exit 0)
+
+$ python3 experiments/build_pade_lean.py --check
+Padé Lean coefficient arrays, polynomial expansion data and estimates match the exact search.
+PASS (exit 0)
+
+Lean files import FormalConjectures.ErdosProblems.«282». All Lean runs use flock /tmp/math-sprint-lean-build.lock lake env lean.
+Each second pass prints the target type and the axioms of every theorem in a temporary copy.
+
+$ bash audit/lean.sh
+PASS (exit 0)
+
+$ bash audit/check-axioms.sh
+Project: $FORMAL_CONJECTURES_DIR
+Source hashes:
+8f16bcd67af9f8d86fef1cd7e5eeca7a6c8df015c36dbe020d4ba3306aefab1d  ./proofs/GreedyTransfer.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Auditing declarations against the imported upstream type.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (π ^ 2 / 6 - 1) ∪ Set.Ico 1 (π ^ 2 / 6) → greedyUnitFractionRem {n | IsSquare n} x =ᶠ[atTop] 0 : Prop
+'OMA.Transfer.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.minimal_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.Transfer.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.square_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.square_numerator_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.least_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.orbit_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.disproof_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.no_short_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.gap_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.rigid_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.defect_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.rigid_halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.dyadic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.defect_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.normalized_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.denominator_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.defect_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS (exit 0)
+
+$ bash audit/pair-lean.sh
+PASS (exit 0)
+
+$ bash audit/pair-axioms.sh
+Project: $FORMAL_CONJECTURES_DIR
+Source hashes:
+e90e3f7c8716f0e1ebfed2608f4de721f6dcab37d0c81e44585846cfd5dd19cf  ./proofs/PairMod.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Auditing declarations against the imported upstream type.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+'OMA.PairMod.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.exceptional_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.pair_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.unit_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.four_not_dvd' depends on axioms: [propext]
+'OMA.PairMod.root_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.roots_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.pair_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.pivot_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.simultaneous_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS (exit 0)
+
+$ bash audit/pade-lean.sh
+PASS (exit 0)
+
+$ bash audit/pade-axioms.sh
+Project: $FORMAL_CONJECTURES_DIR
+Source hashes:
+740eb3672861911ed76f6211cc0d4417d7372abdfd34d1ef34331302379c6072  ./proofs/PadeHeight.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Auditing declarations against the imported upstream type.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+'OMA.PadeHeight.clear_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.clear_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.nonzero_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.clear_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.growth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.pade_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.mono_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.aa_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.bb_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.bb_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.partC_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.partH_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.partI_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.five_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.five_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PadeHeight.five_root_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS (exit 0)
+
+$ python3 -
+GreedyTransfer.lean: 18 theorem audits passed
+PairMod.lean: 11 theorem audits passed
+PadeHeight.lean: 22 theorem audits passed
+Total: 51 checked theorems. Only propext, Classical.choice, Quot.sound or subsets.
+PASS (exit 0)
+The conditional orbit transfer does not supply an infinite orbit.
+The asymptotic counts, Mahler arguments, square-class and integral-point estimates are paper proofs. They have no Lean verification here.
+
+Combined verification exit code 0

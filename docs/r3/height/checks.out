@@ -1,0 +1,7 @@
+Greedy final pairs: 16456 with a fresh prime: 37 with N^2 >= x^3: 8526
+Slope, root coefficient, bound on log q / W, first k, margin: 6 18 0 8 217/729
+Slope, root coefficient, bound on log q / W, first k, margin: 6 18 1/10 10 2882/32805
+Slope, root coefficient, bound on log q / W, first k, margin: 8 28 0 9 5347/19683
+Slope, root coefficient, bound on log q / W, first k, margin: 8 28 1/10 13 447443/7971615
+Two-variable logarithmic wedge identity, four finite choices and real Jacobian verified.
+Wronskian basis change checked on three monomials.

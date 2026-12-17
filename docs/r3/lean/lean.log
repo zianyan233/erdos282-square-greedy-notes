@@ -1,0 +1,95 @@
+Lean project $FORMAL_CONJECTURES_DIR
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+75e616a6ce19a1b11380ee8b0232acc4fe2a94c578b9335d28988b3dea807c12  ./proofs/TerminalLCM.lean
+e7bb6d4acd57a5e4c11ecae9cfce11af077f183970a44734d6f71e3732851295  ./proofs/TerminalPell.lean
+8d9f1fea8a4f9bf6e9504786737992926d95263a179d995604b3381679e814d0  ./proofs/OffsetDescent.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Compiling ./proofs/TerminalLCM.lean
+Compiling ./proofs/TerminalPell.lean
+Compiling ./proofs/OffsetDescent.lean
+Checking target, arithmetic hypotheses and all theorem dependencies
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+OMA.TerminalLCM.upstream_charge {a q t : ℕ} (hq : q ≠ 0) (hc : a.Coprime q)
+  (ht : Erdos282.greedyUnitFractionRem {d | IsSquare d} (↑a / ↑q) t = 0) :
+  ∃ u,
+    OMA.TerminalLCM.Word {d | IsSquare d} (↑a / ↑q) u ∧
+      have L := u.lcm id;
+      L ^ 2 * OMA.TerminalLCM.extra L q ∣ OMA.TerminalLCM.full L q * u.prod id ∧
+        L ^ 2 * OMA.TerminalLCM.inertOdd q ∣ OMA.TerminalLCM.squarePart q * u.prod id ∧
+          (∀ (v : Finset ℕ), v.card ≤ 2 → OMA.TerminalLCM.extra L q ∣ (u \ v).lcm id) ∧
+            ∀ j ∈ u, j / j.gcd ((u \ {j}).lcm id) ∣ OMA.TerminalLCM.squarePart q
+OMA.TerminalLCM.gauss_budget.{u_1} {ι : Type u_1} {s : Finset ι} {n : ι → ℕ} {a q L b N K u : ℕ} (hq : q ≠ 0)
+  (hc : u.Coprime q) (hn : ∀ i ∈ s, n i ≠ 0) (heq : ↑u / ↑q = ∑ i ∈ s, 1 / ↑(n i) ^ 2) (hsub : L ∣ s.lcm n) (ha : 0 < a)
+  (hab : a.Coprime b) (hheight : OMA.TerminalLCM.pairNum a b N ≤ K * OMA.TerminalLCM.rad (a * L)) :
+  N ^ 4 * OMA.TerminalLCM.missing (a * L) ^ 2 * OMA.TerminalLCM.extra (s.lcm n) q ≤
+    K ^ 2 * b.gcd (N ^ 2) ^ 2 * OMA.TerminalLCM.full (s.lcm n) q * s.prod n
+OMA.TerminalPell.triples (B : ℕ) :
+  ∃ n g A,
+    B < n ∧
+      n < g ∧
+        g < g * A ∧
+          n ^ 3 ≤ g ^ 2 ∧
+            g ^ 3 ≤ (g * A) ^ 2 ∧
+              A ^ 2 + 1 = 2 * g ^ 2 ∧
+                4 * A ^ 2 < 343 * n ^ 3 ∧
+                  have r := 1 / ↑n ^ 2 + 2 / ↑A ^ 2;
+                  r.den ≤ A ^ 2 ∧
+                    r.den < 2 * n ^ 4 ∧
+                      Erdos282.greedyUnitFractionRem {d | IsSquare d} r 0 = 2 / ↑A ^ 2 ∧
+                        Erdos282.greedyUnitFractionRem {d | IsSquare d} r 1 = 1 / ↑(g * A) ^ 2 ∧
+                          Erdos282.greedyUnitFractionRem {d | IsSquare d} r 2 = 0
+OMA.OffsetDescent.gap {D : ℕ → Prop} {P : ℕ → ℕ → Prop} {m d : ℕ} (H : OMA.OffsetDescent.Data D P) (h : P m d) (a : ℕ)
+  (hfree : ∀ (i : ℕ), m < i → i ≤ m + a → ¬D i) : 2 ^ a ≤ d
+OMA.OffsetDescent.rank_deficit {D : ℕ → Prop} {P : ℕ → ℕ → Prop} (H : OMA.OffsetDescent.Data D P) (r : ℕ → ℕ)
+  (hg : ∀ (j : ℕ), r (j + 1) ≤ r j + 1) (hD : ∀ (j : ℕ), D j → r (j + 1) ≤ r j) (s : ℕ) :
+  ∃ t, D t ∧ r (t + 1) + (s + 1) ≤ r 0 + (t + 1)
+'OMA.TerminalLCM.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.denominator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.cancelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.squarePart_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.inertOdd_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.full_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.extra_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.full_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.input_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.inertOdd_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.terminal_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.gauss_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.erase_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.erase_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.erase_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.root_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.word_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.next_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.word_of_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.upstream_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.missing_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.pairNum_spec' depends on axioms: [propext, Quot.sound]
+'OMA.TerminalLCM.gauss_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.gauss_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalPell.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalPell.cube' depends on axioms: [propext]
+'OMA.TerminalPell.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalPell.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalPell.greedy_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalPell.den_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalPell.triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OffsetDescent.transport' depends on axioms: [propext, Quot.sound]
+'OMA.OffsetDescent.gap' depends on axioms: [propext, Quot.sound]
+'OMA.OffsetDescent.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OffsetDescent.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OffsetDescent.infinitely_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OffsetDescent.rank_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OffsetDescent.rank_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Checked 46 Lean theorems with standard axioms only.

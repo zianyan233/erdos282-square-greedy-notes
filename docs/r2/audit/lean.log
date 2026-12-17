@@ -1,0 +1,69 @@
+Project $FORMAL_CONJECTURES_DIR
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+9fc5f4c2f76172621793725ec2e2aa41bcab09ebe28223ba2517c8688347f153  ./proofs/PrimeSlice.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Compiling ./proofs/PrimeSlice.lean
+Checking target and all theorem dependencies
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+OMA.PrimeSlice.upstream_count {ℓ : ℕ} [hp : Fact (Nat.Prime ℓ)] {m X : ℕ} (hℓ : ℓ % 4 = 3) (hl : 64 ≤ ℓ) (hm : ¬ℓ ∣ m)
+  (hX : ℓ ^ 2 ≤ X) (hX' : X ^ 2 ≤ ℓ ^ 5) (P : Finset ℕ)
+  (hP : ∀ p ∈ P, ¬ℓ ∣ p ∧ ↑p / (↑ℓ * ↑m) < 1 / 9 ∧ ∃ t, OMA.PrimeSlice.Stops {n | IsSquare n} (↑p / (↑ℓ * ↑m)) X t) :
+  P.card ^ 9 * ℓ ^ 36 ≤ 4 ^ 17 * m ^ 9 * X ^ 19
+OMA.PrimeSlice.upstream_seven_thirds {ℓ : ℕ} [hp : Fact (Nat.Prime ℓ)] {X : ℕ} (hℓ : ℓ % 4 = 3) (hl : 64 ≤ ℓ)
+  (hX : ℓ ^ 2 ≤ X) (hX' : X ^ 3 ≤ ℓ ^ 7) (P : Finset ℕ)
+  (hP : ∀ p ∈ P, 0 < p ∧ ↑p / ↑ℓ ≤ 1 / 12 ∧ ∃ t, OMA.PrimeSlice.Stops {n | IsSquare n} (↑p / ↑ℓ) X t) :
+  P.card ^ 27 ≤ 4 ^ 51 * ℓ ^ 25
+OMA.PrimeSlice.pivot_difference {ℓ : ℕ} [hp : Fact (Nat.Prime ℓ)] {d a b e t : ℕ} (ht : t ≤ e) (hd : ℓ ^ e ∣ d)
+  (hd0 : 0 < d) (ha : 0 < a) (hb : 0 < b)
+  (hr : OMA.PrimeSlice.Regular ℓ (↑ℓ ^ (2 * t) * (1 / (↑d * ↑a) ^ 2 - 1 / (↑d * ↑b) ^ 2))) :
+  a ^ 2 ≡ b ^ 2 [MOD ℓ ^ (2 * (e - t))]
+'OMA.PrimeSlice.regular_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Regular.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Regular.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.regular_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.regular_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.numerator_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.irregular_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cut_pos' depends on axioms: [propext]
+'OMA.PrimeSlice.cut_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.top_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cut_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.three_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cofactor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.cofactor_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.side_lt' depends on axioms: [propext, Quot.sound]
+'OMA.PrimeSlice.resolve_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.recover_nat' depends on axioms: [propext]
+'OMA.PrimeSlice.box_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.recover_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.le_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prev_twentyseven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.word_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.count_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.slice_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.pair_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Ordinary.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.ordinary_seven_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.Regular.zero_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.pivot_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.next_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.represents_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.stopped_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.initial_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.upstream_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeSlice.upstream_seven_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+Project: $FORMAL_CONJECTURES_DIR
+Source hashes:
+8f16bcd67af9f8d86fef1cd7e5eeca7a6c8df015c36dbe020d4ba3306aefab1d  ./proofs/GreedyTransfer.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Auditing declarations against the imported upstream type.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (π ^ 2 / 6 - 1) ∪ Set.Ico 1 (π ^ 2 / 6) → greedyUnitFractionRem {n | IsSquare n} x =ᶠ[atTop] 0 : Prop
+'OMA.Transfer.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.minimal_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.Transfer.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.square_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.square_numerator_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.least_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.orbit_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.disproof_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.no_short_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.gap_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.rigid_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.defect_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.rigid_halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.dyadic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.defect_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.normalized_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.denominator_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Transfer.defect_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+Chebyshev, exact post-departure defects and fresh-step identities for b=4..11. Bits of w: [440, 1028, 2349, 5278, 11712, 25732, 56075, 121370]
+Sparse integer ceilings and fourth-root formula: 18339 cases. Gap exponents verified in 1500 parameter examples.
+General cubic derivative discriminant and depressed cubic identities verified. Parity tested for t=1..50.

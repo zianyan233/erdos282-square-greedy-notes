@@ -1,0 +1,19 @@
+Small Pell and polynomial families passed.
+Primitive polynomial factors checked over ZZ for all odd d<=105.
+k 2 degrees [69, 105, 210] tested C q=2 last q bits 2
+k 3 degrees [45, 69, 105, 210] tested C 6 last q bits 193
+k 4 degrees [29, 45, 69, 105, 210] tested C 2 last q bits 600
+k 5 degrees [19, 29, 45, 69, 105, 210] tested C 7/5 last q bits 854
+k 6 degrees [12, 19, 29, 45, 69, 105, 210] tested C 6/5 last q bits 1028
+k 7 degrees [7, 12, 19, 29, 45, 69, 105, 210] tested C 11/10 last q bits 1160
+Second rank-drop threshold k 9 margin 5347/19683
+Second rank-drop threshold k 13 margin 447443/7971615
+All Pell-divisor, prime-certificate and exponent tests passed.
+Scan totals, -1 indicates all reduced rationals: {-1: 1788161, 1: 170, 2: 313, 5: 12, 3: 206, 4: 72, 6: 2}
+Counts by n0 and k: {4: {-1: 3884, 1: 8, 2: 8, 5: 2, 3: 6, 4: 5, 6: 1}, 5: {-1: 10694, 3: 10, 1: 12, 2: 16, 4: 4, 5: 2}, 6: {-1: 24963, 3: 31, 1: 15, 2: 39, 4: 10}, 7: {-1: 51679, 3: 24, 1: 8, 2: 26, 4: 16, 5: 3, 6: 1}, 8: {-1: 97572, 1: 18, 2: 24, 3: 10, 4: 8, 5: 1}, 9: {-1: 171684, 4: 9, 1: 15, 2: 42, 3: 41, 5: 4}, 10: {-1: 285203, 1: 44, 2: 52, 3: 21, 4: 7}, 11: {-1: 452387, 3: 30, 2: 22, 1: 13, 4: 6}, 12: {-1: 690095, 1: 37, 2: 84, 3: 33, 4: 7}}
+k=1 last example: 269/38088, roots (12, 92)
+k=2 last example: 329/41472, roots (12, 32, 288)
+k=5 last example: 153/9800, roots (9, 18, 75, 650, 25900, 3030300)
+k=3 last example: 313/39688, roots (12, 33, 205, 27060)
+k=4 last example: 307/41140, roots (12, 44, 861, 26180, 3220140)
+k=6 last example: 53/1924, roots (7, 12, 72, 888, 47544, 8509527, 17631739944)

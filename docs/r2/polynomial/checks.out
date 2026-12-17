@@ -1,0 +1,9 @@
+SymPy 1.14.0
+f=5 | N U up to scalar: (t + 2)*(t**2 + 1)*(t**3 + 2*t**2 + t + 1)
+f=5 | P mod (t^2+1)^2: 11*t**3 + 3*t - 6
+f=6 | pivots verified: 2d (4), 3 (3), -1/(2d) (1)
+f=6, B=0 | residual degrees: 6 8 gcd=1
+f=6, B!=0 | residual bidegrees in X,d: [(2, 7), (2, 7), (3, 9)]
+f=6, B!=0 | resultant degrees: [24, 33, 33]
+f=6, B!=0 | monic resultant gcd: d**4*(d + 1)**4
+All algebraic certificates passed.

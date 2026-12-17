@@ -1,0 +1,11 @@
+Comparator type probe at d8a83e95f2784780115951f4e26343f0de305676. Signature checks only.
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+SharpHigherABC 2481 bytes 7be493e05e8b2224ef672cb71fcb61e55343137a2ecf2f648333ece9fe5c5eef
+OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc_spec : Prop
+'OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+TruncatedVojta 18864 bytes 03c54718f7ad5247f78a469b6d5a79346bc9f889d21427e86c32ffe1a0df5ab1
+Upstream library adaptation: PresheafOfModules.Derivation and distinct notation for category composition.
+OAI.NumberTheory.Vojta.truncated_height_inequality_spec : Prop
+'OAI.NumberTheory.Vojta.truncated_height_inequality_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Both proposition definitions typechecked. This does not verify either external theorem.

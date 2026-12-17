@@ -1,0 +1,20 @@
+Project: $FORMAL_CONJECTURES_DIR
+Source hashes:
+e90e3f7c8716f0e1ebfed2608f4de721f6dcab37d0c81e44585846cfd5dd19cf  ./proofs/PairMod.lean
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  FormalConjectures/ErdosProblems/282.lean
+leanprover/lean4:v4.33.1
+Auditing declarations against the imported upstream type.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+'OMA.PairMod.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.exceptional_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.pair_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.unit_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.four_not_dvd' depends on axioms: [propext]
+'OMA.PairMod.root_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.roots_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.pair_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.pivot_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairMod.simultaneous_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
