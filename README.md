@@ -2,6 +2,8 @@
 
 > **Status: `OPEN_PARTIAL`.** [Erdős Problem #282 — squares variant](https://www.erdosproblems.com/282) (`Erdos282.erdos_282.variants.sq`) is **not solved** here. This repository records partial theorems, Lean 4 formalizations (195 kernel-checked theorems across 8 files), Python verification scripts, and conditional geometric notes.
 
+**Research paused (2026-12-19).** See the [pause checkpoint](docs/PAUSE_CHECKPOINT_2026-12-19.md) for the new paper result and finite exact replay. The original problem remains open. Existing Lean verification does not certify the new paper result.
+
 ## Summary of Results
 
 - **Local-to-global barrier (Lean 4 verified, `lean/LocalObstructions.lean`)**:
