@@ -1,0 +1,117 @@
+Erdos 282 squares, local verification
+Sat Dec 19 07:11:38 UTC 2026
+Reference repository 3bf1b7de32fa44d5716ebda65326b113a971d9bf
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Python 3.12.3
+SymPy 1.14.0
+f17ae81b2a33fe7586a243a23e9864a80bf87307e819427c80e509dc67b40708  proofs/Checkpoint.lean
+72b193378336f49996aede886de4ec287c8355b79dbfd74ff1f5cbe4fe7df153  proofs/CheckpointStar.lean
+cb23a52c8306d1945b5c445aad3efe73a2b2400bfd44aca5d35fa17ac925ce86  proofs/Composite.lean
+41c991aeec13f3d920b867f57641b34d11620cd625d9a0f60ea21641904ec741  proofs/Counting.lean
+e21d187fe4ff757e2b72ea0c9282755fa9335706c0353dfef0e88edd4d6e417c  proofs/Divisors.lean
+0f403d5e7a5fa96624fb2127695eeea23d564b84e10124d55e685eb1cc1a2548  proofs/Inert.lean
+54c22d6341c664248e65dd3f50e0cd3018f7b302f3600c80cee0bbea2182c706  proofs/LinearCertificate.lean
+ae4c1c1fc4707e202d64f31f2862d06172373ed0406f4e631bf0dab4fdf00263  proofs/Superquadratic.lean
+b81baa7de95eae33e5f453d388b25e74d8edb018917452431886f8a5376fb5da  proofs/Terminal.lean
+f5b7742d22cee10738170113438ae1f4a34a8d30d57f6fc0e983d1ae48aad496  proofs/Uniform.lean
+70b1d7f58ac5f61d605f7a7437dd1b07f9f24b3623017be78bdcbaa0eba47eae  experiments/global_check.py
+4e233f8bd3067d38c5d84ea48c057c81deec036d3a1e03418f80c6b7e339f8f7  experiments/growing_check.py
+1e4cacf078467f944a082d2f72ff7002c408209e82d296759e41e9b5398eb076  experiments/counting/check.py
+649eb5aac2e50858e84cac172ea0b0c160387a7d12ca9ff610e3072d9e5149d2  experiments/counting/export_inert.py
+6f516fc2ba1ab299cd6f5e38aac669337d617a31a62293ab42a01d0f98b1af40  experiments/counting/export_lean.py
+86589a84c9f3da7426fd70ce1a98b7057e482ccc25d23aee3ceca62499983729  experiments/counting/sequential.py
+7a8516fa7b311434541093b0c7d69f146e4104ea70a2c37e3ad435142b687fd3  experiments/counting/superquadratic.py
+85530d9934cac5b715dda8385ecc59fc7a5602149e20b18b19a7afb092a04232  experiments/reachability/checks.py
+0572b61f9c3c81be1a98f8db2e203db595890b1e89407b4894718a4926a4dd7f  experiments/counting/sequential.json
+b372d24b30ac63d83d077416dc34bb9b3195538f2141e9b7dd969c3621a5a2ea  experiments/counting/superquadratic.json
+Source scan passed
+Both finite Lean certificates regenerate exactly
+Checking proofs/Divisors.lean
+'OMA.Checkpoint.divisor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Checkpoint.lean
+'OMA.Checkpoint.raw_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.unit_dvd_common' depends on axioms: [propext, Quot.sound]
+'OMA.Checkpoint.small_product_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.step_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.unit_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.next_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.unit_before_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.translated_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.unit_or_terminal_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.prefix_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.prefix_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.square_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.card_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.represents_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.represents_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.card_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.tiny_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.split_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.saving_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.saving_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Uniform.lean
+'OMA.Checkpoint.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.growing_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.growing_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Terminal.lean
+'OMA.Checkpoint.stop_peels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.terminal_from_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Composite.lean
+'OMA.Checkpoint.composite_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Checkpoint.quadratic_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/CheckpointStar.lean
+'OMA.Checkpoint.star_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Counting.lean
+'OMA.Counting.layer' does not depend on any axioms
+'OMA.Counting.late_layer' does not depend on any axioms
+'OMA.Counting.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Counting.inert_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Counting.inert_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Counting.triangle_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.Counting.three_bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Counting.global_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/LinearCertificate.lean
+'OMA.Linear.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Superquadratic.lean
+'OMA.Superquadratic.finite_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/Inert.lean
+'OMA.Inert.finite_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. All 42 public theorem axiom checks in 10 modules use only the allowed standard axioms or none.
+Running experiments/growing_check.py
+Translated-grid transfer checks {'hits': 13892, 'unreduced': 8482, 'noncoprime': 11742, 'small': 5, 'shared': 354}
+Running experiments/counting/check.py
+Inert prime cutoff 72171/28661 2.5180907853878094 and excess over 7/3 15886/85983
+Maximum disclosed geometric capacity at the cutoff 28231/28661
+Rows 12 total weight 35
+Layer support masks checked 1016
+Weighted monomial coefficient lower bound 4848160000/1043654109 and final large-Y exponent 98935201/100000000
+Shifted and unshifted triples through root 54 55440
+Additional scaled triples with Y,Z both nontrivial 32
+Running experiments/global_check.py
+Vertices 3, checked 1000, single-vertex cases 145
+Vertices 4, checked 4096, single-vertex cases 3160
+Vertices 5, checked 59049, single-vertex cases 55104
+Vertices 6, checked 32768, single-vertex cases 31883
+Vertices 7, checked 100, single-vertex cases 79
+Vertices 8, checked 100, single-vertex cases 83
+Vertices 9, checked 100, single-vertex cases 88
+Running experiments/counting/superquadratic.py
+Exact superquadratic certificate for X = 203/100 and base cost target 19999/10000
+59 nonnegative variables, 49 fixed inequalities, 112 four-way splits
+Leaves 103 max depth 11 smallest unnormalized contradiction 20761118333/5000
+Running experiments/counting/sequential.py
+Exact inert-slice certificate for X = 127/50 and cost target 999/1000
+1016 variables, 55 fixed inequalities, 640 four-way splits
+Maximum direct disclosure capacity 53783/54675
+Leaves 43 max depth 10 smallest unnormalized contradiction 47061688861601/500
+Running experiments/reachability/checks.py
+Pell departure formulas verified. Small (Q,m) = [(3, 1), (6, 2)]
+Fourth inverse root divided by sqrt(x-1), first omitted term = 9005/(262144*x)
+First two logarithmic coefficients and binomial principal parts verified.
+Exact discrete Fourier multiplier recurrences checked for 2 <= n <= 180.
+Phase checks for 631 reduced frequency pairs.
+Sat Dec 19 07:14:54 UTC 2026
+PASS. Lean theorems and finite replays only. The asymptotic paper arguments and external height theorems are outside this verification.

@@ -1,0 +1,190 @@
+Lab C reproducibility check
+Sat Dec 19 10:10:05 UTC 2026
+Formal Conjectures project $FORMAL_CONJECTURES_DIR
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+3488a939268981acdab629a4dcec899b16aa51764db20d4bcf70a0310f174d0e  verify.sh
+fcf838c323af37e44bd4b7f54c442c730013739aaa4bb47490a8dae00e3f8bf6  audit/lean.py
+03292c129084017f0a6d3cd88fb99c901665d4195288f6e7ed465aa860e4baf7  experiments/analytic/check_moment.py
+95f44fe5e1b41bd63eb85850338df5b2e4b9c3696f9c8f3def1004ef54f67c2d  experiments/analytic/check_transfer.py
+a3f0e1c5af800cba71c55477675f51d6e6efd53d2c744ec1d3b7bf9f9f47498c  experiments/atg/check.py
+4780ad81988ed59fc908640940bf1f308ea1190218f1fa3e830a0b88a8a4279d  experiments/check_gap.py
+7998d135f6a8e65ce49ba3b24c4b25a19a95d52c4c058935637ffd0de5741c2e  experiments/contrarian/check.py
+355e02c028e19ff9d28ce97f4ffac9c914f28da1031a88abd114ed51a3aecc3b  experiments/pellprobe.py
+5360c2cc4a64950a456b1a4767ee2bceba286a877fe3c3c8b3a9e5ff89cc6509  proofs/PolynomialGap.lean
+5feb83e4a793ae6a4d5e918101d11abb74ad9811a84e3310ea1b81858b90293f  proofs/RationalGap.lean
+4b42ef44218fe9af0449db109624fe5776e62b60f5d493ca2dbc30af2691d500  proofs/UnitRuns.lean
+7c5fec13e3ec44c776d66c73d41c2550191a7433cc23d091c2627240b57188f9  proofs/ValueGroup.lean
+4f3fd43ab3c7edae95bf15d61e720998f453ce2527bdebc005f6d6b9e67034e2  proofs/analytic/PellWeight.lean
+dacd7c5e1e5c3360c7cb8c81ab343aa7f84781c2bbf692e3d998592d4479f665  proofs/analytic/Visible.lean
+bb7da45210a4ee2839e8df1cb077df1d3e2dadc33486249103ea66653203a58c  proofs/contrarian/DegreeEscape.lean
+
+proofs/PolynomialGap.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/PolynomialGapAudit.lean
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[atTop] 0 : Prop
+'OMA.PolynomialGap.count' depends on axioms: [propext]
+'OMA.PolynomialGap.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PolynomialGap.degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PolynomialGap.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PolynomialGap.integer_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PolynomialGap.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PolynomialGap.eventual_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.PolynomialGap.block_contradiction (b : ℕ) (hb : b ≤ 32)
+  (V : OMA.PolynomialGap.Columns b → OMA.PolynomialGap.Rows b → ℤ) (x : ℕ → OMA.PolynomialGap.Columns b → ℤ)
+  (r : ℕ → OMA.PolynomialGap.Rows b → ℤ) (a : ℤ) (ha : a ≠ 0) (z H : ℕ → ℤ)
+  (hr : ∀ᶠ (t : ℕ) in atTop, ∀ (i : OMA.PolynomialGap.Columns b), z t ^ 20 ∣ a * x t i - ∑ j, V i j * r t j)
+  (hx : ∀ᶠ (t : ℕ) in atTop, ∀ (i : OMA.PolynomialGap.Columns b), |x t i| ≤ H t)
+  (hg : ∀ (C : ℤ), ∀ᶠ (t : ℕ) in atTop, C * H t < z t ^ 20)
+  (hi : ∀ (c : OMA.PolynomialGap.Columns b → ℤ), (∃ i, c i ≠ 0) → ∀ᶠ (t : ℕ) in atTop, ∑ i, c i * x t i ≠ 0) : False
+'OMA.PolynomialGap.block_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 8 theorems
+
+proofs/RationalGap.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/RationalGapAudit.lean
+'OMA.RationalGap.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RationalGap.denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RationalGap.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.RationalGap.charge {m p q t z w C : ℤ} (ht : t ∣ w * m ^ 2)
+  (he : 4 * C * m * q * z = 4 * t ^ 2 * q ^ 2 - p ^ 2 * z ^ 2 + C ^ 2) : t ∣ w * (p ^ 2 * z ^ 2 - C ^ 2) ^ 2
+'OMA.RationalGap.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RationalGap.halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 5 theorems
+
+proofs/UnitRuns.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/UnitRunsAudit.lean
+'OMA.UnitRuns.later' depends on axioms: [propext, Quot.sound]
+'OMA.UnitRuns.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.unit_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.divides_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.odd_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.odd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.exceptional_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.two_halvings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.UnitRuns.force_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.UnitRuns.square_gap_exit {n u : ℕ} {A : Set ℕ} (k t : ℕ) (hu : u = 2 ^ (k + 2) * (2 * t + 1))
+  (ha : OMA.UnitRuns.Ready A n) (hb : u ^ 2 + 1 < 2 * n) :
+  ∃ i < k + 5, 1 < (greedyUnitFractionRem A (1 / (↑n ^ 2 - ↑u ^ 2)) i).num
+'OMA.UnitRuns.square_gap_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 14 theorems
+
+proofs/ValueGroup.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/ValueGroupAudit.lean
+'OMA.ValueGroup.dpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ValueGroup.sum_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ValueGroup.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ValueGroup.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.ValueGroup.twice {L : Type} [Field L] (v : OMA.ValueGroup.Degree L) (K : Type) [Field K] [Algebra K L]
+  [FiniteDimensional K L] (h : Module.finrank K L ≤ 2) {x : L} (hx : x ≠ 0) :
+  ∃ y, y ≠ 0 ∧ v.d ((algebraMap K L) y) = 2 * v.d x
+'OMA.ValueGroup.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ValueGroup.denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.ValueGroup.backward_contradiction {L : Type} [Field L] (v : OMA.ValueGroup.Degree L) (K : Type) [Field K]
+  [Algebra K L] [FiniteDimensional K L] (h : ∀ (a : K), a ≠ 0 → ∃ m, v.d ((algebraMap K L) a) = ↑m)
+  (hback : ∀ (r : ℕ), ∃ n e, 3 ^ r ≤ n ∧ n.Coprime 2 ∧ ∃ x, x ≠ 0 ∧ ↑n * v.d x = 2 ^ e) : False
+'OMA.ValueGroup.backward_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 7 theorems
+
+proofs/analytic/PellWeight.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/PellWeightAudit.lean
+'OMA.AnalyticTransfer.pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.AnalyticTransfer.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.AnalyticTransfer.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.AnalyticTransfer.unbounded (f : ℤ → ℝ) (hf : 0 < f 2) (s : ℝ) (hs : 0 < s) (C : ℝ) (B : ℕ) :
+  ∃ x y,
+    0 < y ∧
+      y < x ∧
+        x < 1 / (↑B + 1) ^ 2 ∧
+          x.num = 2 ∧
+            y.num = 1 ∧
+              greedyUnitFractionRem {d | IsSquare d} x 0 = y ∧
+                greedyUnitFractionRem {d | IsSquare d} x 1 = 0 ∧
+                  greedyUnitFractionRem {d | IsSquare d} y 0 = 0 ∧
+                    C * OMA.AnalyticTransfer.weight f s y < OMA.AnalyticTransfer.weight f s x
+
+PASS 3 theorems
+
+proofs/analytic/Visible.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/VisibleAudit.lean
+'OMA.Visible.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Visible.ordered_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Visible.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Visible.stop_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.Visible.projected_count (b : ℕ) (s : Finset ℕ) (t : ℕ → ℕ) (h1 : ∀ a ∈ s, a < b)
+  (h2 : ∀ a ∈ s, greedyUnitFractionRem {d | IsSquare d} (↑a / ↑b) (t a) = 0) :
+  have P := fun a => OMA.Visible.value (OMA.Visible.keep b (OMA.Visible.trace {d | IsSquare d} (↑a / ↑b) (t a)));
+  (Finset.image P s).card = s.card
+'OMA.Visible.projected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 5 theorems
+
+proofs/contrarian/DegreeEscape.lean with appended inspection commands
+$ flock /tmp/math-sprint-lean-build.lock lake env lean /tmp/lab-c-lean-0gciwdzs/DegreeEscapeAudit.lean
+'OMA.DegreeEscape.odd_factor' depends on axioms: [propext, Quot.sound]
+'OMA.DegreeEscape.degree_bound' depends on axioms: [propext, Quot.sound]
+'OMA.DegreeEscape.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DegreeEscape.octic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DegreeEscape.octic_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.DegreeEscape.degree_bound (d : ℕ → ℕ) (L C : ℕ) (hr : ∀ i < L, 2 * d (i + 1) = 3 * d i ∨ 2 * d (i + 1) = 5 * d i)
+  (hp : 0 < d L) (ht : ∃ k b, d L = 2 ^ k * b ∧ b ≤ C) : 3 ^ L ≤ C
+
+PASS 5 theorems
+PASS 47 theorems in 7 files. All reported axioms belong to ['Classical.choice', 'Quot.sound', 'propext'].
+3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0] SymPy 1.14.0
+
+$ python3 -B experiments/analytic/check_moment.py
+Tested 2517 reciprocal-square sums and 8471 local records
+Four-lift cases 1
+Repeated-symbol cases 422
+Pivot example: 1108 strict words covering all target units at the tested primes
+
+$ python3 -B experiments/analytic/check_transfer.py
+Pell: 32 CRT instances and a strict word of 26 roots, final root bits 172743
+edge P=101, e=2, first roots [10201, 1067430], final root bits 376
+edge P=101, e=3, first roots [1030301, 1078282205], final root bits 383
+edge P=103, e=2, first roots [10609, 1174173], final root bits 390
+edge P=103, e=2, first roots [10609, 1174173], final root bits 396
+edge P=103, e=3, first roots [1092727, 1293938646], final root bits 396
+edge P=103, e=3, first roots [1092727, 1293938646], final root bits 403
+edge P=107, e=2, first roots [11449, 1385670], final root bits 403
+edge P=107, e=2, first roots [11449, 1385670], final root bits 410
+edge P=107, e=2, first roots [11449, 1385670], final root bits 410
+edge P=107, e=2, first roots [11449, 1385670], final root bits 416
+edge P=107, e=3, first roots [1225043, 1383175794], final root bits 410
+edge P=107, e=3, first roots [1225043, 1383175794], final root bits 416
+edge P=107, e=3, first roots [1225043, 1383175794], final root bits 416
+edge P=107, e=3, first roots [1225043, 1383175794], final root bits 423
+Radial: 14 strict edges on a binary tree of denominator products
+
+$ python3 -B experiments/atg/check.py
+stable integer mass lists tested: 256340
+exact profile constants checked
+explicit greedy profile length: 12
+
+$ python3 -B experiments/contrarian/check.py
+P0(u,0) = (u - 1)**2*(u + 1)**2/16
+P0(u,1) = (u**2 - 5)**2/16
+P0(u,-1) = (u - 3)*(u - 1)*(u + 1)*(u + 3)/16
+P1(u,0) = (u - 1)**4*(u + 1)**4/256
+P1(u,1) = (u**4 - 34*u**2 + 257)**2/256
+P1(u,-1) = (u - 5)*(u - 3)*(u + 3)*(u + 5)*(u**2 - 17)**2/256
+Symbolic identities passed. Exact even and odd transitions: [17076, 16660]
+
+$ python3 -B experiments/check_gap.py
+Exact rational gap search {'starting gaps': 104288, 'pairs': 6308, 'nonintegral pairs': 5828, 'negative c': 60, 'triples': 3074, 'nonintegral triples': 2800}
+All four moving-coefficient equations and all 33 dimension bounds passed
+
+$ python3 -B experiments/pellprobe.py
+Laurent expansions and identities passed
+Remaining degree lists after the leading comparison, all pass the retained point count [(1, 2, 3), (1, 2, 3, 5), (1, 2, 3, 6), (1, 2, 4, 6), (1, 2, 4, 7), (1, 2, 5, 8), (1, 2, 6, 9)]
+PASS for the listed Lean declarations and finite tests. No verification of a disproof or of the asymptotic paper arguments.

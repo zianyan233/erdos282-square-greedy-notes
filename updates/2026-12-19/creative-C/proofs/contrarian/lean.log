@@ -1,0 +1,5 @@
+'OMA.DegreeEscape.odd_factor' depends on axioms: [propext, Quot.sound]
+'OMA.DegreeEscape.degree_bound' depends on axioms: [propext, Quot.sound]
+'OMA.DegreeEscape.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DegreeEscape.octic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DegreeEscape.octic_node' depends on axioms: [propext, Classical.choice, Quot.sound]

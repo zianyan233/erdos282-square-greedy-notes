@@ -37,3 +37,7 @@ lake env lean /path/to/this/repo/lean/PrimeSlice.lean
 
 Yuanhongde Wang · [ORCID](https://orcid.org/0009-0002-0915-1481) · MIT License.
 AI-assisted research notes and formalization. No claim of solving Erdős Problem #282 or priority is made.
+
+## 2026-12-19 Update
+
+Additional verified partial results (343+ new Lean 4 standard-axiom theorems across `updates/2026-12-19/`) are archived under [`updates/2026-12-19/`](updates/2026-12-19/) — including global cutoff `Q^{2.25}`, survival past `q^{4.21}`, iterated prime-recurrence cascade, Lean-verified conditional disproofs (`StrictOrbit.lean`, `Recycling.lean`), and the exact 3-step squarefree classification `{3/10, 3/65, 3/442}` (`Markov.lean`). Erdős #282 (squares) remains open.

@@ -1,0 +1,282 @@
+Erdos 282 squares, strict recurrence and inverse series
+Sat Dec 19 10:07:57 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+Square reference 3bf1b7de32fa44d5716ebda65326b113a971d9bf
+8f16bcd67af9f8d86fef1cd7e5eeca7a6c8df015c36dbe020d4ba3306aefab1d  sq-repo/lean/GreedyTransfer.lean
+02df10e679ee8ff1aa2bda5c2d55490f01975c38e9e7c068ee77a9fef31c690c  sq-repo/lean/LocalObstructions.lean
+59c0bd8dda31063b8e916176d8645c3670681fb32a6adf7e4efe40c8e43694e0  proofs/StrictOrbit.lean
+24ffa07881f2f101c96c217a0ec6884da509b8b9a32de1af6d1083a6c14d32b2  quadratic/PellStep.lean
+8d028a8ad819f638c53f76d714df1ebccb1ad1e60ac06b179b40134fa1c09984  quadratic/PellTail.lean
+79661cf5036e6be86f8d7ed7656c3482ff748bd563445cf3387d2b81f8da37a3  wildcard/HalfIntegral.lean
+77fa6aa829e489f7777fb6b7026f5230406327d4ffcb48f03c0f5c45dba77c04  experiments/endpoint.py
+800fdceeaf6c888341523a2ad755318e895361c2c5c9eb1ac401fa751770f829  experiments/strict.py
+17560f3d1b9aacb2a63122c13bcebf81660ac44bae8ecb9961429144fb258c1c  experiments/three_states.py
+7a97c8ad234f452226bf1dc8b4f1b63b746d79db92682af43ca20845d08ad0ca  quadratic/probe.py
+88667fea16f81c7321aa2ad76830e65865396f0694c6108c5586b0b9b6caecd5  wildcard/check.py
+5bdf32822d004b32b2b50a11c709a74df86c055756dbc2e9e5d2b72d04e56357  inverse/check.py
+aa2f92580d3904b7e02d9ec277f38a44b5f7f7ab8e8630bb6ddfa45016a8ad51  inverse/cluster.py
+714a30583ad3198b991a6778c7c77fd4e70ccb69919370305a4351a4c992e213  inverse/formal.py
+Source scan passed
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling reference sq-repo/lean/GreedyTransfer.lean
+Compiling reference sq-repo/lean/LocalObstructions.lean
+Checking proofs/StrictOrbit.lean
+'OMA.StrictOrbit.m_step' depends on axioms: [propext]
+'OMA.StrictOrbit.n_pos' depends on axioms: [propext]
+'OMA.StrictOrbit.m_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.a_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.a_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.growth_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.pair_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.r_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.r_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.r_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.one_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.r_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.spike_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.avoids_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.disproof_of_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.disproof_of_weighted_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.disproof_of_eventual_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.frequent_spikes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.seed_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.seed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.seed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.recycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.disproof_of_either_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.frequent_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.disproof_of_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.StrictOrbit.frequent_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking quadratic/PellStep.lean
+'_private.PellStep.0.OMA.PellExtension.nonsquare_scaled' depends on axioms: [propext, Quot.sound]
+'OMA.PellExtension.congruent_pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PellStep.0.OMA.PellExtension.sq_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PellExtension.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking quadratic/PellTail.lean
+'_private.PellTail.0.OMA.PellExtension.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PellTail.0.OMA.PellExtension.one_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PellExtension.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PellTail.0.OMA.PellExtension.rise_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PellTail.0.OMA.PellExtension.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PellTail.0.OMA.PellExtension.square_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PellTail.0.OMA.PellExtension.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PellExtension.squareclass_approximants' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking wildcard/HalfIntegral.lean
+'OMA.HalfIntegral.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.small_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.link_of_remainders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 55 Lean theorem axiom audits in four new modules.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+OMA.StrictOrbit.disproof_of_eventual_gcd
+  (h : ∀ᶠ (i : ℕ) in Filter.atTop, OMA.StrictOrbit.g i ^ 5 ≤ OMA.StrictOrbit.n i) :
+  ¬∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0
+OMA.StrictOrbit.disproof_of_either_test
+  (h :
+    ∀ᶠ (i : ℕ) in Filter.atTop,
+      4 * (4 ^ i) ^ 2 * OMA.StrictOrbit.g i ^ 4 ≤ OMA.StrictOrbit.n i ∨
+        ¬OMA.StrictOrbit.n (i + 1) - 1 ∣ OMA.StrictOrbit.M (i + 1)) :
+  ¬∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0
+OMA.StrictOrbit.seed_positive (h : ∀ (i : ℕ), OMA.StrictOrbit.g i ^ 5 ≤ OMA.StrictOrbit.n i) (t : ℕ) :
+  0 < Erdos282.greedyUnitFractionRem {k | IsSquare k} (1 / 2 ^ 87) t
+OMA.StrictOrbit.frequent_joint
+  (h :
+    ∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0)
+  (j : ℕ) :
+  ∃ i,
+    j ≤ i ∧
+      OMA.StrictOrbit.n i < 4 * (4 ^ i) ^ 2 * OMA.StrictOrbit.g i ^ 4 ∧
+        OMA.StrictOrbit.n (i + 1) - 1 ∣ OMA.StrictOrbit.M (i + 1)
+OMA.StrictOrbit.disproof_of_overlap
+  (h : ∀ᶠ (i : ℕ) in Filter.atTop, OMA.StrictOrbit.history i * OMA.StrictOrbit.g i < OMA.StrictOrbit.n i) :
+  ¬∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0
+OMA.StrictOrbit.frequent_overlap
+  (h :
+    ∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0)
+  (j : ℕ) :
+  ∃ i,
+    j ≤ i ∧
+      OMA.StrictOrbit.n i < 4 * (4 ^ i) ^ 2 * OMA.StrictOrbit.g i ^ 4 ∧
+        OMA.StrictOrbit.n (i + 1) - 1 ∣ OMA.StrictOrbit.M (i + 1) ∧
+          OMA.StrictOrbit.n i ∣ OMA.StrictOrbit.history i * OMA.StrictOrbit.g i
+OMA.PellExtension.squareclass_approximants {x P : ℚ} (hw : OMA.inWindow x) {N : ℕ}
+  (hr : 0 < Erdos282.greedyUnitFractionRem OMA.sq x N) (hP : P < x) (ε : ℚ) (he : 0 < ε) (m : ℕ) (hm : 0 < m) :
+  ∃ y b,
+    OMA.inWindow y ∧
+      0 < y ∧
+        y < x ∧
+          x - y < ε ∧
+            0 < Erdos282.greedyUnitFractionRem OMA.sq y N ∧
+              0 < b ∧
+                IsSquare b ∧
+                  y.num ≡ x.num [ZMOD ↑m] ∧
+                    y.den ≡ x.den [MOD m] ∧
+                      y.den = x.den * b ∧
+                        (∀ i ≤ N,
+                            y - Erdos282.greedyUnitFractionRem OMA.sq y i =
+                                x - Erdos282.greedyUnitFractionRem OMA.sq x i ∧
+                              (Erdos282.greedyUnitFractionRem OMA.sq y i).num ≡
+                                  (Erdos282.greedyUnitFractionRem OMA.sq x i).num [ZMOD ↑m] ∧
+                                (Erdos282.greedyUnitFractionRem OMA.sq y i).den ≡
+                                    (Erdos282.greedyUnitFractionRem OMA.sq x i).den [MOD m] ∧
+                                  (Erdos282.greedyUnitFractionRem OMA.sq y i).den =
+                                    (Erdos282.greedyUnitFractionRem OMA.sq x i).den * b) ∧
+                          Erdos282.greedyUnitFractionRem OMA.sq y =ᶠ[Filter.atTop] 0 ∧
+                            P < y ∧ ∃ q, y - P = (x - P) * q ^ 2
+OMA.HalfIntegral.escape (N U : ℕ → ℤ) (hu : ∀ (i : ℕ), 0 < U i) (hn : ∀ (i : ℕ), U i < N i)
+  (cut : ∀ (i : ℕ), (N i - 1) ^ 2 < N i ^ 2 - U i ^ 2)
+  (tx : ∀ (i : ℕ), 1 / (↑(N i) ^ 2 - ↑(U i) ^ 2) - 1 / ↑(N i) ^ 2 = 1 / (↑(N (i + 1)) ^ 2 - ↑(U (i + 1)) ^ 2)) :
+  ∃ i, ¬U i ∣ 2 * N i
+3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0] python-flint 0.9.0
+Running experiments/strict.py
+index  n_bits   A_bits   M_bits   shifted_gcd  history_gcd  actual_n_if_small
+    0       44       43       88             2            2  12439554047902
+    1       67      110      154             1            1  97880513590188246813
+    2      100      206      254             1            1  
+    3      151      355      404             1            2  
+    4      226      580      630             1           12  
+    5      340      920      969             8          136  
+    6      509     1426     1478             1           47  
+    7      765     2191     2242             3            3  
+    8     1147     3338     3388             1            4  
+    9     1720     5058     5107             1            4  
+   10     2579     7632     7686             1         1904  
+   11     3870    11501    11555             1           12  
+   12     5805    17304    17360             1            2  
+   13     8708    26013    26067            22            2  
+   14    13061    39067    39128             1           41  
+   15    19595    58662    58722             1            1  
+   16    29392    88053    88114            14          210  
+   17    44087   132137   132200             1            9  
+   18    66132   198267   198332             4            4  
+   19    99199   297466   297530             1          143  
+   20   148798   446261   446327             3            9  
+   21   223197   669458   669524             1           11  
+   22   334795  1004252  1004318            11           11  
+   23   502192  1506444  1506509             1        15821  
+   24   753288  2259731  2259796             1            5  
+   25  1129931  3389662  3389727             1            1  
+   26  1694896  5084555  5084622             3            3  
+   27  2542345  7626898  7626967             1            1  
+   28  3813518  11440416  11440484             1            1  
+   29  5720276  17160692  17160760             6           96  
+Checked 30 adjacent pairs, max shifted gcd 22, n_30 bits 8580414.
+Max history gcd 15821, max product of the two gcds 15821.
+A_bits and M_bits refer to the state after the displayed subtraction.
+All checks concern a finite prefix.
+Running experiments/endpoint.py
+Apery n=2 d=4, reduced denominator 76, x numerator sha256 prefix 0e17daca5f3e175f448b
+  Consecutive roots 2..5069 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 5475, 349252, 409965005, 20216801365509, 131280870111774874862, 100b/83539bacf160e4b0d183
+  Positive after 5074 subtractions at x, 5075 at 1+x
+Apery n=4 d=8, reduced denominator 6672, x numerator sha256 prefix 02858890babfa9bddcfa
+  Consecutive roots 2..70970140 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 72241202, 1010473429196, 1563666869269048259, 92b/ed2a26de5cf2f3e78f01, 138b/dacfc27c2b495275f94c, 207b/610a99359996ffe47c6a
+  Positive after 70970145 subtractions at x, 70970146 at 1+x
+Apery n=6 d=12, reduced denominator 75570480, x numerator sha256 prefix b9487deb82184f389cb4
+  Consecutive roots 2..1041504555527 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 2558112175601, 22472496324552588756, 97b/49fd71d30ee1fc7bfd43, 145b/35fae18e4febb1ce4641, 217b/09983e9a83b1743200ea, 326b/da317c9a3c5459c55f02
+  Positive after 1041504555532 subtractions at x, 1041504555533 at 1+x
+decimal d=5, reduced denominator 100000, x numerator sha256 prefix 59b326fb5199a9942a35
+  Consecutive roots 2..245890 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 612154, 6119825446, 589061482279550, 37518429039824353391977, 115b/9ad3bb58a082ceb68c31, 174b/a2374ba568df10f49d48
+  Positive after 245895 subtractions at x, 245896 at 1+x
+decimal d=20, reduced denominator 100000000000000000000, x numerator sha256 prefix af646632af85a9cb5f92
+  Consecutive roots 2..414050103600830533034 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 700483401384132054111, 104b/ca6aced033d46a9a7cea, 156b/b70471d4631cb492003d, 234b/dd2ed9b81de4f52168cd, 350b/b9fc5d0a3737d4ac2892, 526b/626400776f3a2d19c39b
+  Positive after 414050103600830533039 subtractions at x, 414050103600830533040 at 1+x
+decimal d=60, reduced denominator 500000000000000000000000000000000000000000000000000000000000, x numerator sha256 prefix 619aac25ecdc44be2439
+  Consecutive roots 2..4359767918344926484409515916861639221912588596577682291522884 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 202b/8c0281c696866f7064ba, 304b/759eea2360d285a4f12a, 457b/38303778be14e3c3613a, 685b/07eff207dd5e54bb0c25, 1027b/0cc0255068baff89a276, 1541b/2c59887a0a3fc9a88b9e
+  Positive after 4359767918344926484409515916861639221912588596577682291522889 subtractions at x, 4359767918344926484409515916861639221912588596577682291522890 at 1+x
+decimal d=128, reduced denominator 25000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, x numerator sha256 prefix 497be9b909def38194b5
+  Consecutive roots 2..142755016164625052083607151615258028588290330199759503069843267984731848817331652154511391409831851759345008547761221879040974411 inclusive, then 6 strict greedy steps
+  Post-skip roots (large ones as bits/sha256 prefix) 426b/f8c03f83cd0427e0aed7, 639b/6c26b2b6161a6b8f9782, 960b/740e940e554ac1105742, 1439b/0f5d7a86789592ad8065, 2159b/87d698bde9de55c46dde, 3238b/1d4f1212cea142ab9540
+  Positive after 142755016164625052083607151615258028588290330199759503069843267984731848817331652154511391409831851759345008547761221879040974416 subtractions at x, 142755016164625052083607151615258028588290330199759503069843267984731848817331652154511391409831851759345008547761221879040974417 at 1+x
+1/1^2 + 1/(2^1024-1), first seven subsequent root bit lengths [513, 1025, 1536, 2561, 4612, 8715, 16922]
+1/2^2 + 1/(2^1536-1), first seven subsequent root bit lengths [769, 1537, 2304, 3841, 6916, 13067, 25370]
+1/97^2 + 1/(2^2048-1), first seven subsequent root bit lengths [1025, 2049, 3072, 5121, 9220, 17419, 33818]
+Running experiments/three_states.py
+Descent classes passing mod 3 and 5 [(-1, -1, 1), (-15, -6, 10), (1, 1, 1), (15, 6, 10)]
+E(F_7) has 8 points including infinity
+E(F_11) has 8 points including infinity
+19/36 initial roots [2, 3, 4, 5, 6, 7, 8, 54, 280, 5346, 529227, 10373378414]
+Positive through 30 steps, last root bits 50558
+Running wildcard/check.py
+HalfIntegral.lean sha256 79661cf5036e6be86f8d7ed7656c3482ff748bd563445cf3387d2b81f8da37a3
+Integral parameters d <= 1536 {'valid': 884351, 'R': 767, 'H': 441600, 'B': 5}
+First (n,u,d,m,v,e) in each branch {'R': (2, 1, 4, 4, 2, 4), 'H': (4, 2, 4, 7, 1, 14), 'B': (63, 7, 18, 564, 24, 47)}
+A link checked with n=24, u=48/23, m=275, v=5
+197 formal B to A transfers checked with rational roots, each failing at least one integrality test
+Running inverse/check.py
+F3 monic denominator degrees 0..4  pairs=7381  proper with cube denominators=21  numerator tests=1053
+Degree normalization and contradictory inequalities  pairs=160000
+independent bases  exact growth check=14 roots  first four=[41, 434, 33497, 80621576]  last root bit length=6383
+power  exact greedy prefix=14 roots  first four=[223, 7793, 10077913, 470184985223]  last root bit length=9423
+Chebyshev  exact greedy prefix=14 roots  first four=[223, 7793, 7762591, 304316816561]  last root bit length=9270
+weighted  exact greedy prefix=14 roots  first four=[222, 7794, 5038956, 235092492612]  last root bit length=9417
+positive-valuation  exact greedy prefix=14 roots  first four=[222, 7794, 3359304, 156728328408]  last root bit length=9413
+Running inverse/cluster.py
+Hyperbolic products checked 5454
+Alternating exchange roots [1, 2, 9, 41, 7658, 1430365, 382142431063447]
+Last of 18 roots has bit length 55346
+Strict greedy cuts verified on the suffix starting at 2, with tail allowance.
+Running inverse/formal.py
+summary False total 289016 {'finite': 1532, 'negative': 175352, 'nonsquare': 111381, 'Pell': 751}
+summary True total 289016 {'finite': 1610, 'negative': 149954, 'nonsquare': 136876, 'Pell': 576}
+Running quadratic/probe.py in a temporary directory
+Certified lower boundary approximation 64493406684822643647241516664602518921894990120679843773555822937000747040320087/100000000000000000000000000000000000000000000000000000000000000000000000000000000
+orbit rows 392 seeds 16 terminal seeds ['1 + 10^-80']
+status {'positive': 391, 'zero': 1}
+form {'principal': 80, 'even-e': 41, 'nonprincipal': 182, 'unreduced': 88}
+cf {'legendre': 7, 'rational': 2, 'excluded': 370, 'other': 12}
+Hilbert +1 tests 4301 Legendre tests 323
+terminator rows 204 seeds 51 terminal seeds []
+status {'positive': 153, 'zero': 51}
+form {'principal': 152, 'nonprincipal': 1}
+cf {'excluded': 102, 'legendre': 51}
+Hilbert +1 tests 1683 Legendre tests 199
+Pell one-step example x = 1/2, y = 970225/3880898 roots 2 2786 modulus 2
+Pell two-step example x = 3/8 roots in bits [2, 214, 13899] positive square ratio verified modulus 2
+sq-repo/lean/GreedyTransfer.lean: OK
+sq-repo/lean/LocalObstructions.lean: OK
+proofs/StrictOrbit.lean: OK
+quadratic/PellStep.lean: OK
+quadratic/PellTail.lean: OK
+wildcard/HalfIntegral.lean: OK
+experiments/endpoint.py: OK
+experiments/strict.py: OK
+experiments/three_states.py: OK
+quadratic/probe.py: OK
+wildcard/check.py: OK
+inverse/check.py: OK
+inverse/cluster.py: OK
+inverse/formal.py: OK
+Sat Dec 19 10:09:46 UTC 2026
+PASS. Lean implications and finite checks only. No infinite gcd bound or unconditional resolution has been proved. Paper arguments are outside this audit.
