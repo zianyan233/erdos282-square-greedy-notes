@@ -1,0 +1,27 @@
+Reduced-residue and reset tests {'prime checks': 255032, 'lists': 14894, 'double split': 7860, 'dyadic three': 539, 'higher levels': 3}
+Ordinary input sample {'denominators': 37, 'inputs': 921, 'stops by 14': 0, 'windows': 2763, 'passed 0.23': 2763, 'passed 0.04': 2763}
+Smallest best relative weights 0.924964 0.924964
+Exact ledgers for consecutive roots up to 100000000
+step seen solitary paired paid reset nontrivial no-new-on-nontrivial half mean-log-share
+1 921 0 0 0 0 0 0 0 0.0000
+2 921 436 0 0 0 0 0 0 0.4171
+3 921 696 52 66 14 66 39 21 0.4100
+4 921 816 140 149 40 147 52 71 0.4231
+5 919 885 221 181 46 181 52 88 0.4521
+6 851 843 289 212 52 212 67 89 0.4512
+7 402 402 160 102 30 102 12 54 0.4964
+8 1 1 0 0 0 0 0 0 0.1121
+K  weighted-first/K weighted-second/K total/(3K)
+100 0.783813 0.313225 0.365679
+1000 0.930221 0.444318 0.458180
+10000 0.980074 0.510422 0.496832
+100000 0.993912 0.501406 0.498439
+1000000 0.997519 0.500033 0.499184
+Dyadic examples with joint 3 and 7 repayment
+delay   s   u   terms   log2(q)   gcd(last pair)/2^s
+0 42 91 5 182 21
+1 63 133 6 266 21
+3 105 217 8 434 21
+6 378 763 11 1526 21
+10 1869 3745 15 7490 21
+Joint 3 and 7 repayment, split quotient 5, three delays, log2(q) = 770

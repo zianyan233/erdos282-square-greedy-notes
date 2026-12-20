@@ -1,0 +1,13 @@
+Dyadic criterion checked modulo 512 through E=6, and by enumeration.
+Odd-prime residue counts checked through p < 200.
+Sharp five-term local bound attained by an exact greedy word.
+Dyadic word verified 3 5 22 67 112 length 3 input bits 177 225
+Dyadic word verified 9 5 162 487 812 length 3 input bits 1294 1625
+Dyadic word verified 27 5 1462 4594 7519 length 3 input bits 12105 15039
+Dyadic word verified 3 25 62 188 313 length 3 input bits 499 627
+Dyadic word verified 9 25 187 575 950 length 3 input bits 1520 1901
+Dyadic word verified 27 125 1562 4833 7958 length 3 input bits 12783 15917
+Dyadic word verified 81 5 0 28297 54542 length 13 input bits 109081 109085
+Several inert primes, checked modulo P² (3, 11)
+Several inert primes, checked modulo P² (3, 11, 19)
+Several inert primes, checked modulo P² (11, 43, 59, 67)

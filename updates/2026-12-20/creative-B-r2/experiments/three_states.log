@@ -1,0 +1,5 @@
+Descent classes passing mod 3 and 5 [(-1, -1, 1), (-15, -6, 10), (1, 1, 1), (15, 6, 10)]
+E(F_7) has 8 points including infinity
+E(F_11) has 8 points including infinity
+19/36 initial roots [2, 3, 4, 5, 6, 7, 8, 54, 280, 5346, 529227, 10373378414]
+Positive through 30 steps, last root bits 50558

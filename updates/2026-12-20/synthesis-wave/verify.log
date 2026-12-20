@@ -1,0 +1,195 @@
+Greedy reciprocal squares | local verification
+Sat Dec 19 11:40:10 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Python 3.12.3
+python-flint 0.9.0 FLINT 3.6.0
+f2eded850016774ae2bd68282bc3dc8559bd4b7846c3c2bcc4baaee98c7c847f  proofs/DebtBridge.lean
+822c840b00b448d0b51f7c44df1be517403887827d57f71437ea1f3191667f63  proofs/DebtGate.lean
+139b3e540a560461e292d310f19cbcbcf9a90bcef11ed5b85d5169ac89f08a89  proofs/DebtOverlap.lean
+1892013496bd29dac63977153c51a7ed8675120c15ec3e01faf52aafbdd94873  proofs/Disclosure.lean
+a333f554b69516172c1d6bdf545f94d40bdcd6c58f9541824a4f49a35542e636  proofs/Dyadic.lean
+fef67f42071d09273a16a8e3c11988a454df9aace4980c133e318c089a5f1597  proofs/GreedyDebt.lean
+fc0f034acfdd9677628a2976f6ff38d8ac75374f0d3d147abc93d164823ff3b7  proofs/InertDebt.lean
+f081478153c01aa3db5146e4f2dc74dc349d31cd6313b1ff75a6e4e5e6d938cf  proofs/Passage.lean
+ce1998e79a5d054c589d8dafc531f5d305fcf752e222f0a25b52bf117b2c9e96  proofs/ResidueDebt.lean
+8dfe18e48b7f592030086c464da5908d24c84a3a86c102431bbc1c0e582834e2  proofs/TerminalLCM.lean
+4227795bf3391a6ed552adb3a04a61c08567ca77dba6693aa859218b8709fc9c  counting/check.py
+2af620fc656881360158b403a648f20f7b7ec010d517289fb4991161cbd973e4  orbits/checks.py
+d30ebd074139e2e7b3091cfb9b2ae9a61773e0a2dfb23cb95dda52b962785111  orbits/replay.py
+e8e1571d1f3b622461957d0bf6ce61e4919c7ef6ddf285f89ff11adb8e4538ed  experiments/disclosure.py
+55726131bebacfcda310b251954b6d57a7714b5ac322650042f742af9c3a7d35  verify.sh
+Proof source scan passed.
+Checking proofs/TerminalLCM.lean
+Checking proofs/InertDebt.lean
+Checking proofs/DebtOverlap.lean
+Checking proofs/GreedyDebt.lean
+Checking proofs/ResidueDebt.lean
+Checking proofs/DebtBridge.lean
+Checking proofs/Dyadic.lean
+Checking proofs/DebtGate.lean
+Checking proofs/Disclosure.lean
+Checking proofs/Passage.lean
+'OMA.TerminalLCM.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.denominator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.cancelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.debt_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.debt_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.le_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.copies_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.copies_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.reset_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.reset_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.after_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.last_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.prime_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.split_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.pair_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.coprime_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.GreedyDebt.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.GreedyDebt.Ready.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.GreedyDebt.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.GreedyDebt.Run.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.GreedyDebt.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.GreedyDebt.Run.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.solitary_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.dyadic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.dyadic_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.dyadic_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.copies_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.debt_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.growth_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ResidueDebt.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.maxima_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtBridge.with_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dyadic.odd_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dyadic.at_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dyadic.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Dyadic.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtGate.gate' depends on axioms: [propext, Quot.sound]
+'OMA.DebtGate.scale_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtGate.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Disclosure.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Disclosure.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Disclosure.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Disclosure.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Disclosure.partial_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Disclosure.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Passage.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Passage.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Passage.passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Passage.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Standard axioms or none in all 73 theorems from 10 local modules.
+Checking counting identities and examples
+Reduced-residue and reset tests {'prime checks': 255032, 'lists': 14894, 'double split': 7860, 'dyadic three': 539, 'higher levels': 3}
+Ordinary input sample {'denominators': 37, 'inputs': 921, 'stops by 14': 0, 'windows': 2763, 'passed 0.23': 2763, 'passed 0.04': 2763}
+Smallest best relative weights 0.924964 0.924964
+Exact ledgers for consecutive roots up to 100000000
+step seen solitary paired paid reset nontrivial no-new-on-nontrivial half mean-log-share
+1 921 0 0 0 0 0 0 0 0.0000
+2 921 436 0 0 0 0 0 0 0.4171
+3 921 696 52 66 14 66 39 21 0.4100
+4 921 816 140 149 40 147 52 71 0.4231
+5 919 885 221 181 46 181 52 88 0.4521
+6 851 843 289 212 52 212 67 89 0.4512
+7 402 402 160 102 30 102 12 54 0.4964
+8 1 1 0 0 0 0 0 0 0.1121
+K  weighted-first/K weighted-second/K total/(3K)
+100 0.783813 0.313225 0.365679
+1000 0.930221 0.444318 0.458180
+10000 0.980074 0.510422 0.496832
+100000 0.993912 0.501406 0.498439
+1000000 0.997519 0.500033 0.499184
+Dyadic examples with joint 3 and 7 repayment
+delay   s   u   terms   log2(q)   gcd(last pair)/2^s
+0 42 91 5 182 21
+1 63 133 6 266 21
+3 105 217 8 434 21
+6 378 763 11 1526 21
+10 1869 3745 15 7490 21
+Joint 3 and 7 repayment, split quotient 5, three delays, log2(q) = 770
+Restored 1364 inert contacts. 64 split contacts lose a digit.
+Limiting x from the fourth earlier group 177147/41336
+Exact rational route checks {'direct': 3487, 'whole': 1473, 'partial': 40}
+Checking the two strict orbits and regenerating both cut ledgers
+Dyadic false positive at 1939857/2^24 checked.
+1/2^1: 41 positive roots, last has 7264582 bits.
+  Complete D2 through cut 16, complete D1 throughout.
+  Final D2 known bits, D1, unresolved cofactors, 3 mod 4 among them: 459 7037 25 12
+  D2 bits lower bound including unresolved residues: 631.
+  Verified pair cuts 6..40.
+  gate_fails: 35/35
+  known_D2_missed: 35/35
+  quotient_equal_lcm: 0/35
+  quotient_equal_product: 0/35
+  At cut 41: v2(r)=-12, odd unit mod 8=7, v3(r)=-5, pair test=dyadic.
+  Any termination has length >= 45.
+1/2^87: 30 positive roots, last has 5720276 bits.
+  Complete D2 through cut 5, complete D1 throughout.
+  Final D2 known bits, D1, unresolved cofactors, 3 mod 4 among them: 374 47 25 13
+  D2 bits lower bound including unresolved residues: 560.
+  Verified pair cuts 0..29.
+  gate_fails: 30/30
+  known_D2_missed: 29/30
+  quotient_equal_lcm: 0/30
+  quotient_equal_product: 0/30
+  At cut 30: v2(r)=-87, odd unit mod 8=1, v3(r)=-1, pair test=odd-den-3.
+  Any termination has length >= 33.
+Dyadic criterion checked modulo 512 through E=6, and by enumeration.
+Odd-prime residue counts checked through p < 200.
+Sharp five-term local bound attained by an exact greedy word.
+Dyadic word verified 3 5 22 67 112 length 3 input bits 177 225
+Dyadic word verified 9 5 162 487 812 length 3 input bits 1294 1625
+Dyadic word verified 27 5 1462 4594 7519 length 3 input bits 12105 15039
+Dyadic word verified 3 25 62 188 313 length 3 input bits 499 627
+Dyadic word verified 9 25 187 575 950 length 3 input bits 1520 1901
+Dyadic word verified 27 125 1562 4833 7958 length 3 input bits 12783 15917
+Dyadic word verified 81 5 0 28297 54542 length 13 input bits 109081 109085
+Several inert primes, checked modulo P² (3, 11)
+Several inert primes, checked modulo P² (3, 11, 19)
+Several inert primes, checked modulo P² (11, 43, 59, 67)
+Matched orbits/half.csv
+Matched orbits/power87.csv
+Matched orbits/checks.log
+Matched orbits/replay.log
+proofs/DebtBridge.lean: OK
+proofs/DebtGate.lean: OK
+proofs/DebtOverlap.lean: OK
+proofs/Disclosure.lean: OK
+proofs/Dyadic.lean: OK
+proofs/GreedyDebt.lean: OK
+proofs/InertDebt.lean: OK
+proofs/Passage.lean: OK
+proofs/ResidueDebt.lean: OK
+proofs/TerminalLCM.lean: OK
+counting/check.py: OK
+orbits/checks.py: OK
+orbits/replay.py: OK
+experiments/disclosure.py: OK
+verify.sh: OK
+Sat Dec 19 11:41:35 UTC 2026
+PASS. Verification covers local Lean proofs and finite replays. Asymptotics and nontermination are outside this audit.

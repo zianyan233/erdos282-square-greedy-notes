@@ -1,0 +1,4 @@
+'OMA.PellExtension.congruent_pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PellExtension.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PellExtension.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PellExtension.squareclass_approximants' depends on axioms: [propext, Classical.choice, Quot.sound]

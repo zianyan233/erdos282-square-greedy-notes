@@ -1,0 +1,6 @@
+'OMA.HalfIntegral.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.small_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.link_of_remainders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.HalfIntegral.escape' depends on axioms: [propext, Classical.choice, Quot.sound]

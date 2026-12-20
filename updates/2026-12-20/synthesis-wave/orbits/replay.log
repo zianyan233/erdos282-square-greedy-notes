@@ -1,0 +1,23 @@
+Dyadic false positive at 1939857/2^24 checked.
+1/2^1: 41 positive roots, last has 7264582 bits.
+  Complete D2 through cut 16, complete D1 throughout.
+  Final D2 known bits, D1, unresolved cofactors, 3 mod 4 among them: 459 7037 25 12
+  D2 bits lower bound including unresolved residues: 631.
+  Verified pair cuts 6..40.
+  gate_fails: 35/35
+  known_D2_missed: 35/35
+  quotient_equal_lcm: 0/35
+  quotient_equal_product: 0/35
+  At cut 41: v2(r)=-12, odd unit mod 8=7, v3(r)=-5, pair test=dyadic.
+  Any termination has length >= 45.
+1/2^87: 30 positive roots, last has 5720276 bits.
+  Complete D2 through cut 5, complete D1 throughout.
+  Final D2 known bits, D1, unresolved cofactors, 3 mod 4 among them: 374 47 25 13
+  D2 bits lower bound including unresolved residues: 560.
+  Verified pair cuts 0..29.
+  gate_fails: 30/30
+  known_D2_missed: 29/30
+  quotient_equal_lcm: 0/30
+  quotient_equal_product: 0/30
+  At cut 30: v2(r)=-87, odd unit mod 8=1, v3(r)=-1, pair test=odd-den-3.
+  Any termination has length >= 33.

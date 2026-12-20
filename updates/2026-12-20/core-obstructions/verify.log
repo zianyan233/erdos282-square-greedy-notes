@@ -1,0 +1,289 @@
+Reciprocal squares, independent local checks
+Sun Dec 20 05:00:58 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+d86291b969e4e99a8ac6bd57979a1ef16d4e98fe12512a4bad515a87dfc8b7e3  proofs/Adjacent.lean
+9b1891c663b3b45a2e10692ffbece245e69bf681d5ceecb00f96dd17220a482d  proofs/Block.lean
+5b95162891901d0447c5f28769a10773d4b4d752ad33a59e52407eaf0c47537a  proofs/Boundary.lean
+84a01cc7b3b8d02c8916c107e3f748be7f590a5988f4223c6995433bb6cb192b  proofs/Cubic.lean
+f07162bf2cd47c324e81cabebc1ca6dc59050f5d47f2ba01354d2ab2009492f1  proofs/Departure.lean
+eb39564c34c9446e76be774577bba86df379b1c33fb48545b35aaec48816567b  proofs/Elimination.lean
+85a46027d86610e0c9087264aea929e7e84fa4f0092446871f911cfe5e6842a6  proofs/Gap.lean
+82cacf9d38b193d4b4efdceb73d335df0c7a99fbd729bcad178c058dafaaa6f9  proofs/Height.lean
+e60acf0cb52acbad330e19934a2423949ff102a78722f7e87476cdc6590f4823  proofs/Inert.lean
+19d27e0dcb478ddac606023be72b0c74494bf40eb1c351ed99451ca3a6bce483  proofs/Orbit.lean
+a6686f985dec3336d6fb64cfa6453225e9ce6befff4c3b325358ea5e1ff3dd46  proofs/Pell.lean
+1491cde24cff0c00007ff02d3457cf8b1874ce7809939a2fe586203c66c0b939  proofs/Quintic.lean
+4707ebc27ee5affdcf98ad261e8c74a0127e9cce8aa16688e76257f5799e6260  proofs/ThreeFive.lean
+c72e8903c86bcc8d929e43e774989b7f992a9b424f04d35b7255e7ee0ef6226f  experiments/alternating.py
+f2360a51b81972b389170ac8d1e17417265c3f5ebcd43beb59ad14f6bd5b0fe1  experiments/cubic.py
+99b5afc92bedd20be3d5f74544f64c1e2f69895d160f7fd163735637fb7a5085  experiments/curves.py
+af487d3854ca8684f74e2ab57d816f4ee09239306cbb090023cb55358ecfcaf5  experiments/eliminate.py
+ace917a622e9739ce7f461954e4c4b204afe5289cb79102c38749022c5ca615b  experiments/nonnested.py
+2b854113739235ec090c32806dcffb471b7ec1347906d0060a630a11c8f610c8  experiments/search.py
+f39a2c38b7de1600e6350d12eae1d1b77fce220e093128eeab2c0e78d1dcc96e  experiments/shifts.py
+38a5473ec71250121221603f0a85d8fe24fb76689be14473844edd5da9c1deb4  verify.sh
+Lean source scan passed
+Checking proofs/Block.lean
+'SqBlock.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.splitOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.oddPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.neutralAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.noOddMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.squareGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.noDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.noLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.quadraticRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.quadraticCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.maximalSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlock.noSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 21 local theorem audits passed in SqBlock
+Checking proofs/Departure.lean
+'Departure.oddSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.removeLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.fourHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.afterPick' depends on axioms: [propext]
+'Departure.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.growCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.towerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.towerOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.advanceSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.exitBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.fourthHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.forcedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.forcedSuffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 17 local theorem audits passed in Departure
+Checking proofs/Height.lean
+'SqHeight.denLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.numLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.htOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.htPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.htPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.htNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.pairLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.controlAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.controlLin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.linearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.spanAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeight.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 17 local theorem audits passed in SqHeight
+Checking proofs/Gap.lean
+'SqGap.denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqGap.commonSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqGap.constantImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqGap.subHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqGap.gapBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqGap.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 6 local theorem audits passed in SqGap
+Checking proofs/Orbit.lean
+'SqOrbit.fromOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.polyGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.polynomialTransition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.polynomialOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.noRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOrbit.noRationalSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 11 local theorem audits passed in SqOrbit
+Checking proofs/Pell.lean
+'SqPell.uniqueRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.oddGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.noPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.noSquareRatios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPell.noNested' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 8 local theorem audits passed in SqPell
+Checking proofs/Inert.lean
+'SqInert.traceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.inertSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.plusUnit' depends on axioms: [propext, Quot.sound]
+'SqInert.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.simpleRest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.thirdHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.debts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.layerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.layerPeel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 15 local theorem audits passed in SqInert
+Checking proofs/Cubic.lean
+'SqCubic.cancelDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.compNZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.divideSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.doubleCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.tripleCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.oddBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.lowerFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.noScalarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCubic.noSquareGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 13 local theorem audits passed in SqCubic
+Checking proofs/Boundary.lean
+'SqBoundary.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundary.noParam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundary.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundary.noSquareDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 4 local theorem audits passed in SqBoundary
+Checking proofs/Adjacent.lean
+'SqAdjacent.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.exactOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.noCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.centerData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.oddPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.adjacentSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAdjacent.noTwoThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 10 local theorem audits passed in SqAdjacent
+Checking proofs/Elimination.lean
+'SqElim.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqElim.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqElim.noRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqElim.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 4 local theorem audits passed in SqElim
+Checking proofs/Quintic.lean
+'SqQuintic.termMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.termCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.distL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.distR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.approxDeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.errDeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.constrain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuintic.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 11 local theorem audits passed in SqQuintic
+Checking proofs/ThreeFive.lean
+'SqThreeFive.expandTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.centeredSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.shapeId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.quadData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.centeredGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.forceSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqThreeFive.noThreeFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 10 local theorem audits passed in SqThreeFive
+Python 3.12.3 python-flint 0.9.0 SymPy 1.14.0
+Checking experiments/alternating.py
+Forward seeds 64824 strict digits before cutoff/exit/hit [(0, 53), (1, 126), (2, 63829), (3, 13), (4, 649), (5, 2), (6, 123), (8, 27), (9, 2)]
+Two-step scan {'two-step links': 1064, 'exact hits': 220, 'class switches': 519, 'links along nonnested paths': 295, 'repeated digit rejected': 37}
+Longest all (length, seed, classes, root bit lengths) (8, (49, 2816), [11, None, 11, 11, 11, 11, 11, 11, 11], [4, 5, 8, 11, 19, 35, 69, 137])
+Longest nonnested (length, seed, classes, root bit lengths) (6, (1, 28), [7, 14, 7, 7, 7, 7, 7], [3, 4, 6, 8, 15, 30])
+Longest nonnested with switched block class (length, seed, classes, root bit lengths) (6, (2, 7), [14, 7, 14, 7, 7, 7, 7], [2, 3, 4, 6, 8, 15])
+Longest every class listed (length, seed, classes, root bit lengths) (6, (2, 7), [14, 7, 14, 7, 7, 7, 7], [2, 3, 4, 6, 8, 15])
+Backward {'valid pairs': 2536622, 'switches in box': 96, 'neither denominator divides the next': 12} smallest switch (height sum, x, n, m, y, Dx, Dy) (23, '3/20', 3, 6, '1/90', 15, 10)
+Checking experiments/cubic.py
+Cubic discriminant elimination degree 371
+Cubic H,N gcd factors [('2*b - 1', 3), ('b', 8)]
+Cubic S,Z gcd factors [('b', 3), ('2*b - 1', 9), ('4*b - 1', 15)]
+Cubic Q,Z gcd factors [('b', 2), ('2*b - 1', 3), ('4*b - 1', 15)]
+Cubic N,Z gcd factors [('b', 4), ('2*b - 1', 9), ('4*b - 1', 21)]
+Only b=0 survives b<1/4. There 4V/l^11=K², impossible by 2-adic order.
+Checking experiments/curves.py
+Norm classes 2,3 basis 25 ruled out 960 unresolved 0
+Norm classes 2,5 basis 25 ruled out 960 unresolved 0
+Norm classes 3,7 basis 25 ruled out 960 unresolved 0
+Elliptic A=-2,B=1,T=(0, 1) basis 12 ruled out 480 unresolved 0
+Elliptic A=0,B=-2,T=(3, 5) basis 12 ruled out 480 unresolved 0
+Elliptic A=-1,B=4,T=(1, 2) basis 12 ruled out 480 unresolved 0
+Elliptic A=1,B=6,T=(2, 4) basis 12 ruled out 480 unresolved 0
+Elliptic A=-5,B=11,T=(2, 3) basis 12 ruled out 480 unresolved 0
+Augmented rank exclusions 5280 unresolved 0
+Checking experiments/eliminate.py
+Cubic coefficient constraints [(2, 5), (4, 10), (4, 11), (4, 12)]
+Resultant degrees [28, 30, 32] common factor u**6*(u + 1)*(2*u - 1)**8/256
+Rational u candidates {-1: 1, 0: 6, 1/2: 8}
+u=-1, simultaneous constraints in x 27
+remaining rational x {}
+Checking experiments/nonnested.py
+Odd gaps 25000 by length and exit [((2, 'exit'), 192), ((3, 'exit'), 59), ((4, 'exit'), 29), ((5, 'exit'), 14), ((6, 'exit'), 8), ((7, 'exit'), 4), ((8, 'exit'), 2)]
+Steps with nonintegral ratio roots [((False, True), 258), ((True, False), 9), ((True, True), 41)]
+Longest (length, B, (root bits, gap root, ratio denominator)) 8 272714313990408192000 [(34, 16127, 1), (54, 130040064, 2), (81, 65020032, 2), (136, 32510016, 2), (247, 16255008, 2), (470, 8127504, 2), (916, 4063752, 2), (1810, 2031876, 2)]
+Checking experiments/search.py
+Rational rank tests and symbolic checks [((1, 'inconsistent'), 4500), ((1, 'tested'), 4500), ((2, 'identity'), 1), ((2, 'inconsistent'), 4399), ((2, 'tested'), 4400)]
+Distinct exact identities (roots, G1, G2, F) [('(x*y,)', '2*x**2 - 1', 'y/2', '1/(x**2*y**2 - y**2)')]
+Integral reciprocal transitions (includes hits) [(1, 15001), (2, 1421), (3, 1027), (4, 478), (5, 222), (6, 100), (7, 37), (8, 12), (9, 12)]
+First longest (length,n,d,gap bit lengths) (9, 64, 1) [1, 13, 11, 9, 7, 5, 3, 1, 894]
+Pell trials, transitions, longest (t,seed,indices) 14848 3305 (7, (2, 480, [3, 6, 12, 24, 48, 96, 96]))
+Checking experiments/shifts.py
+L= 6 shifts=  5 cancel_pi=  4 finite_tail=  2 periodic_quotient= 2
+L= 8 shifts=  7 cancel_pi=  5 finite_tail=  3 periodic_quotient= 2
+L=10 shifts=  8 cancel_pi=  6 finite_tail=  3 periodic_quotient= 3
+L=12 shifts= 13 cancel_pi= 11 finite_tail=  7 periodic_quotient= 4
+L=15 shifts= 10 cancel_pi=  6 finite_tail=  3 periodic_quotient= 3
+L=16 shifts= 15 cancel_pi= 11 finite_tail=  7 periodic_quotient= 4
+L=20 shifts= 20 cancel_pi= 16 finite_tail= 10 periodic_quotient= 6
+L=24 shifts= 29 cancel_pi= 25 finite_tail= 17 periodic_quotient= 8
+L=30 shifts= 34 cancel_pi= 30 finite_tail= 19 periodic_quotient=11
+L=36 shifts= 44 cancel_pi= 38 finite_tail= 26 periodic_quotient=12
+L=48 shifts= 61 cancel_pi= 53 finite_tail= 37 periodic_quotient=16
+L=60 shifts= 82 cancel_pi= 74 finite_tail= 52 periodic_quotient=22
+L=84 shifts=110 cancel_pi= 98 finite_tail= 68 periodic_quotient=30
+L=120 shifts=178 cancel_pi=162 finite_tail=118 periodic_quotient=44
+b= 3 n_bits=   31 m_bits=    93 first_following_v2=3 threshold=5
+b= 4 n_bits=   79 m_bits=   237 first_following_v2=0 threshold=7
+b= 5 n_bits=  191 m_bits=   573 first_following_v2=0 threshold=9
+b= 6 n_bits=  447 m_bits=  1341 first_following_v2=0 threshold=11
+b= 7 n_bits= 1023 m_bits=  3069 first_following_v2=2 threshold=13
+b= 8 n_bits= 2303 m_bits=  6909 first_following_v2=1 threshold=15
+b= 9 n_bits= 5119 m_bits= 15357 first_following_v2=0 threshold=17
+b=10 n_bits=11263 m_bits= 33789 first_following_v2=0 threshold=19
+b=11 n_bits=24575 m_bits= 73725 first_following_v2=2 threshold=21
+b=12 n_bits=53247 m_bits=159741 first_following_v2=2 threshold=23
+proofs/Adjacent.lean: OK
+proofs/Block.lean: OK
+proofs/Boundary.lean: OK
+proofs/Cubic.lean: OK
+proofs/Departure.lean: OK
+proofs/Elimination.lean: OK
+proofs/Gap.lean: OK
+proofs/Height.lean: OK
+proofs/Inert.lean: OK
+proofs/Orbit.lean: OK
+proofs/Pell.lean: OK
+proofs/Quintic.lean: OK
+proofs/ThreeFive.lean: OK
+experiments/alternating.py: OK
+experiments/cubic.py: OK
+experiments/curves.py: OK
+experiments/eliminate.py: OK
+experiments/nonnested.py: OK
+experiments/search.py: OK
+experiments/shifts.py: OK
+verify.sh: OK
+Sun Dec 20 05:07:52 UTC 2026
+PASS. Clean Lean checks, theorem dependency audits and bounded experiments.

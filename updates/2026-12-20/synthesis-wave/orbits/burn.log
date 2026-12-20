@@ -1,0 +1,41 @@
+half positive roots 42 bits 10896872 gcd 1131
+half positive roots 43 bits 16345309 gcd 34
+half positive roots 44 bits 24517963 gcd 2
+half positive roots 45 bits 36776944 gcd 3
+half positive roots 46 bits 55165416 gcd 12
+half positive roots 47 bits 82748123 gcd 6
+half positive roots 48 bits 124122185 gcd 36
+half positive roots 49 bits 186183277 gcd 44
+half raw denominator v2 93 inert numerator witness 0
+half character_p [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+half bound_fail []
+half rigid_branch [7, 9]
+half branch_if_D_dvd_g []
+half raised_two [13, 24]
+half old_miss_N 42 of 42
+half new_miss_N 19 of 42
+half triple_miss_N 42 of 42
+half triple_cap_fail 0 of 42
+half triple_upper 1 of 42
+half end cut 49 v2 -12 unit 7 v3 -5 D1 7037 D2 divisor bits 483 unknown 33
+power87 positive roots 31 bits 8580414 gcd 5
+power87 positive roots 32 bits 12870620 gcd 12
+power87 positive roots 33 bits 19305931 gcd 7458
+power87 positive roots 34 bits 28958896 gcd 180
+power87 positive roots 35 bits 43438343 gcd 16
+power87 positive roots 36 bits 65157515 gcd 5
+power87 positive roots 37 bits 97736274 gcd 72
+power87 positive roots 38 bits 146604411 gcd 3
+power87 positive roots 39 bits 219906616 gcd 24
+power87 raw denominator v2 171 inert numerator witness 0
+power87 character_p [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+power87 bound_fail [3]
+power87 rigid_branch [3]
+power87 branch_if_D_dvd_g []
+power87 raised_two []
+power87 old_miss_N 37 of 38
+power87 new_miss_N 18 of 38
+power87 triple_miss_N 38 of 38
+power87 triple_cap_fail 1 of 38
+power87 triple_upper 1 of 38
+power87 end cut 39 v2 -87 unit 1 v3 -4 D1 47 D2 divisor bits 422 unknown 34

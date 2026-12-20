@@ -1,0 +1,5 @@
+HalfIntegral.lean sha256 79661cf5036e6be86f8d7ed7656c3482ff748bd563445cf3387d2b81f8da37a3
+Integral parameters d <= 1536 {'valid': 884351, 'R': 767, 'H': 441600, 'B': 5}
+First (n,u,d,m,v,e) in each branch {'R': (2, 1, 4, 4, 2, 4), 'H': (4, 2, 4, 7, 1, 14), 'B': (63, 7, 18, 564, 24, 47)}
+A link checked with n=24, u=48/23, m=275, v=5
+197 formal B to A transfers checked with rational roots, each failing at least one integrality test

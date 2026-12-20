@@ -1,0 +1,31 @@
+8f16bcd67af9f8d86fef1cd7e5eeca7a6c8df015c36dbe020d4ba3306aefab1d  ../../sq-repo/lean/GreedyTransfer.lean
+59c0bd8dda31063b8e916176d8645c3670681fb32a6adf7e4efe40c8e43694e0  ../../proofs/StrictOrbit.lean
+e06972ad7dfe3a69de86b98982c2402e645518dbb1782e196e4288d9a5967990  Reset.lean
+1ee8ddf302702a505bbae811dcc50abcb056ffa4ac6895ccc21f64af41c6c77f  Pair.lean
+'OMA.Reset.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.axes' depends on axioms: [propext, Quot.sound]
+'OMA.Reset.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.after_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.spent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.hit_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.frequent_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.blocking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.no_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.bound_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.pair_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.estimates' depends on axioms: [propext, Quot.sound]
+'OMA.TwoCuts.final_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.no_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.every_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 26 theorems

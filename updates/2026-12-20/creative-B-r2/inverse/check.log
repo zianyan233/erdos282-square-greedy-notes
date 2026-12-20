@@ -1,0 +1,7 @@
+F3 monic denominator degrees 0..4  pairs=7381  proper with cube denominators=21  numerator tests=1053
+Degree normalization and contradictory inequalities  pairs=160000
+independent bases  exact growth check=14 roots  first four=[41, 434, 33497, 80621576]  last root bit length=6383
+power  exact greedy prefix=14 roots  first four=[223, 7793, 10077913, 470184985223]  last root bit length=9423
+Chebyshev  exact greedy prefix=14 roots  first four=[223, 7793, 7762591, 304316816561]  last root bit length=9270
+weighted  exact greedy prefix=14 roots  first four=[222, 7794, 5038956, 235092492612]  last root bit length=9417
+positive-valuation  exact greedy prefix=14 roots  first four=[222, 7794, 3359304, 156728328408]  last root bit length=9413

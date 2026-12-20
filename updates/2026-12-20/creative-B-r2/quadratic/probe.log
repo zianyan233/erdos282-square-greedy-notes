@@ -1,0 +1,13 @@
+Certified lower boundary approximation 64493406684822643647241516664602518921894990120679843773555822937000747040320087/100000000000000000000000000000000000000000000000000000000000000000000000000000000
+orbit rows 392 seeds 16 terminal seeds ['1 + 10^-80']
+status {'positive': 391, 'zero': 1}
+form {'principal': 80, 'even-e': 41, 'nonprincipal': 182, 'unreduced': 88}
+cf {'legendre': 7, 'rational': 2, 'excluded': 370, 'other': 12}
+Hilbert +1 tests 4301 Legendre tests 323
+terminator rows 204 seeds 51 terminal seeds []
+status {'positive': 153, 'zero': 51}
+form {'principal': 152, 'nonprincipal': 1}
+cf {'excluded': 102, 'legendre': 51}
+Hilbert +1 tests 1683 Legendre tests 199
+Pell one-step example x = 1/2, y = 970225/3880898 roots 2 2786 modulus 2
+Pell two-step example x = 3/8 roots in bits [2, 214, 13899] positive square ratio verified modulus 2

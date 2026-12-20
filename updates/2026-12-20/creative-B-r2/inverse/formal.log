@@ -1,0 +1,242 @@
+rounded=False  R=z^1 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-8,8]
+total 83521
+formal roots 1 exit Pell cases 21
+formal roots 1 exit finite cases 289
+formal roots 1 exit negative cases 41616
+formal roots 1 exit nonsquare cases 29988
+formal roots 2 exit Pell cases 320
+formal roots 2 exit finite cases 41
+formal roots 2 exit negative cases 5320
+formal roots 2 exit nonsquare cases 5596
+formal roots 3 exit negative cases 150
+formal roots 3 exit nonsquare cases 179
+formal roots 4 exit negative cases 1
+coefficients (-3, -8, -4, -4) degrees=[1, 2, 4, 7]  reason=negative
+
+rounded=False  R=z^1 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 3, coefficients in [-3,3]
+total 117649
+formal roots 1 exit Pell cases 33
+formal roots 1 exit finite cases 343
+formal roots 1 exit negative cases 58653
+formal roots 1 exit nonsquare cases 33516
+formal roots 2 exit Pell cases 156
+formal roots 2 exit finite cases 56
+formal roots 2 exit negative cases 14216
+formal roots 2 exit nonsquare cases 8117
+formal roots 3 exit Pell cases 20
+formal roots 3 exit finite cases 7
+formal roots 3 exit negative cases 1001
+formal roots 3 exit nonsquare cases 1494
+formal roots 4 exit negative cases 26
+formal roots 4 exit nonsquare cases 11
+coefficients (-2, -3, 2, -3, 0, 1) degrees=[1, 2, 4, 7]  reason=negative
+
+rounded=False  R=z^2 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 62
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 9528
+formal roots 1 exit nonsquare cases 3394
+formal roots 2 exit Pell cases 18
+formal roots 2 exit finite cases 17
+formal roots 2 exit negative cases 745
+formal roots 2 exit nonsquare cases 727
+formal roots 3 exit negative cases 16
+formal roots 3 exit nonsquare cases 8
+formal roots 4 exit negative cases 1
+coefficients (1, 4, -3, 0) degrees=[2, 4, 7, 11]  reason=negative
+
+rounded=False  R=z^3 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 62
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 9528
+formal roots 1 exit nonsquare cases 3394
+formal roots 2 exit Pell cases 18
+formal roots 2 exit finite cases 17
+formal roots 2 exit negative cases 744
+formal roots 2 exit nonsquare cases 728
+formal roots 3 exit negative cases 3
+formal roots 3 exit nonsquare cases 21
+formal roots 4 exit nonsquare cases 1
+coefficients (1, 4, -3, 0) degrees=[3, 5, 8, 13]  reason=nonsquare
+
+rounded=False  R=z^4 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 7262
+formal roots 1 exit nonsquare cases 6635
+formal roots 2 exit Pell cases 1
+formal roots 2 exit finite cases 4
+formal roots 2 exit negative cases 333
+formal roots 2 exit nonsquare cases 267
+formal roots 3 exit negative cases 3
+formal roots 3 exit nonsquare cases 1
+
+rounded=False  R=z^5 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 7262
+formal roots 1 exit nonsquare cases 6635
+formal roots 2 exit finite cases 4
+formal roots 2 exit negative cases 194
+formal roots 2 exit nonsquare cases 405
+formal roots 3 exit negative cases 4
+formal roots 3 exit nonsquare cases 2
+
+rounded=False  R=z^6 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 9148
+formal roots 1 exit nonsquare cases 5028
+formal roots 2 exit finite cases 2
+formal roots 2 exit negative cases 225
+formal roots 2 exit nonsquare cases 101
+formal roots 3 exit negative cases 1
+formal roots 3 exit nonsquare cases 1
+
+rounded=False  R=z^7 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 9148
+formal roots 1 exit nonsquare cases 5028
+formal roots 2 exit finite cases 2
+formal roots 2 exit negative cases 223
+formal roots 2 exit nonsquare cases 103
+formal roots 3 exit negative cases 1
+formal roots 3 exit nonsquare cases 1
+
+summary False total 289016 {'finite': 1532, 'negative': 175352, 'nonsquare': 111381, 'Pell': 751}
+rounded=True  R=z^1 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-8,8]
+total 83521
+formal roots 1 exit finite cases 289
+formal roots 1 exit negative cases 41616
+formal roots 1 exit nonsquare cases 29988
+formal roots 2 exit Pell cases 116
+formal roots 2 exit finite cases 37
+formal roots 2 exit negative cases 73
+formal roots 2 exit nonsquare cases 7749
+formal roots 3 exit Pell cases 60
+formal roots 3 exit finite cases 19
+formal roots 3 exit negative cases 2944
+formal roots 3 exit nonsquare cases 469
+formal roots 4 exit Pell cases 4
+formal roots 4 exit negative cases 50
+formal roots 4 exit nonsquare cases 65
+formal roots 5 exit negative cases 26
+formal roots 5 exit nonsquare cases 14
+formal roots 6 exit nonsquare cases 2
+coefficients (-7, 0, -8, 0) degrees=[1, 2, 4, 8, 16, 24]  reason=nonsquare
+
+rounded=True  R=z^1 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 3, coefficients in [-3,3]
+total 117649
+formal roots 1 exit finite cases 343
+formal roots 1 exit negative cases 58653
+formal roots 1 exit nonsquare cases 33516
+formal roots 2 exit Pell cases 62
+formal roots 2 exit finite cases 53
+formal roots 2 exit negative cases 1378
+formal roots 2 exit nonsquare cases 13597
+formal roots 3 exit Pell cases 77
+formal roots 3 exit finite cases 28
+formal roots 3 exit negative cases 6763
+formal roots 3 exit nonsquare cases 2328
+formal roots 4 exit Pell cases 20
+formal roots 4 exit finite cases 3
+formal roots 4 exit negative cases 228
+formal roots 4 exit nonsquare cases 436
+formal roots 5 exit Pell cases 1
+formal roots 5 exit negative cases 120
+formal roots 5 exit nonsquare cases 40
+formal roots 6 exit nonsquare cases 3
+coefficients (0, -2, -2, -1, -2, 1) degrees=[1, 2, 3, 5, 8, 12]  reason=nonsquare
+
+rounded=True  R=z^2 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit finite cases 125
+formal roots 1 exit nonsquare cases 6516
+formal roots 2 exit Pell cases 56
+formal roots 2 exit finite cases 44
+formal roots 2 exit negative cases 6063
+formal roots 2 exit nonsquare cases 1341
+formal roots 3 exit Pell cases 23
+formal roots 3 exit finite cases 3
+formal roots 3 exit negative cases 92
+formal roots 3 exit nonsquare cases 259
+formal roots 4 exit negative cases 93
+formal roots 4 exit nonsquare cases 22
+formal roots 5 exit nonsquare cases 4
+coefficients (0, -3, 0, -4) degrees=[2, 4, 8, 16, 24]  reason=nonsquare
+
+rounded=True  R=z^3 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 62
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 9528
+formal roots 1 exit nonsquare cases 3394
+formal roots 2 exit Pell cases 18
+formal roots 2 exit finite cases 17
+formal roots 2 exit negative cases 734
+formal roots 2 exit nonsquare cases 738
+formal roots 3 exit negative cases 1
+formal roots 3 exit nonsquare cases 23
+formal roots 4 exit nonsquare cases 1
+coefficients (1, 4, -3, 0) degrees=[3, 5, 8, 12]  reason=nonsquare
+
+rounded=True  R=z^4 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit finite cases 125
+formal roots 1 exit nonsquare cases 6901
+formal roots 2 exit Pell cases 44
+formal roots 2 exit finite cases 14
+formal roots 2 exit negative cases 154
+formal roots 2 exit nonsquare cases 5025
+formal roots 3 exit Pell cases 2
+formal roots 3 exit negative cases 2288
+formal roots 3 exit nonsquare cases 84
+formal roots 4 exit nonsquare cases 4
+coefficients (0, 0, 0, -4) degrees=[4, 8, 16, 24]  reason=nonsquare
+
+rounded=True  R=z^5 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 7262
+formal roots 1 exit nonsquare cases 6635
+formal roots 2 exit finite cases 4
+formal roots 2 exit negative cases 7
+formal roots 2 exit nonsquare cases 583
+formal roots 3 exit Pell cases 1
+formal roots 3 exit negative cases 1
+formal roots 3 exit nonsquare cases 12
+formal roots 4 exit nonsquare cases 1
+coefficients (-2, 1, 0, -2) degrees=[5, 9, 14, 21]  reason=nonsquare
+
+rounded=True  R=z^6 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit nonsquare cases 10302
+formal roots 2 exit finite cases 4
+formal roots 2 exit negative cases 2490
+formal roots 2 exit nonsquare cases 1688
+formal roots 3 exit negative cases 21
+formal roots 3 exit nonsquare cases 1
+
+rounded=True  R=z^7 A(z)/B(z),  z=t^(-2), A(0)=B(0)=1, degree <= 2, coefficients in [-5,5]
+total 14641
+formal roots 1 exit Pell cases 10
+formal roots 1 exit finite cases 125
+formal roots 1 exit negative cases 9148
+formal roots 1 exit nonsquare cases 5028
+formal roots 2 exit finite cases 2
+formal roots 2 exit negative cases 220
+formal roots 2 exit nonsquare cases 106
+formal roots 3 exit negative cases 1
+formal roots 3 exit nonsquare cases 1
+
+summary True total 289016 {'finite': 1610, 'negative': 149954, 'nonsquare': 136876, 'Pell': 576}

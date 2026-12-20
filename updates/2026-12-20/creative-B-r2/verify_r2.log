@@ -1,0 +1,335 @@
+Erdos 282 squares, Round 2 paired norm, recycling, three-term returns
+Sat Dec 19 10:59:31 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+Square reference 3bf1b7de32fa44d5716ebda65326b113a971d9bf
+8f16bcd67af9f8d86fef1cd7e5eeca7a6c8df015c36dbe020d4ba3306aefab1d  sq-repo/lean/GreedyTransfer.lean
+59c0bd8dda31063b8e916176d8645c3670681fb32a6adf7e4efe40c8e43694e0  proofs/StrictOrbit.lean
+e06972ad7dfe3a69de86b98982c2402e645518dbb1782e196e4288d9a5967990  r2/recycling/Reset.lean
+1ee8ddf302702a505bbae811dcc50abcb056ffa4ac6895ccc21f64af41c6c77f  r2/recycling/Pair.lean
+637c04714177f979b4b374cc68daa50caa8fd15988588840fe0b7ef508ef53fb  proofs/PairTest.lean
+7f6051c341c330ea4990e7c28e1fe68cc80c5acf6151c5123b20c1fbc2dd875f  proofs/OverlapGap.lean
+73b2609cd889dd9adf73a0c19f8e93e404e97432dabf0fdb6879f453f27338c7  proofs/ReturnABC.lean
+e47c44662df4f2edb4278942b017041b684767aa4ab4194fb5dfcb3e79930a67  r2/comparator/interface.py
+dd4c3724942aadf53f0b40ff4c3b64379c7f8fd6073cf3e5d54b5ca8c06cc97e  r2/comparator/power_identity.py
+30960d482143b67f3c51adae2b9d44ec938357e45588258a4adfd3c47a1624d0  r2/comparator/returns.py
+af0c102e3cd07c3d9871ce47390bae5e2963076dc4bb219618000843701adfff  r2/paired/instances.py
+87329a26a89a5b1e9e864154313b7018cc485a816168898d1f618cf78255ada0  r2/paired/seeds.py
+04004660498ab8d1a14b612d065b43f1f670c63c5b8f3790f12e41b8ee764fa3  r2/paired/strict_check.py
+ee04839b0222ce3331bf4334ab38b6d6406d64a437b56fe921d5cc2929878315  r2/recycling/check.py
+a4c93e3a72f7e248f68a4df0f4f51f012ec90a8d379f827847f8d71f8847715c  r2/triple/check.py
+5f4ea14304d4968e6e11588b59c41f114f58782f3cc465de917e9b62a18eb327  r2/triple/linear3.py
+a67296e74ba30b63aad2cbf3b9725766f3bb75a7adf000932a97838be5360ebd  r2/triple/mod3.py
+028b05b5bf48567c692945570ec88ebfcef2905c7a4da9472a6f212623c388a9  r2/triple/search3.py
+ce188d5533f1059abde6f321c67aec7ff9fc35897525d45d7469fe212f167bfd  verify_r2.sh
+Source scan passed
+Comparator source revision d8a83e95f2784780115951f4e26343f0de305676
+EffectiveABC 6a2d2b454bceeb687029a981fb7bbbaa9acbdcc2249794799e371364b87cdc87
+SharpHigherABC 7be493e05e8b2224ef672cb71fcb61e55343137a2ecf2f648333ece9fe5c5eef
+TruncatedVojta 03c54718f7ad5247f78a469b6d5a79346bc9f889d21427e86c32ffe1a0df5ab1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling reference sq-repo/lean/GreedyTransfer.lean
+Compiling reference proofs/StrictOrbit.lean
+Checking r2/recycling/Reset.lean
+'OMA.Reset.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.axes' depends on axioms: [propext, Quot.sound]
+'OMA.Reset.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.after_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.spent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.hit_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.frequent_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.blocking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.no_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Reset.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking r2/recycling/Pair.lean
+'OMA.TwoCuts.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.bound_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.pair_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.estimates' depends on axioms: [propext, Quot.sound]
+'OMA.TwoCuts.final_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.no_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoCuts.every_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/PairTest.lean
+'OMA.PairTest.k_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.k_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.k_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.k_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.gap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.denominator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.test_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.hit_iff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.defect_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.disproof_of_no_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PairTest.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/OverlapGap.lean
+'OMA.OverlapGap.split' depends on axioms: [propext, Quot.sound]
+'OMA.OverlapGap.gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.hit_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.gap_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.prime_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.gcd_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.disproof_of_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.OverlapGap.forced_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking proofs/ReturnABC.lean
+Checking definitional equality with the pinned explicit_abc_bound type by rfl
+'OMA.ReturnABC.radical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ReturnABC.pell_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ReturnABC.pell_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ReturnABC.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ReturnABC.compare_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 58 Lean theorem axiom audits in five new modules.
+∀ (x : ℚ),
+  ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+    Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0 : Prop
+OMA.PairTest.hit_iff_norm (i : ℕ) : OMA.PairTest.Hit i ↔ OMA.PairTest.NormDiv i
+OMA.PairTest.denominator_gap {i : ℕ} (hm : ¬OMA.PairTest.Hit i) :
+  OMA.StrictOrbit.n i < 500 * (4 ^ i) ^ 4 * OMA.PairTest.D i ^ 2
+OMA.PairTest.defect_gap {i : ℕ} (hm : ¬OMA.PairTest.Hit i) :
+  OMA.PairTest.k i ^ 2 < 2 * (OMA.StrictOrbit.r 0).den * OMA.Reset.defect (OMA.Reset.spent (i + 1)) (OMA.PairTest.k i)
+OMA.PairTest.forced
+  (sq :
+    ∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0)
+  (j : ℕ) :
+  ∃ i ≥ j,
+    OMA.PairTest.NormDiv i ∧
+      OMA.PairTest.D i = 1 ∧
+        OMA.StrictOrbit.n i < 4 * (4 ^ i) ^ 2 * OMA.StrictOrbit.g i ^ 4 ∧
+          OMA.PairTest.k i ∣ OMA.StrictOrbit.M (i + 1) ∧
+            OMA.StrictOrbit.n i ∣ OMA.StrictOrbit.history i * OMA.StrictOrbit.g i ∧
+              OMA.Reset.defect (OMA.Reset.spent (i + 1)) (OMA.PairTest.k i) ≤ (OMA.StrictOrbit.r 0).den ∧
+                ∀ (B : ℕ),
+                  0 < B →
+                    2 * OMA.PairTest.k i + 1 ≤ OMA.Reset.cost (OMA.StrictOrbit.r 0) (OMA.Reset.spent (i + 2)) B ^ 2
+OMA.PairTest.disproof_of_no_norm (h : ∀ᶠ (i : ℕ) in Filter.atTop, ¬OMA.PairTest.NormDiv i) :
+  ¬∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0
+OMA.OverlapGap.simultaneous (i : ℕ) (h1 : OMA.PairTest.k i ∣ OMA.StrictOrbit.M (i + 1))
+  (h2 : OMA.StrictOrbit.n i ∣ OMA.StrictOrbit.history i * OMA.StrictOrbit.g i) :
+  ∃ b c t q d R,
+    0 < b ∧
+      0 < c ∧
+        0 < t ∧
+          0 < q ∧
+            0 < d ∧
+              b.Coprime c ∧
+                q.Coprime d ∧
+                  OMA.StrictOrbit.n i = t * q * b ∧
+                    OMA.PairTest.k i = t * q * c ∧
+                      OMA.StrictOrbit.M i = t * d * b * c ∧
+                        OMA.StrictOrbit.g i = t * q ∧
+                          OMA.StrictOrbit.A i * q ^ 2 + R = d ^ 2 * (b ^ 2 + c ^ 2) ∧
+                            OMA.StrictOrbit.A (i + 1) + t ^ 2 * b ^ 2 * R = t ^ 2 * b ^ 4 * d ^ 2 ∧
+                              R * OMA.PairTest.k i < 2 * b ^ 2 * d ^ 2 ∧
+                                (R = 0 ↔ OMA.PairTest.Hit i) ∧
+                                  (OMA.PairTest.Hit i ↔ q ^ 2 ∣ b ^ 2 + c ^ 2) ∧
+                                    OMA.PairTest.D i ∣ q ^ 2 ∧
+                                      (¬OMA.PairTest.Hit i → OMA.StrictOrbit.n i < 500 * (4 ^ i) ^ 4 * q ^ 4)
+OMA.OverlapGap.shared (i : ℕ) (hh : OMA.PairTest.Hit i) :
+  ∃ q,
+    OMA.StrictOrbit.n i = OMA.StrictOrbit.history i * q ∧
+      OMA.PairTest.k i = (OMA.PairTest.k i).gcd (OMA.StrictOrbit.M i) * q ∧ ∀ (p : ℕ), Nat.Prime p → p ∣ q → p % 4 = 1
+OMA.OverlapGap.forced_shared
+  (sq :
+    ∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0)
+  (j : ℕ) :
+  ∃ i ≥ j,
+    OMA.OverlapGap.Shared i ∧
+      OMA.StrictOrbit.n i < 4 * (4 ^ i) ^ 2 * OMA.StrictOrbit.g i ^ 4 ∧
+        OMA.PairTest.k i ∣ OMA.StrictOrbit.M (i + 1) ∧
+          OMA.StrictOrbit.n i ∣ OMA.StrictOrbit.history i * OMA.StrictOrbit.g i ∧ OMA.PairTest.D i = 1
+OMA.OverlapGap.disproof_of_missing (h : ∀ᶠ (i : ℕ) in Filter.atTop, ¬OMA.OverlapGap.Shared i) :
+  ¬∀ (x : ℚ),
+      ↑x ∈ Set.Ico 0 (Real.pi ^ 2 / 6 - 1) ∪ Set.Ico 1 (Real.pi ^ 2 / 6) →
+        Erdos282.greedyUnitFractionRem {n | IsSquare n} x =ᶠ[Filter.atTop] 0
+OMA.Reset.sharp {x S : ℚ} {k B : ℕ} (hk : 15 ≤ k) (hb : 0 < B) (he : x - S = 1 / ↑k ^ 2 - 1 / (↑k + 1) ^ 2)
+  (hs : OMA.Reset.cost x S B ≤ k) : B = k * (k + 1) ∨ B ^ 2 = (2 * k + 1) * (k * (k + 1)) ^ 2
+OMA.TwoCuts.every_three (N i : ℕ) (hi : ((OMA.StrictOrbit.r 0).den * (N + 1) * (N + 1)) ^ 17 ≤ i) :
+  ∃ j, i ≤ j ∧ j ≤ i + 2 ∧ ∀ (B : ℕ), 0 < B → N < OMA.Reset.defect (OMA.Reset.spent j) B
+OMA.ReturnABC.compare_return (abc : OMA.ReturnABC.EffectiveABC) (δ : ℝ) (hδ : 0 < δ) {k a N : ℕ} (hk : 0 < k)
+  (ha : 0 < a) (hN : a < N) (eq : 1 / ↑k ^ 2 = 1 / (↑k + 1) ^ 2 + 1 / ↑a ^ 2 + 1 / ↑N ^ 2) :
+  ∃ t u v z T W,
+    k * (k + 1) = t * u * v ∧
+      a = t * u * z ∧
+        N = t * v * z ∧
+          0 < u ∧
+            u < v ∧
+              0 < z ∧
+                u.Coprime v ∧
+                  z.Coprime u ∧
+                    u ^ 2 + v ^ 2 = (2 * k + 1) * z ^ 2 ∧
+                      0 < T ∧
+                        0 < W ∧
+                          T.Coprime u ∧
+                            T * v + u ^ 4 = z ^ 4 + u ^ 2 * v ^ 2 ∧
+                              ↑W = ((2 * ↑k + 1) * ↑v - 4 * ↑t * ↑u * ↑z ^ 2) ^ 2 + 4 * ↑u ^ 2 ∧
+                                T ^ 2 + 4 * u ^ 6 = W * z ^ 4 ∧
+                                  ↑W * ↑z ^ 4 ≤ 4 * ↑(OMA.ReturnABC.cutoff δ) * (2 * ↑T * ↑u * ↑W * ↑z) ^ (1 + δ)
+3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0] python-flint 0.9.0 sympy 1.14.0
+Replaying r2/paired/strict_check.py
+pair index | bits of n, k, paired denominator, completion defect | gcd
+0 44 67 214 152 2
+1 67 100 330 316 1
+2 100 151 499 569 1
+3 151 226 751 942 1
+4 226 340 1124 1503 1
+5 340 509 1673 2328 8
+6 509 765 2528 3595 1
+7 765 1147 3813 5502 3
+8 1147 1720 5721 8363 1
+9 1720 2579 8587 12656 1
+10 2579 3870 12861 19078 1
+11 3870 5805 19331 28747 1
+12 5805 8708 29022 43268 1
+13 8708 13061 43510 65010 22
+14 13061 19595 65283 97667 1
+15 19595 29392 97972 146664 1
+16 29392 44087 146914 220097 14
+17 44087 66132 220420 330328 1
+18 66132 99199 330652 495658 4
+19 99199 148798 495975 743641 1
+20 148798 223197 743976 1115622 3
+21 223197 334795 1115970 1673606 1
+22 334795 502192 1673945 2510570 11
+23 502192 753288 2510918 3766029 1
+24 753288 1129931 3766419 5649247 1
+Both tests verified on 25 pairs. No conclusion beyond this prefix.
+Replaying r2/paired/seeds.py
+seed | pairs | matching quotients (product,lcm) | rejected by mod 4 (product,lcm) | equal square quotients for reduced denominator | hits
+2^-87 | 18 | 0 | 0 | 14 | 14 | 0 | 0
+2^-87 with inflated M | 18 | 0 | 0 | 14 | 14 | 0 | 0
+3^-55 | 18 | 0 | 0 | 13 | 13 | 0 | 0
+5^-39 | 18 | 0 | 0 | 13 | 13 | 0 | 0
+2^-47*3^-29 | 18 | 0 | 0 | 10 | 10 | 0 | 0
+7/(2^33*3^17*5^13) | 18 | 0 | 0 | 11 | 11 | 0 | 0
+1/(2^44-1)^2 | 18 | 0 | 0 | 13 | 14 | 0 | 0
+1/64 (return after 2 steps) | 18 | 1 | 1 | 11 | 12 | 1 | 1
+1/14^2 | 18 | 1 | 1 | 10 | 10 | 1 | 1
+1/53618^2 | 18 | 1 | 1 | 14 | 14 | 1 | 1
+Each row concerns one finite prefix of its own strict process.
+Replaying r2/paired/instances.py
+R 0 degrees 6 10 absolute resultant 47971887554444499974356992000
+R 0 degrees 16 16 absolute resultant 80719263445499240337386667861749931214119529902639363745034843114307743559779951611058413291280793600000000000000000000
+R 0 degrees 2 16 absolute resultant 5308416
+R 1 degrees 6 10 absolute resultant 4274010397023114625024000000
+R 1 degrees 16 16 absolute resultant 22740139589422054415710137877367552170334140028493672745265677818974204172697600000000000000000000000000000000000000
+R 1 degrees 2 16 absolute resultant 9437184
+A valid step of the progression t = 1 + L*j is L = 3517924505676400275146905467955373185025695617861259213504724006209689801708634786333774442494478895938759057302831949260499521521005452622379870889338470400000000000000000000000000000000000000
+Ten pairs on the progression verified.
+t 101 R 0 s 5101 A 458397867254334429680054311898 M 458883134494212204502365239699 n 677767596928087 k 17616999468796272626477 h 132869554387 D 1
+t 101 R 1 s 5101 A 458397867254416504543433451649 M 458883134494253285376929721133 n 677767596928087 k 17616999468797849763859 h 132869554387 D 26020201
+Replaying r2/triple/check.py
+k a N u v t z p T
+8 18 72 1 4 18 1 -4 4
+14 39 2730 1 70 3 13 2 478
+18 57 342 1 6 57 1 -6 6
+36 156 4329 4 111 3 13 -9 2031
+168 1547 68952 7 312 13 17 -52 15548
+53618 8779242 24437020107 2 5567 258213 17 -77 22283
+Laurent identities and failure of integrality, 41 samples
+Characteristic 3 counterexample, degrees 6 9 16
+Replaying r2/triple/mod3.py
+done 1 0
+done 2 0
+3 x^3 + x x^2 + 1 2*x^6 + x^4 + 1 x^5 + x^3 x^16 + x^12 + 2*x^10 + x^6 + x^4
+3 x^3 + x + 1 x^2 + x + 2 2*x^6 + x^4 + x^3 + 2*x + 1 x^5 + x^4 + 2*x^3 + 2*x^2 + 2*x + 1 x^16 + 2*x^15 + x^13 + 2*x^9 + 2*x^7 + 2*x^6 + 2*x
+3 x^3 + x + 2 x^2 + 2*x + 2 2*x^6 + x^4 + 2*x^3 + x + 1 2*x^5 + x^4 + x^3 + 2*x^2 + x + 1 2*x^16 + 2*x^15 + x^13 + 2*x^9 + 2*x^7 + x^6 + 2*x
+done 3 3
+Replaying r2/triple/linear3.py
+j=3 coefficient identities passed
+j=3 elimination passed
+endpoint, f, g 4/15 1/75 -29/5
+endpoint, f, g 29/100 61/1250 -311/50
+j=1 coefficient identities passed
+Replaying r2/triple/search3.py
+h,j,checked,square,return 2 2 81 0 0
+h,j,checked,square,return 4 4 6561 0 0
+example 5 4 x^5 + 2*x^4 + x^3 + x^2 + x 2*x^4 + 2*x^3 + 2*x^2 + 2 x^10 + x^9 + x^6 + 2*x^4 + x^3 + 2 x^15 + 2*x^12 + x^9 + x^6 + x^3 x^24 + 2*x^22 + x^21 + 2*x^19 + 2*x^18 + 2*x^16 + x^15 + 2*x^13 + 2*x^12 + x^10 + 2*x^7 + x^6 + x^4 + x^3
+example 5 4 x^5 + x^4 + x^3 + 2*x^2 + x 2*x^4 + x^3 + 2*x^2 + 2 x^10 + 2*x^9 + x^6 + 2*x^4 + 2*x^3 + 2 x^15 + x^12 + x^9 + 2*x^6 + x^3 x^24 + 2*x^22 + 2*x^21 + x^19 + 2*x^18 + 2*x^16 + 2*x^15 + x^13 + 2*x^12 + x^10 + x^7 + x^6 + x^4 + 2*x^3
+example 5 4 x^5 + 2*x 2*x^4 + 2*x^2 + 1 x^10 + x^6 + 2*x^4 + 1 x^15 + 2*x^3 2*x^24 + x^22 + x^18 + x^16 + x^12 + 2*x^10 + 2*x^6 + 2*x^4
+h,j,checked,square,return 5 4 19683 3 3
+h,j,checked,square,return 6 6 531360 0 0
+h,j,checked,square,return 7 6 1594323 0 0
+Replaying r2/recycling/check.py
+tested 3950807 post-hit pairs with 15 <= k <= 180
+D <= k on diagonal 83 and exceptional 7
+exact rational tests at varying inputs 520
+i nbits Bbits defectbits
+0 44 44 43
+1 67 110 109
+2 100 210 209
+3 151 359 359
+4 226 582 577
+5 340 915 914
+6 509 1418 1417
+7 765 2181 2172
+8 1147 3325 3318
+9 1720 5043 5039
+10 2579 7611 7610
+11 3870 11477 11468
+12 5805 17281 17268
+13 8708 25987 25984
+14 13061 39042 39039
+15 19595 58637 58620
+16 29392 88020 88019
+17 44087 132104 132096
+18 66132 198233 198231
+19 99199 297424 297420
+20 148798 446218 446217
+21 223197 669411 669410
+Only the finite prefix was tested.
+Replaying r2/comparator/power_identity.py
+Pell and norm identities checked as polynomial remainders.
+Both components of the logarithmic derivative identity checked exactly.
+Replaying r2/comparator/returns.py
+Extra primitive triples 48
+k, (a,b,u,v,z,v1,e)
+8 (18, 72, 1, 4, 1, 0, 1)
+14 (39, 2730, 1, 70, 13, 408, 985)
+18 (57, 342, 1, 6, 1, 0, 1)
+36 (156, 4329, 4, 111, 13, 255, 409)
+168 (1547, 68952, 7, 312, 17, 260, 641)
+53618 (8779242, 24437020107, 2, 5567, 17, 15, 1)
+Three-step returns found for even k from 4 to 20000000 inclusive 6
+sq-repo/lean/GreedyTransfer.lean: OK
+proofs/StrictOrbit.lean: OK
+r2/recycling/Reset.lean: OK
+r2/recycling/Pair.lean: OK
+proofs/PairTest.lean: OK
+proofs/OverlapGap.lean: OK
+proofs/ReturnABC.lean: OK
+r2/comparator/interface.py: OK
+r2/comparator/power_identity.py: OK
+r2/comparator/returns.py: OK
+r2/paired/instances.py: OK
+r2/paired/seeds.py: OK
+r2/paired/strict_check.py: OK
+r2/recycling/check.py: OK
+r2/triple/check.py: OK
+r2/triple/linear3.py: OK
+r2/triple/mod3.py: OK
+r2/triple/search3.py: OK
+verify_r2.sh: OK
+Sat Dec 19 11:00:36 UTC 2026
+PASS. Only the displayed Lean implications and finite replays have been checked. No proof of eventual avoidance, of the comparator, or of the target or its negation. Paper extensions are outside the audit.

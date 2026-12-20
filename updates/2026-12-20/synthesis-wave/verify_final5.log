@@ -1,0 +1,86 @@
+Greedy reciprocal squares | local verification
+Sat Dec 19 12:14:42 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Python 3.12.3
+python-flint 0.9.0 FLINT 3.6.0
+f2eded850016774ae2bd68282bc3dc8559bd4b7846c3c2bcc4baaee98c7c847f  proofs/DebtBridge.lean
+822c840b00b448d0b51f7c44df1be517403887827d57f71437ea1f3191667f63  proofs/DebtGate.lean
+139b3e540a560461e292d310f19cbcbcf9a90bcef11ed5b85d5169ac89f08a89  proofs/DebtOverlap.lean
+1892013496bd29dac63977153c51a7ed8675120c15ec3e01faf52aafbdd94873  proofs/Disclosure.lean
+a333f554b69516172c1d6bdf545f94d40bdcd6c58f9541824a4f49a35542e636  proofs/Dyadic.lean
+b0eeb806056aa89cec42e0dbd242f579545a3a6e30d5fb6c4b3bcda19b9d10a0  proofs/FinalFive.lean
+fef67f42071d09273a16a8e3c11988a454df9aace4980c133e318c089a5f1597  proofs/GreedyDebt.lean
+fc0f034acfdd9677628a2976f6ff38d8ac75374f0d3d147abc93d164823ff3b7  proofs/InertDebt.lean
+f081478153c01aa3db5146e4f2dc74dc349d31cd6313b1ff75a6e4e5e6d938cf  proofs/Passage.lean
+ce1998e79a5d054c589d8dafc531f5d305fcf752e222f0a25b52bf117b2c9e96  proofs/ResidueDebt.lean
+8dfe18e48b7f592030086c464da5908d24c84a3a86c102431bbc1c0e582834e2  proofs/TerminalLCM.lean
+4227795bf3391a6ed552adb3a04a61c08567ca77dba6693aa859218b8709fc9c  counting/check.py
+2af620fc656881360158b403a648f20f7b7ec010d517289fb4991161cbd973e4  orbits/checks.py
+d30ebd074139e2e7b3091cfb9b2ae9a61773e0a2dfb23cb95dda52b962785111  orbits/replay.py
+e8e1571d1f3b622461957d0bf6ce61e4919c7ef6ddf285f89ff11adb8e4538ed  experiments/disclosure.py
+62b610affc605630c34222dce770fb2be008866d6fd1c061239558bccf74405b  experiments/final5.py
+3276ecf6e98f7372bc3679e11ea7f95b2ae0df55238fea1ead36bd5e1f84b1be  verify.sh
+Proof source scan passed.
+Checking proofs/TerminalLCM.lean
+Checking proofs/InertDebt.lean
+Checking proofs/DebtOverlap.lean
+Checking proofs/FinalFive.lean
+'OMA.TerminalLCM.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.denominator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.cancelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.debt_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.debt_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.le_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.copies_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.copies_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.reset_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.reset_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.after_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.InertDebt.last_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.prime_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.split_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.pair_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.coprime_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DebtOverlap.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FinalFive.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FinalFive.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FinalFive.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FinalFive.character' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Standard axioms or none in all 35 theorems from 4 local modules.
+Exact greedy input with denominator 2^424, D2=7, D1=1, Q=1. Both cofactors retain 3.
+Exact upper threshold checked for W=2..500 (pair inequality only).
+Inert local sieve counts verified at 11570 prime and residue pairs.
+proofs/DebtBridge.lean: OK
+proofs/DebtGate.lean: OK
+proofs/DebtOverlap.lean: OK
+proofs/Disclosure.lean: OK
+proofs/Dyadic.lean: OK
+proofs/FinalFive.lean: OK
+proofs/GreedyDebt.lean: OK
+proofs/InertDebt.lean: OK
+proofs/Passage.lean: OK
+proofs/ResidueDebt.lean: OK
+proofs/TerminalLCM.lean: OK
+counting/check.py: OK
+orbits/checks.py: OK
+orbits/replay.py: OK
+experiments/disclosure.py: OK
+experiments/final5.py: OK
+verify.sh: OK
+Sat Dec 19 12:15:30 UTC 2026
+PASS. FinalFive and its dependencies, exact finite checks. The analytic count is on paper.

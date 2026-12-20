@@ -1,0 +1,12 @@
+seed | pairs | matching quotients (product,lcm) | rejected by mod 4 (product,lcm) | equal square quotients for reduced denominator | hits
+2^-87 | 18 | 0 | 0 | 14 | 14 | 0 | 0
+2^-87 with inflated M | 18 | 0 | 0 | 14 | 14 | 0 | 0
+3^-55 | 18 | 0 | 0 | 13 | 13 | 0 | 0
+5^-39 | 18 | 0 | 0 | 13 | 13 | 0 | 0
+2^-47*3^-29 | 18 | 0 | 0 | 10 | 10 | 0 | 0
+7/(2^33*3^17*5^13) | 18 | 0 | 0 | 11 | 11 | 0 | 0
+1/(2^44-1)^2 | 18 | 0 | 0 | 13 | 14 | 0 | 0
+1/64 (return after 2 steps) | 18 | 1 | 1 | 11 | 12 | 1 | 1
+1/14^2 | 18 | 1 | 1 | 10 | 10 | 1 | 1
+1/53618^2 | 18 | 1 | 1 | 14 | 14 | 1 | 1
+Each row concerns one finite prefix of its own strict process.

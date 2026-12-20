@@ -25,3 +25,15 @@ This repository contains partial structural results, fixed-height obstructions, 
 - **`creative-B/` (55 Lean theorems in `StrictOrbit.lean` & companions)**: Lean-verified conditional disproof from `r_0 = 2^{-87}` (`disproof_of_eventual_gcd`: `g_i^5 ≤ n_i` eventually implies `¬ Erdos282.erdos_282.variants.sq`, checked through `i = 30` with `max g_i = 22` at 8.58M-bit roots) plus `> 10^{128}` positive-step rational certificates.
 - **`creative-C/` (47 Lean theorems, 7 modules)**: all-depth Dirichlet-moment & generating-function density-zero bounds for restricted prime-residue costs, and unconditional square-gap bounds.
 - **`creative-D/` (140 Lean theorems, 5 modules)**: exact classification that among reduced rationals in `(0, 1)` with squarefree denominator, only `3/10`, `3/65`, `3/442` terminate within 3 subtractions (`Markov.lean`), plus an exact Lean reduction of `variants.sq` to unboundedness of `den(B S + 1/B)` (`Recycling.lean`).
+
+
+## 2026-12-20 Core Breakthroughs Update (`updates/2026-12-20/`)
+
+**Still `OPEN_PARTIAL`** (`Erdos282.erdos_282.variants.sq` remains open; all new Lean 4 modules verified with `0 sorry`, `0 admit`, `0 native_decide`, `0 custom axioms`, and standard axioms `[propext, Classical.choice, Quot.sound]` against commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`):
+- **`core-obstructions/` (`13` Lean modules, `147` theorems)**:
+  - **Complete rational 1-output self-map impossibility (`Orbit.lean`, `Height.lean`, `Boundary.lean`)**: excludes every rational self-map telescope `F - F ∘ G = N^{-2}` over `ℚ(t)` on rational greedy orbits (even with arbitrary poles away from `∞`).
+  - **Nested variable-index Pell impossibility (`Pell.lean`)**: `SqPell.noNested` excludes incoming tails `1 / (D u_i^2)` with `u_i ∣ u_{i+1}` for every `D > 0`.
+  - **General `h`-step polynomial block bounds & cubic exclusions (`Block.lean`, `ThreeFive.lean`, `Cubic.lean`, `Quintic.lean`, `Adjacent.lean`, `Elimination.lean`)**: proves `(D - 1) f ≤ 2 s ≤ (2^h - 1) f` and `D ≤ 2^h`, excluding all single-output blocks, all `a = 1` two-output blocks including `(1,2,3,3)`, `(3,5,3,6)`, and all `(2,3)` output pairs.
+  - **Unconditional super-exponential + arbitrary inert-prime stopping bounds (`Departure.lean`, `Inert.lean`)**: across both upstream admissible intervals `[0, π^2/6 - 1)` and `[1, π^2/6)`, proves four mandatory high dyadic roots with `log w ≳ (243/128) √Q log Q` coupled simultaneously with arbitrarily many prescribed inert-prime `p ≡ 3 (mod 4)` debts (`Departure.forcedSuffix`, `SqInert.both`).
+- **`synthesis-wave/` (`28` Lean modules, `150+` theorems)**: certified minimum termination lengths pushed to `≥ 53` for `1/2` (186.18M-bit root, `HalfBurn.lean`) and `≥ 41` for `2^{-87}` (219.91M-bit root, `PowerBurn.lean`), restricted all-height exponent `833/2500 < 1/3` (`SlopePacking.lean`), first-cut amplification `> q^{3-δ}` (`FirstCut.lean`), and survival cutoff `24057/5600 ≈ 4.29589` (`BurnRoute.lean`).
+- **`dyadic-and-prime-sq/` (`DyadicFiveDebt.lean`, `PrimeSquareTopTier.lean`)**: `2^(5e-1)` `ZMod 8` dyadic 5-copy debt law and `ZMod (p^2)` universal top-tier isolation.
