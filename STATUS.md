@@ -37,3 +37,10 @@ This repository contains partial structural results, fixed-height obstructions, 
   - **Unconditional super-exponential + arbitrary inert-prime stopping bounds (`Departure.lean`, `Inert.lean`)**: across both upstream admissible intervals `[0, π^2/6 - 1)` and `[1, π^2/6)`, proves four mandatory high dyadic roots with `log w ≳ (243/128) √Q log Q` coupled simultaneously with arbitrarily many prescribed inert-prime `p ≡ 3 (mod 4)` debts (`Departure.forcedSuffix`, `SqInert.both`).
 - **`synthesis-wave/` (`28` Lean modules, `150+` theorems)**: certified minimum termination lengths pushed to `≥ 53` for `1/2` (186.18M-bit root, `HalfBurn.lean`) and `≥ 41` for `2^{-87}` (219.91M-bit root, `PowerBurn.lean`), restricted all-height exponent `833/2500 < 1/3` (`SlopePacking.lean`), first-cut amplification `> q^{3-δ}` (`FirstCut.lean`), and survival cutoff `24057/5600 ≈ 4.29589` (`BurnRoute.lean`).
 - **`dyadic-and-prime-sq/` (`DyadicFiveDebt.lean`, `PrimeSquareTopTier.lean`)**: `2^(5e-1)` `ZMod 8` dyadic 5-copy debt law and `ZMod (p^2)` universal top-tier isolation.
+
+
+## 2026-12-21 Core Update (`updates/2026-12-21/`)
+
+**Still `OPEN_PARTIAL`** (`212` new audited theorems, `0 sorry`, `0 native_decide`, `0` warnings, standard axioms `[propext, Classical.choice, Quot.sound]`):
+- **`cubic-and-multi-rational/` (`25` modules, `142` theorems)**: multi-output (`h ≥ 2`) rational self-map bounds `3^h ≤ 2^h D`, `D < 2^h`, common projective pole accumulation and polynomial reduction for rational poles, and cubic two-output exclusions covering all odd `f` with `a + b - f ≤ 2`, `f ≡ 2 (mod 4)` for maximal blocks, and full elimination of `(a, b) = (3, 5)`.
+- **`inert-upstream-and-strict-orbit/` (`70` theorems)**: universal all-input odd-valuation inert-prime (`p ≡ 3 mod 4`) 3-root top-tier collision, `9/4`-power height amplification `2 · p^(9 e₀) < (max s)^4` across both admissible windows (`InertUpstream.lean`), and the parametric/inert `StrictOrbit` sparsity disproof bridge `disproof_of_inert_orbit_at_most_one_mult` (`InertStrictOrbit.lean`).

@@ -1,0 +1,250 @@
+Reciprocal square block and orbit obstructions
+Mon Dec 21 03:24:39 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+Reference inputs and provided object files
+82cacf9d38b193d4b4efdceb73d335df0c7a99fbd729bcad178c058dafaaa6f9  ref-core-sq/proofs/Height.lean
+bb6acb33237f26fc85cd795f3721fadfe5222e2edac0f00d407d525b56218024  .olean_cache/Height.olean
+85a46027d86610e0c9087264aea929e7e84fa4f0092446871f911cfe5e6842a6  ref-core-sq/proofs/Gap.lean
+11a7c053fd156905d4981f394d3f75df173d477c8c9e5706a926f756fb2d8378  .olean_cache/Gap.olean
+19d27e0dcb478ddac606023be72b0c74494bf40eb1c351ed99451ca3a6bce483  ref-core-sq/proofs/Orbit.lean
+52e5093e246ab9293cce993e4a602e72398bfd11707de4d8e58a4d6d0921e624  .olean_cache/Orbit.olean
+9b1891c663b3b45a2e10692ffbece245e69bf681d5ceecb00f96dd17220a482d  ref-core-sq/proofs/Block.lean
+e82095c1ab5f5e23817e03288ae6b95a14ef07500ea86f50707fed56fe3af19f  .olean_cache/Block.olean
+84a01cc7b3b8d02c8916c107e3f748be7f590a5988f4223c6995433bb6cb192b  ref-core-sq/proofs/Cubic.lean
+018227fba0c2eb352bfc5d9f6498b6272da45d4c47933f61563bde31e942dbf5  .olean_cache/Cubic.olean
+5b95162891901d0447c5f28769a10773d4b4d752ad33a59e52407eaf0c47537a  ref-core-sq/proofs/Boundary.lean
+c1bcfbb8dc2267fc17c44f1d5e413d8495e9493cf16bddb93fb579fea1f86fd5  .olean_cache/Boundary.olean
+d86291b969e4e99a8ac6bd57979a1ef16d4e98fe12512a4bad515a87dfc8b7e3  ref-core-sq/proofs/Adjacent.lean
+55584943744454e77fddc63c73965c1d80392bb39f64dfdaaa6689cbec9ac9f2  .olean_cache/Adjacent.olean
+eb39564c34c9446e76be774577bba86df379b1c33fb48545b35aaec48816567b  ref-core-sq/proofs/Elimination.lean
+a47b32fae8cfaf35ffe853c6021bfe8a4b65506772a5493093f4dc56ba984e1a  .olean_cache/Elimination.olean
+1491cde24cff0c00007ff02d3457cf8b1874ce7809939a2fe586203c66c0b939  ref-core-sq/proofs/Quintic.lean
+8f1b832a64a8f8f86c2be00f0dcad3ee8f845a50cc3e6786c15defda56afb9e2  .olean_cache/Quintic.olean
+4707ebc27ee5affdcf98ad261e8c74a0127e9cce8aa16688e76257f5799e6260  ref-core-sq/proofs/ThreeFive.lean
+bc5aac8aeb0cd035380d04d8a7037e38de9fe61550b6f0f29140b7fea0db6157  .olean_cache/ThreeFive.olean
+2c353ec87551350b6003df04bd4f89d40d8dfe70911132059700ca69336fa7ca  proofs/Accumulation.lean
+47e138c98a4a3c199d2b398ca2808817070744e22bf1ce9b5d25ccfbcc242776  proofs/Backward.lean
+f3ce0ef67369594dbfe941177500bcaa66d4da01cac438a5f0476fcb1e60632e  proofs/Budget.lean
+68f8deba57b3687591b72eeb38982d79d910a0b86ffb363fd2c22ff05e995f48  proofs/Charts.lean
+30cc5695d4ba25a3069d059979c741662b31c748890d2c69643d2f6cadd918d8  proofs/Contact.lean
+1a29630bcd286155cd9e827b6aa0d02c70f22d3653c8231122bdd9a7f080d0cf  proofs/Cross.lean
+6c89318dd8fd8319441904a3145a6053a9f74ed522db28077f554f10de972dee  proofs/Dynamics.lean
+e20cbc82b2fa07926c1868c2a2500dbf68bf2916b3735d988b6ec4d6def711a0  proofs/Exceptional.lean
+60e0f8b4fd6d1c69cab49f3bfa66aff6cd56a30f82d227cdd87f8e44aa397e1f  proofs/Fixed.lean
+aac777bb919189877cc27cfcddaa9abc7181201d9cf2d6773892e917d42f2738  proofs/Heights.lean
+597f5b2e7a57401a75c6a1df4cf99d6e20554460250348d678637456f1e1d3ea  proofs/Local.lean
+8136795cc26b27084fa26328043e75d2629ea88a16a14ebc6bacb127c87b0d18  proofs/MaximalReal.lean
+576eb782624a2ae46f04474c678cd33435414e887734cf770112b29e239094d0  proofs/Multi.lean
+07d5aec9eb8e9f6374c4d27e88c2d9c59a5cec3cf7dfe3653be4277cf697c4f6  proofs/Odd.lean
+2c2525f7165d2afa49f4ab8c081f0602ecd7cb5f88ef106174550ff31390b2f1  proofs/Positive.lean
+75ef75d013d3a7efbf1e64871f52bc6c751aa1be8dbce1f45030e3df703dc7a6  proofs/Projective.lean
+61f94d42b9e798e077feba591c972ef2582a07b3723dab67a1fa40d4c0e07898  proofs/Pull.lean
+ab8187e803af02a95640b621e93a2d3c7dc46d54de34f5e23962d6a8dc7fb74b  proofs/Quartic.lean
+03c8b49becadbcc7ae50d9aab3dfd5936fbdbbd953c7443f144c14d5ab556dae  proofs/Rates.lean
+1ec6d8a7cd02a94952dc765bdf65198272ace63b11dead7e549843c4466f7a24  proofs/RealCubic.lean
+e51a88158b72b176753039f6963ccfb2547fa132da6ee2689611cf9f9d4a030f  proofs/Reduction.lean
+7d9df7b7032512d6817c3ed575156327c4ed4445709f039538417e5c339a63bd  proofs/Residue.lean
+6bf9be5b19e71f7faa92cecddace77feb9cf6db7296b380052b3c457f700209a  proofs/Small.lean
+cd6878913fb554267cd9a3183d323702316c98164a6649892756df7b9ce8e78b  proofs/Split.lean
+86f12d8ee3fcc5fb979023eaf97e02aaf0c66071f02c2346791f8b9660f5b6ce  proofs/Transfer.lean
+244fdce991485972bc9e1aad8f239c9f692b9252dc5a86bf7b89af2b4b3b8241  verify.sh
+Lean source scan passed
+Checking proofs/Projective.lean with 10 theorem audits
+Checking proofs/Pull.lean with 6 theorem audits
+Checking proofs/Charts.lean with 6 theorem audits
+Checking proofs/Heights.lean with 8 theorem audits
+Checking proofs/Quartic.lean with 4 theorem audits
+Checking proofs/Multi.lean with 9 theorem audits
+Checking proofs/Split.lean with 6 theorem audits
+Checking proofs/Rates.lean with 11 theorem audits
+Checking proofs/Reduction.lean with 4 theorem audits
+Checking proofs/Accumulation.lean with 5 theorem audits
+Checking proofs/Backward.lean with 7 theorem audits
+Checking proofs/Budget.lean with 7 theorem audits
+Checking proofs/Fixed.lean with 2 theorem audits
+Checking proofs/Contact.lean with 4 theorem audits
+Checking proofs/RealCubic.lean with 8 theorem audits
+Checking proofs/MaximalReal.lean with 5 theorem audits
+Checking proofs/Residue.lean with 4 theorem audits
+Checking proofs/Positive.lean with 8 theorem audits
+Checking proofs/Odd.lean with 8 theorem audits
+Checking proofs/Cross.lean with 2 theorem audits
+Checking proofs/Dynamics.lean with 3 theorem audits
+Checking proofs/Local.lean with 3 theorem audits
+Checking proofs/Exceptional.lean with 6 theorem audits
+Checking proofs/Transfer.lean with 4 theorem audits
+Checking proofs/Small.lean with 2 theorem audits
+58e5364b03eae1c6856e1efa2e9ef219e7f70181585b7cdd65e00eae8dd9ded0  -
+'SqProjective.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.smallOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.BoundedForm.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.BoundedForm.values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.BoundedForm.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.BoundedForm.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqProjective.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPull.liftExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPull.pullSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPull.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPull.primeDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPull.wronskianBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPull.ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCharts.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCharts.polynomialAtInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCharts.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCharts.polynomialAtFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCharts.quadPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCharts.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.Greedy.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.Greedy.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.Greedy.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.finiteHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqHeights.recurring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuartic.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuartic.noCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuartic.noQuotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqQuartic.dropGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.lowerDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.strictUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMulti.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSplit.positiveDiscriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSplit.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSplit.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSplit.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSplit.realPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSplit.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.ofRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.Rate.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.Rate.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.Rate.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.Rate.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.chartRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.polyRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.polyRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.sameDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.changeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRates.phaseSpacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqReduction.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqReduction.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqReduction.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqReduction.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAccumulation.existsCluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAccumulation.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAccumulation.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAccumulation.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqAccumulation.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.oddFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.liftOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.iterateEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.iterateDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBackward.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.nextRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBudget.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFixed.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFixed.lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqContact.lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqContact.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqContact.fixedPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqContact.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.oddRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.flipNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.flipData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.flipInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRealCubic.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMaximalReal.neutralPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMaximalReal.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMaximalReal.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMaximalReal.realOutputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMaximalReal.maximalEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqResidue.descendThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqResidue.twoSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqResidue.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqResidue.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.oddPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPositive.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.normalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.fieldStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.noOddTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.noOddAdjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqOdd.topSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCross.noThreeFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCross.oddOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqDynamics.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqDynamics.displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqDynamics.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLocal.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLocal.lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLocal.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqExceptional.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqExceptional.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqExceptional.nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqExceptional.backwardStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqExceptional.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqExceptional.maximalMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTransfer.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTransfer.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTransfer.oddReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTransfer.oddDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSmall.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSmall.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed all 142 theorem audits
+Axiom union ['Classical.choice', 'Quot.sound', 'propext']
+proofs/Accumulation.lean: OK
+proofs/Backward.lean: OK
+proofs/Budget.lean: OK
+proofs/Charts.lean: OK
+proofs/Contact.lean: OK
+proofs/Cross.lean: OK
+proofs/Dynamics.lean: OK
+proofs/Exceptional.lean: OK
+proofs/Fixed.lean: OK
+proofs/Heights.lean: OK
+proofs/Local.lean: OK
+proofs/MaximalReal.lean: OK
+proofs/Multi.lean: OK
+proofs/Odd.lean: OK
+proofs/Positive.lean: OK
+proofs/Projective.lean: OK
+proofs/Pull.lean: OK
+proofs/Quartic.lean: OK
+proofs/Rates.lean: OK
+proofs/RealCubic.lean: OK
+proofs/Reduction.lean: OK
+proofs/Residue.lean: OK
+proofs/Small.lean: OK
+proofs/Split.lean: OK
+proofs/Transfer.lean: OK
+verify.sh: OK
+Mon Dec 21 03:25:11 UTC 2026
+Verification passed

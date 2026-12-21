@@ -1,6 +1,6 @@
 # Erdős Problem #282 (Greedy Squares): Fixed-Height Obstructions, Prime-Slice Counting & Conditional Vojta Notes
 
-> **Status: `OPEN_PARTIAL` (Updated 2026-12-20).** [Erdős Problem #282 — squares variant](https://www.erdosproblems.com/282) (`Erdos282.erdos_282.variants.sq`) is **not solved** here. This repository records unconditional algebraic/rational telescoping obstructions, stopping height explosions, prime-slice counting bounds, Lean 4 formalizations, Python verification scripts, and conditional geometric notes.
+> **Status: `OPEN_PARTIAL` (Updated 2026-12-21).** [Erdős Problem #282 — squares variant](https://www.erdosproblems.com/282) (`Erdos282.erdos_282.variants.sq`) is **not solved** here. This repository records unconditional algebraic/rational telescoping obstructions, stopping height explosions, prime-slice counting bounds, Lean 4 formalizations, Python verification scripts, and conditional geometric notes.
 
 ## Summary of Results
 
@@ -37,7 +37,7 @@ lake env lean /path/to/this/repo/lean/PrimeSlice.lean
 
 ---
 
-Yuanhongde Wang · [ORCID](https://orcid.org/0009-0002-0915-1481) · MIT License.
+Yuanhongde Wang · [ORCID](https://orcid.org/0009-0002-0915-1481) · MIT + NO CLAUDE License (`MITNC-1.0`).
 AI-assisted research notes and formalization. No claim of solving Erdős Problem #282 or priority is made.
 
 ## 2026-12-19 Update
@@ -50,3 +50,9 @@ Over **300+ new Lean 4 standard-axiom theorems** (`0 sorry`, `0 native_decide`, 
 - [`core-obstructions/`](updates/2026-12-20/core-obstructions/) (`13` modules, `147` theorems): complete rational 1-output self-map exclusion (`Orbit.lean`, `Height.lean`, `Boundary.lean`), nested variable-index Pell exclusion (`Pell.noNested`), general `h`-step polynomial degree bounds `D ≤ 2^h` and cubic two-output exclusions `(1,2,3,3)`, `(3,5,3,6)`, `(2,3)` (`Block.lean`, `ThreeFive.lean`), and dual-window super-exponential + arbitrary inert-prime stopping bounds (`Departure.lean`, `Inert.lean`).
 - [`synthesis-wave/`](updates/2026-12-20/synthesis-wave/) (`28` modules, `150+` theorems): certified minimum lengths `≥ 53` for `1/2` (`HalfBurn.lean`) and `≥ 41` for `2^{-87}` (`PowerBurn.lean`), restricted all-height exponent `833/2500 < 1/3` (`SlopePacking.lean`), first-cut amplification `> q^{3-δ}` (`FirstCut.lean`), and survival cutoff `24057/5600 ≈ 4.29589` (`BurnRoute.lean`).
 - [`dyadic-and-prime-sq/`](updates/2026-12-20/dyadic-and-prime-sq/): `2^(5e-1)` `ZMod 8` dyadic 5-debt law (`DyadicFiveDebt.lean`) and `ZMod (p^2)` top-tier isolation (`PrimeSquareTopTier.lean`). Erdős #282 (squares) remains open.
+
+## 2026-12-21 Update
+
+An additional **212 audited Lean 4 theorems** (`0 sorry`, `0 native_decide`, `0` warnings, standard axioms `[propext, Classical.choice, Quot.sound]`) are archived under [`updates/2026-12-21/`](updates/2026-12-21/):
+- [`cubic-and-multi-rational/`](updates/2026-12-21/cubic-and-multi-rational/) (`25` modules, `142` theorems): multi-output (`h ≥ 2`) rational self-map degree bounds `3^h ≤ 2^h D`, `D < 2^h` (`D = 3` at `h = 2`), common projective pole accumulation and polynomial reduction for rational poles, and cubic two-output exclusions covering all odd `f` with `a + b - f ≤ 2`, evenness/`f ≡ 2 (mod 4)` for maximal blocks, and full elimination of `(a, b) = (3, 5)`.
+- [`inert-upstream-and-strict-orbit/`](updates/2026-12-21/inert-upstream-and-strict-orbit/) (`70` theorems): universal all-input odd-valuation inert-prime (`p ≡ 3 mod 4`) 3-root top-tier collision, step-`0/1/2` non-termination, sharp `9/4`-power height amplification `2 · p^(9 e₀) < (max s)^4` across both windows (`InertUpstream.lean`), and the inert-prime strict-orbit sparsity disproof bridge `disproof_of_inert_orbit_at_most_one_mult` (`InertStrictOrbit.lean`). Erdős #282 (squares) remains open.

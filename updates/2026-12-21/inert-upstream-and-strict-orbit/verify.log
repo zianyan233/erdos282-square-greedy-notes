@@ -1,0 +1,166 @@
+Erdos 282 Square Variant — Lane 2 Verification (InertUpstream & InertStrictOrbit)
+Mon Dec 21 02:54:38 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+6834fdb24583ef53fe1b6faf6ce98cbd67996dd8cf19ede7886ebab56eb97aa9  proofs/InertStrictOrbit.lean
+c8f5dabdf9762e3ac8a5e9c34c8672a00945643eaf0ac512bc7a6046320c9c0b  proofs/InertUpstream.lean
+14549426f7dc2ce23ed93e301eeb5f2aeee7e5030ecfaf1c07efaf4eb8c5e385  experiments/explore_lane5.py
+1147eb7108239f69c9785c5adc2dcc22b1cd422ae507a24b13e04e0f6a2107ff  experiments/nonrational_and_inert_audit.py
+bdb37a259d27f2b1786fac8007ba57730320f0517ea8db6cfc161be88e3353de  verify.sh
+Lean source scan passed (0 sorry, 0 admit, 0 native_decide, 0 custom axiom)
+Checking proofs/InertUpstream.lean
+'SqInertUpstream.sqAvail_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.mem_sqAvail_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.sqAvail_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.least_sqAvail_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.greedy_sqAvail_rem_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_sq_rem_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_sqAvail_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_upstream_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_spaced_sqAvail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_spaced_upstream_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_tight_spaced_sqAvail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_tight_spaced_upstream_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.rat_eq_natAbs_div_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.clear_rat_sum_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.binary_anisotropic_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.odd_valuation_two_copy_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.odd_inert_valuation_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.escalated_three_mod_nine_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_inert_pos_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_inert_three_top_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_inert_pos_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.odd_natCast_sq_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.natCast_sq_mod4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.dyadic_seven_mod_eight_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_dyadic_seven_pos_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_seven_pos_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.fullOddValProductDebt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.fullOddValProductDebt_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.multi_inert_divisibility_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_multi_inert_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_mul_min_sq_le_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_mul_min_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_card_le_eight_of_max_lt_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_le_256_pow4_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_le_256_pow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_inert_height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_inert_tight_height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_dyadic_inert_coupled_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_upper_window_inert_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 42 theorem/lemma axiom audits passed in SqInertUpstream
+Checking proofs/InertStrictOrbit.lean
+'SqInertStrictOrbit.orbM_step' depends on axioms: [propext]
+'SqInertStrictOrbit.orbN_pos' depends on axioms: [propext]
+'SqInertStrictOrbit.orbM_pos' depends on axioms: [propext]
+'SqInertStrictOrbit.orb_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbA_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbA_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbState_shift' depends on axioms: [propext]
+'SqInertStrictOrbit.orbR_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_gap_two_of_ge_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbN_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbPrefixSet_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_sqAvail_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.upstream_orbit_rem_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_hit_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_hit_finite_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.disproof_of_parametric_hit_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.disproof_of_parametric_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.inert_seed_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.inert_hit_requires_two_prefix_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.inert_orbit_pos_of_at_most_one_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.disproof_of_inert_orbit_at_most_one_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.necessary_two_inert_orbit_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 28 theorem/lemma axiom audits passed in SqInertStrictOrbit
+Python 3.12.3 python-flint 0.9.0
+Running experiments/explore_lane5.py
+=== 1. Testing small denominators b <= 50 with inert prime odd valuation ===
+Tested 367 reduced rationals a/b in (0, pi^2/6-1) with b < 60 and Odd v_p(b) (p=3 mod 4):
+  Terminated within 200k bits: 11
+  Escaped past 200k bits:      356
+  TERMINATED: 1/6 (inerts=[(3, 1)]) -> len=5, roots=[3, 5, 9, 18, 90]
+  TERMINATED: 5/12 (inerts=[(3, 1)]) -> len=6, roots=[2, 3, 5, 9, 18, 90]
+  TERMINATED: 5/24 (inerts=[(3, 1)]) -> len=4, roots=[3, 4, 6, 12]
+  TERMINATED: 11/24 (inerts=[(3, 1)]) -> len=5, roots=[2, 3, 4, 6, 12]
+  TERMINATED: 7/48 (inerts=[(3, 1)]) -> len=3, roots=[3, 6, 12]
+  TERMINATED: 11/48 (inerts=[(3, 1)]) -> len=6, roots=[3, 4, 5, 9, 18, 90]
+  TERMINATED: 19/48 (inerts=[(3, 1)]) -> len=4, roots=[2, 3, 6, 12]
+  TERMINATED: 23/48 (inerts=[(3, 1)]) -> len=7, roots=[2, 3, 4, 5, 9, 18, 90]
+  TERMINATED: 11/56 (inerts=[(7, 1)]) -> len=5, roots=[3, 4, 7, 21, 84]
+  TERMINATED: 25/56 (inerts=[(7, 1)]) -> len=6, roots=[2, 3, 4, 7, 21, 84]
+  TERMINATED: 29/56 (inerts=[(7, 1)]) -> len=9, roots=[2, 3, 4, 5, 6, 7, 13, 84, 910]
+
+=== 2. Testing Pell-block exit rest(z) for odd z in 3..31 ===
+  z= 3, exitRoot=26: terminated=True, steps_run=3, last_root_bits=17
+  z= 5, exitRoot=123: terminated=False, steps_run=15, last_root_bits=2969
+  z= 7, exitRoot=340: terminated=False, steps_run=15, last_root_bits=3671
+  z= 9, exitRoot=725: terminated=False, steps_run=15, last_root_bits=4270
+  z=11, exitRoot=1326: terminated=False, steps_run=15, last_root_bits=4731
+  z=13, exitRoot=2191: terminated=False, steps_run=15, last_root_bits=5080
+  z=15, exitRoot=3368: terminated=False, steps_run=15, last_root_bits=5516
+  z=17, exitRoot=4905: terminated=False, steps_run=15, last_root_bits=6153
+  z=19, exitRoot=6850: terminated=False, steps_run=15, last_root_bits=6243
+  z=21, exitRoot=9251: terminated=False, steps_run=15, last_root_bits=5621
+  z=23, exitRoot=12156: terminated=False, steps_run=15, last_root_bits=5858
+  z=25, exitRoot=15613: terminated=False, steps_run=15, last_root_bits=6219
+  z=27, exitRoot=19670: terminated=False, steps_run=15, last_root_bits=6542
+  z=29, exitRoot=24375: terminated=False, steps_run=15, last_root_bits=6225
+  z=31, exitRoot=29776: terminated=False, steps_run=15, last_root_bits=6514
+
+=== 3. Testing backward splicing: can rest(z) - sum_{j=1}^r 1/m_j^2 hit 1/(4^h (w^2-1))? ===
+  UNIT HIT at z=3, step=2: 1/14692348944
+Unit-numerator splicing hits across z=3..39 (5 post-exit steps): 1
+
+=== 4. Testing generalized StrictOrbit on multiple seeds (1/3, 1/7, 1/12, 2^-87) ===
+  Seed 1/12 = 3/6^2    : steps=18, hits=0, final_M_bits=7330, max(bits(g_i)/bits(n_i))=0.66667
+  Seed 1/11 = 11/11^2  : steps=18, hits=0, final_M_bits=12714, max(bits(g_i)/bits(n_i))=0.66667
+  Seed 1/19 = 19/19^2  : steps=18, hits=0, final_M_bits=8460, max(bits(g_i)/bits(n_i))=0.66667
+  Seed 2^-87           : steps=18, hits=0, final_M_bits=132200, max(bits(g_i)/bits(n_i))=0.04545
+
+Elapsed: 2.24s
+Running experiments/nonrational_and_inert_audit.py
+=== 1A. Non-Square-Ratio Sylvester Unit-Fraction Chain Decay (n < 12000) ===
+  1-step non-square transitions: 323004
+  2-step non-square transitions: 961
+  3-step non-square transitions: 2 -> [(420, 375, 9100, 7840, 935200, 1225000), (840, 750, 25752, 42624, 3212040, 3633120)]
+  4-step non-square transitions: 0
+
+=== 1B. Even-z Pell Exit Halving Identity Verification (z = 2u, u = 1..20) ===
+  Verified exact identity 1/((2u)^4((2u)^2-1)) - 1/(8u^3-u)^2 = 1/(16 u^4 (4u^2-1)(8u^2-1)^2) for u=1..20.
+
+=== 2. Inert-Prime StrictOrbit Sparsity & Overlap Audit (up to 400k bits) ===
+  p=31: certified T=27 steps (final M bits=437626), p|n_i at [], overlap_divisibility_events=0
+  p=43: certified T=27 steps (final M bits=352788), p|n_i at [], overlap_divisibility_events=0
+  p=47: certified T=26 steps (final M bits=325464), p|n_i at [], overlap_divisibility_events=0
+  p=59: certified T=27 steps (final M bits=358000), p|n_i at [10], overlap_divisibility_events=0
+  p=67: certified T=27 steps (final M bits=327317), p|n_i at [], overlap_divisibility_events=0
+  p=71: certified T=26 steps (final M bits=327860), p|n_i at [], overlap_divisibility_events=0
+  p=79: certified T=27 steps (final M bits=441661), p|n_i at [24], overlap_divisibility_events=0
+  p=83: certified T=27 steps (final M bits=321334), p|n_i at [15], overlap_divisibility_events=0
+
+=== 3. Stress-Testing SqInertUpstream Laws on Terminating Greedy Inputs ===
+  x=1/6 -> roots=[3, 5, 9, 18, 90], top_3=[9, 18, 90], (L/n)^2 mod 9 = [1, 7, 1] (2+1 split!)
+  Verified terminating small greedy trace a/b (b=65610000, v2=4, a*odd(b)%8=1) -> [6, 15, 45, 270, 8100] (max=8100)
+  Verified terminating small greedy trace a/b (b=87824507904, v2=10, a*odd(b)%8=1) -> [8, 28, 168, 3528, 296352] (max=296352)
+  Verified terminating small greedy trace a/b (b=4313575736400, v2=4, a*odd(b)%8=7) -> [10, 84, 1428, 1903524] (max=1903524)
+    Sharp 2 * (3^1)^9 = 39366 < M^4 = 13129053783109650892267776 PASSED!
+    Sharp 2 * (7^1)^9 = 80707214 < M^4 = 13129053783109650892267776 PASSED!
+
+All bounded experiments and assertions passed in 0.57s.
+proofs/InertStrictOrbit.lean: OK
+proofs/InertUpstream.lean: OK
+experiments/explore_lane5.py: OK
+experiments/nonrational_and_inert_audit.py: OK
+verify.sh: OK
+Mon Dec 21 03:00:04 UTC 2026
+PASS. All Lean 4 modules, axiom audits, and bounded FLINT experiments verified cleanly.
