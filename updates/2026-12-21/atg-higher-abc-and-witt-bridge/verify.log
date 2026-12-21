@@ -1,0 +1,336 @@
+Square greedy, forward windows and local jets
+Mon Dec 21 04:49:35 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+c8f5dabdf9762e3ac8a5e9c34c8672a00945643eaf0ac512bc7a6046320c9c0b  ref-lane5-inert/proofs/InertUpstream.lean
+6834fdb24583ef53fe1b6faf6ce98cbd67996dd8cf19ede7886ebab56eb97aa9  ref-lane5-inert/proofs/InertStrictOrbit.lean
+f07162bf2cd47c324e81cabebc1ca6dc59050f5d47f2ba01354d2ab2009492f1  ref-core-sq/proofs/Departure.lean
+e60acf0cb52acbad330e19934a2423949ff102a78722f7e87476cdc6590f4823  ref-core-sq/proofs/Inert.lean
+8dfe18e48b7f592030086c464da5908d24c84a3a86c102431bbc1c0e582834e2  ref-synthesis-sq/proofs/TerminalLCM.lean
+18d27f559c3575848d0079a28c549d23d1352371bc327f02239dd83cb8aab3de  ref-synthesis-sq/proofs/SlopePacking.lean
+213f23b2f7c4c8a310f9afd7f611564978dd51de7236ec2c7c75851f8d61cace  ref-synthesis-sq/proofs/BlockNorm.lean
+9b92909758ff020f6d68e155f61020c757a2b248a6ac5eff78916c6137ad062b  ref-synthesis-sq/proofs/FirstCut.lean
+9073cd058357184569046bb2808d430483ecbb0b7d8f0c98592d606a0c1c3a4b  proofs/Window.lean
+856a6fc998ab7fd42668757f045f354b4e85a9d01245d181686daaf50ab7c43d  proofs/Pair.lean
+301cb3e130d7b161074a973856c4dfc20635ac52798d10bc04e1065b343f6e25  proofs/PellWitness.lean
+ad30a0252185c7debd098bf6b4594566874e8827dc2206b69629b66895025e5c  proofs/Witt.lean
+688e7d30d0fcc2df43d4e8689d3d8aabf2a76025a56806923c5d3e1a83c547d7  proofs/Spectral.lean
+4355fa1f3b8e7f4eb94d7c8c6441cc6c2f43ce9065ac830121aebccbc20896c0  proofs/Wronskian.lean
+62a55ec3f245b6d757986e14466d8818ccd8865591e427f22e346016237586c3  proofs/Upstream.lean
+2a67c063ec812ee0b79bcbaeb4b5f3bbf2d7871ad6eba4c06fe6df1381942b9f  proofs/Sparse.lean
+3fd716a695962e756053d8528dc92a6bc7e1061be840abdd3f93c8110b4d2782  verify.sh
+5cab54f0a6aa7c88f8faf139d194edcd53a084a6408106c043d182c5dd9199c2  experiments/check.py
+Source scan passed. 0 sorry, 0 admit, 0 native_decide, 0 custom axioms.
+Checking ref-lane5-inert/proofs/InertUpstream.lean
+Checking ref-lane5-inert/proofs/InertStrictOrbit.lean
+Checking ref-core-sq/proofs/Departure.lean
+Checking ref-core-sq/proofs/Inert.lean
+Checking ref-synthesis-sq/proofs/TerminalLCM.lean
+Checking ref-synthesis-sq/proofs/SlopePacking.lean
+Checking ref-synthesis-sq/proofs/BlockNorm.lean
+Checking ref-synthesis-sq/proofs/FirstCut.lean
+Checking proofs/Window.lean
+Checking proofs/Pair.lean
+Checking proofs/PellWitness.lean
+Checking proofs/Witt.lean
+Checking proofs/Spectral.lean
+Checking proofs/Wronskian.lean
+Checking proofs/Upstream.lean
+Checking proofs/Sparse.lean
+'SqInertUpstream.SqAvail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.sqAvail_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.mem_sqAvail_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.sqAvail_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.least_sqAvail_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.greedy_sqAvail_rem_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_sq_rem_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_sqAvail_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_upstream_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_spaced_sqAvail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_spaced_upstream_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_tight_spaced_sqAvail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.extract_tight_spaced_upstream_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.rat_eq_natAbs_div_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.clear_rat_sum_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.binary_anisotropic_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.odd_valuation_two_copy_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.odd_inert_valuation_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.escalated_three_mod_nine_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_inert_pos_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_inert_three_top_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_inert_pos_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.odd_natCast_sq_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.natCast_sq_mod4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.dyadic_seven_mod_eight_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_dyadic_seven_pos_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_odd_seven_pos_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.inertBaseDebt_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.fullOddValProductDebt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.fullOddValProductDebt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.fullOddValProductDebt_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.multi_inert_divisibility_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_multi_inert_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_mul_min_sq_le_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_mul_min_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_card_le_eight_of_max_lt_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_le_256_pow4_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.spaced_prod_le_256_pow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_inert_height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_inert_tight_height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_dyadic_inert_coupled_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertUpstream.upstream_upper_window_inert_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.stepRoot' depends on axioms: [propext]
+'SqInertStrictOrbit.orbState' depends on axioms: [propext]
+'SqInertStrictOrbit.orbA' depends on axioms: [propext]
+'SqInertStrictOrbit.orbM' depends on axioms: [propext]
+'SqInertStrictOrbit.orbN' depends on axioms: [propext]
+'SqInertStrictOrbit.orbR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbG' depends on axioms: [propext]
+'SqInertStrictOrbit.orbHist' depends on axioms: [propext]
+'SqInertStrictOrbit.orbPrefixSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbM_step' depends on axioms: [propext]
+'SqInertStrictOrbit.orbN_pos' depends on axioms: [propext]
+'SqInertStrictOrbit.orbM_pos' depends on axioms: [propext]
+'SqInertStrictOrbit.orb_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbA_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbA_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbState_shift' depends on axioms: [propext]
+'SqInertStrictOrbit.orbR_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_gap_two_of_ge_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbN_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbPrefixSet_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_sqAvail_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.upstream_orbit_rem_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_hit_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orbR_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.orb_hit_finite_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.disproof_of_parametric_hit_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.disproof_of_parametric_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.inert_seed_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.inert_hit_requires_two_prefix_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.inert_orbit_pos_of_at_most_one_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.disproof_of_inert_orbit_at_most_one_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertStrictOrbit.necessary_two_inert_orbit_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.Seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.oddSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.removeLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.fourHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.Available' depends on axioms: [propext]
+'Departure.Trace' depends on axioms: [propext, Quot.sound]
+'Departure.Spaced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.afterPick' depends on axioms: [propext]
+'Departure.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.grow' depends on axioms: [propext]
+'Departure.tower' depends on axioms: [propext]
+'Departure.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.growCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.towerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.towerOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.advanceSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.exitRoot' depends on axioms: [propext]
+'Departure.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.exitBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.fourthHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.forcedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Departure.forcedSuffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.traceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.Simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.inertSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.Near' does not depend on any axioms
+'SqInert.plusUnit' depends on axioms: [propext, Quot.sound]
+'SqInert.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.simpleRest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.thirdHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.Debts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.debts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.layerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.layerPeel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.upperSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.Cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInert.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.denominator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima' depends on axioms: [propext, Quot.sound]
+'OMA.TerminalLCM.maxima_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.maxima_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.cancelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TerminalLCM.build_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SlopePacking.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SlopePacking.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SlopePacking.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SlopePacking.bin' depends on axioms: [propext]
+'OMA.SlopePacking.bin_bound' depends on axioms: [propext]
+'OMA.SlopePacking.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SlopePacking.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SlopePacking.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BlockNorm.coeff' depends on axioms: [propext, Quot.sound]
+'OMA.BlockNorm.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BlockNorm.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BlockNorm.Possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BlockNorm.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FirstCut.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FirstCut.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FirstCut.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FirstCut.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FirstCut.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.block' depends on axioms: [propext]
+'SqWindow.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.conductor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.block_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.radical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.boundary_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.log_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.prefix_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.outrun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.RadicalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.simultaneous_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.disproof_of_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.HigherABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.GenericBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.disproof_of_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.five_inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWindow.five_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.EffectiveABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.boundary_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.square_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.pair_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.size_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.exact_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.abc_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.SavingOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.PairSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.cofactor_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.disproof_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.disproof_of_abc_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.ExceptionalSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPair.disproof_of_exceptional_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPellWitness.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPellWitness.local_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPellWitness.passing_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.lift' depends on axioms: [propext]
+'SqWitt.delta' depends on axioms: [propext]
+'SqWitt.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.teich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.value' depends on axioms: [propext, Quot.sound]
+'SqWitt.base' depends on axioms: [propext, Quot.sound]
+'SqWitt.tangent' depends on axioms: [propext, Quot.sound]
+'SqWitt.second' depends on axioms: [propext, Quot.sound]
+'SqWitt.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.witt_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.first_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.second_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.two_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.witt_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.restrict_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWitt.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.derivative' depends on axioms: [propext]
+'SqSpectral.precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.depth' depends on axioms: [propext]
+'SqSpectral.bT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.score_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.score_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.score_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.score_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.supportCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.deepMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSpectral.reciprocal_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWronskian.wr' does not depend on any axioms
+'SqWronskian.log_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWronskian.lift_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWronskian.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWronskian.pair_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWronskian.row_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqWronskian.nonzero_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.Tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqCertificate.upstream_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.PellEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.Z' depends on axioms: [propext]
+'SqSparse.num' depends on axioms: [propext]
+'SqSparse.den' depends on axioms: [propext]
+'SqSparse.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.exit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.pell_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.pell_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.Shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.large_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.SparseRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqSparse.disproof_of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 269 declarations including 108 local. Dependencies ['Classical.choice', 'Quot.sound', 'propext'].
+python-flint 0.9.0
+dyadic seeds=1 transitions=19 xy|M=0 hits=0 max_bits(k)=99199
+inert seeds=24 transitions=432 xy|M=0 hits=0 max_bits(k)=7860
+First shifted five-root window, S^7 <= R^8 for 24/24 inert seeds
+Pell, 36 separate seeds passed both the gate and the exact equality
+Sparse, 15 forced prefixes, 90 further strict steps, Pell pairs=0 hits=0
+Jet checks=10626 single=1071 double_or_deeper=249 nonvanishing rows=291
+ref-lane5-inert/proofs/InertUpstream.lean: OK
+ref-lane5-inert/proofs/InertStrictOrbit.lean: OK
+ref-core-sq/proofs/Departure.lean: OK
+ref-core-sq/proofs/Inert.lean: OK
+ref-synthesis-sq/proofs/TerminalLCM.lean: OK
+ref-synthesis-sq/proofs/SlopePacking.lean: OK
+ref-synthesis-sq/proofs/BlockNorm.lean: OK
+ref-synthesis-sq/proofs/FirstCut.lean: OK
+proofs/Window.lean: OK
+proofs/Pair.lean: OK
+proofs/PellWitness.lean: OK
+proofs/Witt.lean: OK
+proofs/Spectral.lean: OK
+proofs/Wronskian.lean: OK
+proofs/Upstream.lean: OK
+proofs/Sparse.lean: OK
+verify.sh: OK
+experiments/check.py: OK
+Mon Dec 21 04:52:17 UTC 2026
+PASS. No Lean warnings. All dependency audits and bounded checks passed.

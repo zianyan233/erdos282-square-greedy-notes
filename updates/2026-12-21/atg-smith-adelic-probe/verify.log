@@ -1,0 +1,285 @@
+Integral comparison and square-greedy probes
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mon Dec 21 05:05:10 UTC 2026
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Python 3.12.3
+ff909d66624d0ec10dfa1fd7338a7c6ae19700df1c91c5a67f64ecdd1742e705  proofs/BlockGain.lean
+036ad052317ac4304674d3ede1e42672160bc43c7b84a330ab22e573274145d1  proofs/GreedyTrace.lean
+4c805b39c235cc8e855cf196cfacb657bb7cf507060912e80639bfc2c7a8973e  proofs/GridPricing.lean
+d6a73d0c657156a81a952d45fec90f18d8b4565b4f4c87fca30a740606e82dd0  proofs/Normalization.lean
+5743c7e8148678965a1f4b9961c3395ab140febb7c56149e0cd6042ff32eaab2  proofs/OrbitProbe.lean
+b6b900513355e3e8af59c2e940c626789550a25f85a857dd60c42a34fd78dcf7  proofs/OutsideMass.lean
+caff303889b014f2cfecd98be6c1cc415d7942f19ffdf6ce3e05b6ec89e42abf  proofs/PlacedPricing.lean
+c095bb221a1a8a2a46b5a76928e66820b42622c7dc0777394eb77b86a15cda83  proofs/RankSupport.lean
+745f663611ef54f4db10f9a3e708ca1845d560c37b3bcf3307d4c657e5bc271f  proofs/SimAdelicMatrix.lean
+a05daf42b80942459c7d6e811737a7c884298b5c51927fa8be2e4ea50201ea03  proofs/SmithLayers.lean
+a7dd992bb73bca59db334db51cf3a15f10d6d8c465cab795891152765e963e3c  proofs/SupportCount.lean
+d021c0223187f7aac2102bffaff5e3347a3b2c0accd9d7a9f0ccb1e2af2a9b06  proofs/SupportPrice.lean
+ee7836d7a7f811e203f5cd6567e6b5c26c1dc1a48482c1effa2962fc4f3c817c  proofs/WholeWord.lean
+f37b2982ec7176dbfae0c84c20ee1e6e2f2fae29da882613088fcc67cbe6ef58  experiments/probes.py
+ab4d6141e1067d352143b205577aeddcd1ce6c1b052befe5f3a753b9150331af  verify.sh
+Proof source scan passed
+Checking proofs/SimAdelicMatrix.lean
+Checking proofs/PlacedPricing.lean
+Checking proofs/GreedyTrace.lean
+Checking proofs/BlockGain.lean
+Checking proofs/OrbitProbe.lean
+Checking proofs/Normalization.lean
+Checking proofs/WholeWord.lean
+Checking proofs/GridPricing.lean
+Checking proofs/SupportPrice.lean
+Checking proofs/SupportCount.lean
+Checking proofs/RankSupport.lean
+Checking proofs/OutsideMass.lean
+Checking proofs/SmithLayers.lean
+'Adelic.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.log_nat_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.partial_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.prod_le_mean_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.mean_le_log_mean_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.loss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.local_loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.local_loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.total_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.total_loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.gram_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.sum_injection_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.energy_submatrix_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.minor_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.columns_of_det_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.minor_of_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.dvd_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.loss_off_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.presentation_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.map_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.rational_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.Presentation.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.rank_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.Sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.support_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.hull_le_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.width_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.width_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.width_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.width_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.soft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.score_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.optimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.soft_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.entropy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.soft_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.soft_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.block_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.diagonal_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Placed.integral_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.extract_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.normSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.first_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.first_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.L_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.E_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.R_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.G_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.first_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.B_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.B_le_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.A_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.gain_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.outside_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.slope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.pairGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.pair_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.pair_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.pair_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.cross_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.cross_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.abs_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.distinctSlopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.probe_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.bill_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.bill_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.probe_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.bill_dvd_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.bill_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.arch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.arch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.all_prime_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.smith_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.rank_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.placed_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.all_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.split_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.split_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.split_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.mixed_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.normalized_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.normalized_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Block.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.probe_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.whole_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.whole_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.whole_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.from_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.grid_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.grid_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.crossing_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.crossing_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.prefix_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.finite_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.upstream_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.prime_factor_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.euler_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.root_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.small_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.supportPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.price_le_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.spacing_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.value_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.Trace.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.cut_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.support_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.whole_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.gain_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.supportPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.support_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.support_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.all_roots_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.budget_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.demand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.depth_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.weighted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.outside_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.layer_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.match_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adelic.loss_of_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.rowGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.rowGain_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.rowGain_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.row_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.whole_row_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.smith_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.lcm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareProbe.lcm_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Audited 204 declarations including 154 theorems. Standard axioms only or none.
+python-flint 0.9.0 FLINT 3.6.0
+rectangular and square Smith tests by rank {1: 45, 2: 45}
+  matched row loss(t=1)=1.3844
+last pair M=6 q=2^128 rank-defect/depth 5=5/26 13=3/5 17=4/6
+  log(bill)=720.883 log|det|=1259.849 Gram=2739.488 log(pair gcd product)=19.313
+  all primes=50 loss(t=1)=19.1963
+  matched row loss(t=1)=1.4633
+  S={2} t=1/M  sum(W)/(M log q)=0.04447 H/(M^2 log q)=0.39244 excess=0
+whole word M=6 q=2^128 rank-defect/depth 5=4/51 13=2/13 17=3/15
+  log(bill)=1431.285 log|det|=2827.608 Gram=3292.830 log(pair gcd product)=19.313
+  selected primes=4 loss(t=1)=3.9315
+  equal-slope control verified
+  matched row loss(t=1)=1.6055
+last pair M=5 q=2^460 rank-defect/depth 5=4/18 13=2/6 17=3/5
+  log(bill)=1583.761 log|det|=3256.405 Gram=6754.161 log(pair gcd product)=14.787
+  selected primes=4 loss(t=1)=4.4224
+  matched row loss(t=1)=1.6503
+  S={2} t=1/M  sum(W)/(M log q)=0.01807 H/(M^2 log q)=0.49288 excess=0
+whole word M=5 q=2^460 rank-defect/depth 5=3/41 13=2/20 17=1/10
+  log(bill)=3304.760 log|det|=7113.825 Gram=8106.574 log(pair gcd product)=14.787
+  selected primes=4 loss(t=1)=3.2597
+  equal-slope control verified
+dyadic same-prime slope pairs=230 equalities=0 minimum integer slack=41943
+prefix cylinders N=60 H=128 cells=1045 clipped=49 divisor tests=2685
+grid q=997 inputs=34 prefixes=11 primes=8 minimum tested finite price=174.893 Y=13
+grid q=4096 inputs=69 prefixes=19 primes=13 minimum tested finite price=501.881 Y=22
+grid q=65536 inputs=1093 prefixes=251 primes=53 minimum tested finite price=18308.840 Y=51
+grid q=262144 inputs=4369 prefixes=882 primes=95 minimum tested finite price=103096.150 Y=81
+PASS. Exact integer and rational checks. Displayed logarithms are rounded.
+proofs/BlockGain.lean: OK
+proofs/GreedyTrace.lean: OK
+proofs/GridPricing.lean: OK
+proofs/Normalization.lean: OK
+proofs/OrbitProbe.lean: OK
+proofs/OutsideMass.lean: OK
+proofs/PlacedPricing.lean: OK
+proofs/RankSupport.lean: OK
+proofs/SimAdelicMatrix.lean: OK
+proofs/SmithLayers.lean: OK
+proofs/SupportCount.lean: OK
+proofs/SupportPrice.lean: OK
+proofs/WholeWord.lean: OK
+experiments/probes.py: OK
+verify.sh: OK
+Mon Dec 21 05:06:25 UTC 2026
+PASS. Lean proofs, dependency audit, and finite probes. Asymptotic arguments are on paper.
