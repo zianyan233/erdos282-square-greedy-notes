@@ -1,0 +1,197 @@
+Mon Dec 21 12:11:46 UTC 2026
+Upstream 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lean/Pade.lean  14 declarations
+lean/Recovery.lean  7 declarations
+lean/Four.lean  10 declarations
+lean/Blocks.lean  10 declarations
+lean/BoundaryLaw.lean  7 declarations
+lean/HeightLoss.lean  9 declarations
+lean/Menu.lean  6 declarations
+lean/Uniform.lean  9 declarations
+lean/Inert.lean  4 declarations
+lean/NoFast.lean  5 declarations
+lean/Trial.lean  32 declarations
+lean/Lift.lean  2 declarations
+4533688d6305f09fc60e33202f610d5ccc38b1cfcab7e52619b4f3bd43cae18a  $FORMAL_CONJECTURES_DIR/FormalConjectures/ErdosProblems/282.lean
+82cacf9d38b193d4b4efdceb73d335df0c7a99fbd729bcad178c058dafaaa6f9  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Height.lean
+85a46027d86610e0c9087264aea929e7e84fa4f0092446871f911cfe5e6842a6  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Gap.lean
+19d27e0dcb478ddac606023be72b0c74494bf40eb1c351ed99451ca3a6bce483  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Orbit.lean
+9b1891c663b3b45a2e10692ffbece245e69bf681d5ceecb00f96dd17220a482d  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Block.lean
+84a01cc7b3b8d02c8916c107e3f748be7f590a5988f4223c6995433bb6cb192b  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Cubic.lean
+5b95162891901d0447c5f28769a10773d4b4d752ad33a59e52407eaf0c47537a  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Boundary.lean
+d86291b969e4e99a8ac6bd57979a1ef16d4e98fe12512a4bad515a87dfc8b7e3  <PRIOR_WORK_ROOT>/wsl-codex-core-sq-20261220/proofs/Adjacent.lean
+75ef75d013d3a7efbf1e64871f52bc6c751aa1be8dbce1f45030e3df703dc7a6  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Projective.lean
+61f94d42b9e798e077feba591c972ef2582a07b3723dab67a1fa40d4c0e07898  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Pull.lean
+aac777bb919189877cc27cfcddaa9abc7181201d9cf2d6773892e917d42f2738  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Heights.lean
+ab8187e803af02a95640b621e93a2d3c7dc46d54de34f5e23962d6a8dc7fb74b  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Quartic.lean
+68f8deba57b3687591b72eeb38982d79d910a0b86ffb363fd2c22ff05e995f48  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Charts.lean
+576eb782624a2ae46f04474c678cd33435414e887734cf770112b29e239094d0  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Multi.lean
+03c8b49becadbcc7ae50d9aab3dfd5936fbdbbd953c7443f144c14d5ab556dae  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Rates.lean
+cd6878913fb554267cd9a3183d323702316c98164a6649892756df7b9ce8e78b  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Split.lean
+e51a88158b72b176753039f6963ccfb2547fa132da6ee2689611cf9f9d4a030f  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane4-sq-cubic-rational/proofs/Reduction.lean
+c8f5dabdf9762e3ac8a5e9c34c8672a00945643eaf0ac512bc7a6046320c9c0b  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane5-sq-disproof-inert/proofs/InertUpstream.lean
+6834fdb24583ef53fe1b6faf6ce98cbd67996dd8cf19ede7886ebab56eb97aa9  <PRIOR_WORK_ROOT>/wsl-gemini-20261221-lane5-sq-disproof-inert/proofs/InertStrictOrbit.lean
+fa015831aefa918b06b25e7a4a524be74f8e76dfaa6d427fed700494a3d8b6f9  lean/Blocks.lean
+c4cdfb044bd38f4f66e0dd718f6b9be60d7078365d1fbf9ef91c6e9a85c14fd8  lean/BoundaryLaw.lean
+14d38d7f6627e104df901247ba5521e86414becb9c817786ac9c6b5d994a18a1  lean/Four.lean
+57c7b3d23fd78f1c45da395930ef2b8632a3d87249b6f3632ee383612aa93e36  lean/HeightLoss.lean
+a7b6ae5cfe0243bf76178e00c2e1fa341d12cadb318990f326e524e0f6ad9876  lean/Inert.lean
+e7beacd48be6beb17515e0577ec513301071a84ac717a95d2ae2017e47bcaae7  lean/Lift.lean
+3aafb764cfccfdf8c0ccf119f0b703bbd35789c719dd8983ce62ae1f90e68d1a  lean/Menu.lean
+4a06e0bf508fbfd97ea362b613c9f724e9d2d3ce7d142e77191e93dfde4f3565  lean/NoFast.lean
+5d712e9bfbeafed68ad6dcfb9c209504aaed73044be6655b5ac16a1fa6ff3854  lean/Pade.lean
+a07394b4daa80e9b64e1c722de059cfaa5c1727e6ef32eb9be28d638c398598d  lean/Recovery.lean
+472dce4d7cc5ea88765dbfebdfbf54594062c09244a3a85173e3ac50a6cb8be7  lean/Trial.lean
+07d06d8a60ec3f41cf3e1cb0e8a078f7c8bb3544bc091790220ce16b2acbdc4c  lean/Uniform.lean
+333e6278dd847a7350563f7299c96764524eb9665c7d8aebd492246cca73d348  verification/assemble.py
+d4a1b9c3b03275e0007228ec3ae84ee5050f1e2e75e424dfd1622c0c96288a7c  verification/check.py
+389fe9e4a1ebe3c16d18786e21828e9f18f72c6661f6e4fdad3883fcefffeae2  verification/refs.py
+bc71cb27e1982bca1290fc461e9cd9b5ad411b9a88564011b3db36c417149ea1  verification/verify.sh
+Source scan passed. Both generated files are fresh.
+64b1581650df955eba77b016e7684a1079e9f9aef295abec907fd2ef263e4452  -
+30f2157197cab8c597aac8a555ef05847d89b0093477a6fb470ec04bf66ecc08  -
+'SqPade.Box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.boxMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.mulValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.gridLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.Large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.largeOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.Large.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.Large.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.SumForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.SumForm.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPade.unitForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.Short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.Cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.exactLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.EventuallyRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqRecover.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.Run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.Run.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.Run.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.Run.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.Run.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.Run.fourSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqFour.recoverFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.Form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.Form.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.Form.addUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.Form.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBlocks.classifyOutputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.Hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.equalOrFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.boundaryForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.phaseLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.disproof_of_clear_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqBoundaryLaw.disproof_of_inert_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.Loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.sqStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.compareEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.nextCheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.constantGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.strongSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.subUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLoss.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMenu.Drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMenu.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMenu.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMenu.Cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMenu.finiteDrops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqMenu.boundedWait' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.firstLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.base' depends on axioms: [propext]
+'SqUniform.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqUniform.strictBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertPrefix.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertPrefix.sparsePrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertPrefix.positiveFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqInertPrefix.shortModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqNoFast.Templates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqNoFast.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqNoFast.chooseLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqNoFast.uniformLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqNoFast.noFast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.Digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.root0' does not depend on any axioms
+'SqTrial.den0' does not depend on any axioms
+'SqTrial.extra0' does not depend on any axioms
+'SqTrial.root1' does not depend on any axioms
+'SqTrial.den1' does not depend on any axioms
+'SqTrial.extra1' does not depend on any axioms
+'SqTrial.root2' does not depend on any axioms
+'SqTrial.den2' does not depend on any axioms
+'SqTrial.extra2' does not depend on any axioms
+'SqTrial.root3' does not depend on any axioms
+'SqTrial.den3' does not depend on any axioms
+'SqTrial.num3' does not depend on any axioms
+'SqTrial.extra3' does not depend on any axioms
+'SqTrial.num4' does not depend on any axioms
+'SqTrial.den4' does not depend on any axioms
+'SqTrial.r0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqTrial.multiplier' does not depend on any axioms
+'SqTrial.pPos' does not depend on any axioms
+'SqTrial.pNeg' does not depend on any axioms
+'SqTrial.qPos' does not depend on any axioms
+'SqTrial.qNeg' does not depend on any axioms
+'SqTrial.bezout' depends on axioms: [propext]
+'SqTrial.small' does not depend on any axioms
+'SqTrial.noDiv' depends on axioms: [propext, Quot.sound]
+'SqTrial.noUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLocal.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqLocal.threeUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 115 local declarations. Axiom union ['Classical.choice', 'Quot.sound', 'propext']
+Independent checks with python-flint 0.9.0 and SymPy 1.14.0
+All four strict cuts for every integer t >= 10. Exit degrees 10/28.
+Integer Bezout multiplier 313186606132021803130478760000. No unit exit at step four.
+Padé inverted=False, matrix=(10, 12), nullity=4, all basis elements recover the exact tail.
+Padé inverted=True, matrix=(10, 12), nullity=4, all basis elements recover the exact tail.
+Inert primes [31,5000000): 174314, strict times 0..8. Zero boundaries.
+All multiples (prime, time, unit mod p): [(1483, 6, 1472), (700811, 7, 291132)]
+First two outputs. Determinants modulo 1000000007 for (h,a,b) [(2, 2, 4), (3, 2, 3), (4, 1, 3)]
+p= 31 times=[]     determinants=[165274258, 2456973, 765607207]
+p= 43 times=[]     determinants=[256129439, 749409874, 280404322]
+p= 47 times=[]     determinants=[28788788, 660789957, 984752018]
+p= 59 times=[10]   determinants=[382337996, 5097526, 913387043]
+p= 67 times=[]     determinants=[264067587, 908695063, 447436815]
+p= 71 times=[]     determinants=[42839136, 193343044, 423215721]
+p= 79 times=[24]   determinants=[830623305, 525082877, 726123704]
+p= 83 times=[15]   determinants=[787647444, 797942134, 253893462]
+p=103 times=[]     determinants=[878732595, 542876048, 218879301]
+p=107 times=[]     determinants=[654041909, 996808470, 173437731]
+p=127 times=[14]   determinants=[31614645, 805589973, 285808618]
+p=131 times=[]     determinants=[231015903, 206977231, 370865988]
+p=139 times=[]     determinants=[703459039, 77682515, 651956138]
+p=151 times=[]     determinants=[710494975, 567674375, 942607200]
+p=163 times=[]     determinants=[765335944, 79925960, 796812268]
+p=167 times=[]     determinants=[937881058, 564153010, 876636016]
+p=179 times=[]     determinants=[461423998, 769229945, 873938316]
+No boundary through index 34 on these 17 seeds.
+Mon Dec 21 12:12:45 UTC 2026
+PASS

@@ -1,0 +1,14 @@
+Python 3.12.3 python-flint 0.9.0
+sieve D 4 N 41472 survivors 26758
+sieve D 8 N 165888 survivors 107044
+sieve D 12 N 373248 survivors 309641
+sieve D 16 N 663552 survivors 428159
+60 padded words verified, each with strictly positive discrepancy
+b=3 m=1 z 2081028097 D bits 343 V bits 1382
+j=10 i=0 forced roots 12 q bits 2783 w bits 1415520 remaining denominator bits 8493119
+This sample checks the progression before the squarefree filter.
+Pell parameter run lengths [258, 516, 1031, 2061, 4122]
+rectangle n 10 distinct denominators 100 bit range 21640 40206
+rectangle n 20 distinct denominators 400 bit range 42250 81446
+divisor bounds on 24 boxes and relaxed projections on 149 denominators
+PASS exact bounded checks

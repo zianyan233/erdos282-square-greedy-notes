@@ -1,0 +1,391 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=25mm,top=24mm,bottom=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,fancyhdr}
+\usepackage[bookmarksnumbered]{hyperref}
+\definecolor{ink}{HTML}{17344C}
+\definecolor{accent}{HTML}{086956}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={Counting exceptional unit denominators in the square greedy algorithm}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink} ERD\H OS 282 \quad / \quad RECIPROCAL SQUARES}
+\fancyhead[R]{\small\sffamily\color{accent} FAMILY COUNTS}
+\fancyfoot[L]{\small\sffamily\color{ink} December 2026}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\Hit}{\operatorname{Hit}}
+\newcommand{\Test}{\mathcal E}
+\newcommand{\code}[1]{\texttt{\small\detokenize{#1}}}
+\newcommand{\heading}[1]{\par\smallskip{\bfseries\color{accent}#1}\enspace}
+\newcommand{\secname}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\raggedbottom
+\begin{document}
+
+{\LARGE\bfseries\color{ink} Counting exceptional unit denominators\\[4pt]
+in the square greedy algorithm\par}
+\vspace{2mm}
+{\large\color{accent} A square class count and a simultaneous squarefree sieve\par}
+
+\heading{Status.} The unconditional disproof remains open. We give two quantitative
+reductions to counts of integer solutions with no restriction on the final root.
+The main construction gives $n^2$ distinct input denominators in a single square
+class below $C^n$. A separate sieve requires at least $N/18$ common exceptions
+at any chosen finite list of scales if all the inputs terminate. We prove a divisor
+estimate and determine exactly where its projection loses the required saving.
+
+\secname{The problem and the integer test}
+A positive remainder $r$ loses $1/a^2$ at the least unused positive integer
+$a$ with $1/a^2\le r$. A hit is a zero after finitely many subtractions.
+Write $\Hit(q)$ for a hit on $1/q$. We use the upstream deletion rule
+throughout. All our constructed inputs lie in $(0,\pi^2/6-1)$. If even one
+has no hit, the universal eventual-zero assertion in the squares variant is false.
+
+For a nonempty finite set $s$ of positive integers put
+\[
+ L=\lcm_{a\in s}a,\qquad S=\sum_{a\in s}(L/a)^2,\qquad R=\rad(LS).
+\]
+The radical is the product of the distinct prime factors. A representation of
+$1/q$ is equivalent to $qS=L^2$. Section~\ref{sec:shape} gives a fixed
+compatibility test $\mathcal C_{b,m}(s)$ inherited from the earlier sparse
+family. It constrains gaps, divisibility and prime valuations. The parameters
+$b,m$ will stay fixed as our new families grow.
+
+Define $q\in\Test_{b,m}$ when some compatible $s$ has $qS=L^2$ and
+there exist positive integers $u,w$ such that
+\begin{equation}\label{eq:spike}
+ w^2\mid L,\qquad (w,q)=1,\qquad u\ge4,\qquad q<u^6,\qquad q^u<w^4 .
+\end{equation}
+This test asks for a very large square divisor outside $q$. It has no radical
+bound and no greedy recursion. In fact $w>q^{q^{1/6}/4}$ for $q>1$.
+Membership is a necessary condition for hits in the families below. We
+do not assert it for arbitrary inputs.
+
+\begin{theorem}[Single square class]\label{thm:main}
+For every fixed test and every allowed $A$ as in Section~\ref{sec:shape}, there
+is an integer $C\ge2$ such that for each $n\ge2b+4$ there are $n^2$
+distinct $q=Ah^2$ in $[4^n,C^n]$ for which $\Hit(q)\Rightarrow q\in\Test_{b,m}$.
+\end{theorem}
+Thus $o((\log X)^2)$ exceptional denominators up to $X$ on just one such
+class would disprove universal termination. This upper estimate is missing.
+
+\newpage
+\secname{The fixed test and a new family of inputs}\label{sec:shape}
+Take $b\ge3$ and $m$ positive odd. Write $G(t)=2t^2-1$ and set
+\[
+ T=2^bm,\quad z=G^{\circ b}(T),\quad e=z^3-(z-1)/2,\quad
+ D=4z^4(z-1)e^2,\quad P=4z^2-3z+1 .
+\]
+Here $4\mid D$. An inert prime under consideration is a prime $p\equiv3\pmod4$
+with $p\mid T-1$ and $p^2\nmid T-1$. For each such prime write
+$U_p=\{a\in s:p\nmid L/a\}$.
+The predicate $\mathcal C_{b,m}$ is exactly the conjunction below.
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item Each $a\in s$ satisfies $a>e$ and $e^3<4a^2$. If $a<a'$ in $s$,
+then $a^3<4(a')^2$.
+\item At least four members satisfy $2^{2b}\mid 2a$, and $D\mid PL^2$.
+\item For every indicated inert prime, $p\mid L$, $|U_p|\ge3$, every
+member of $U_p$ is divisible by $p$, and some $a\in U_p$ has $e^{27}<4^{19}a^8$.
+\end{itemize}
+A positive integer $A$ is \emph{allowed} if it is nonsquare, $D\mid A$,
+and $v_p(A)$ is odd at each indicated prime. Such $A$ exist by
+Section~\ref{sec:sieve}. We do not require the representative $A$ to be squarefree.
+
+\heading{Quadratic block.}
+Let $j\ge2b+4$, $u=2^j$, $v\ge\max(8,u)$, $v>e^3$, and put
+\[
+ q=u^2(v^2-1),\qquad w=G^{\circ j}(v)\ge v^u .
+\]
+The first $j$ roots are $2^{j-r}G^{\circ r}(v)$ for $0\le r<j$.
+Indeed an input $1/[a^2(t^2-1)]$ with even $a\le t$ chooses $at$ because
+$(at-1)^2<a^2(t^2-1)<(at)^2$. Its next reciprocal denominator is
+$(a/2)^2(G(t)^2-1)$. The roots strictly increase. This is the earlier
+quadratic peeling lemma. At the end the input is $1/(w^2-1)$. The next
+roots are $w,w^2$, leaving $1/[w^4(w^2-1)]$. All subtractions so far are strict.
+
+The new step keeps the \emph{entire} word, including $w^2$. At a hit,
+collect the remaining roots using the earlier gap lemma and restore the prefix.
+For successive block roots $at,(a/2)G(t)$, the inequality $a\le t$ and
+$G(t)>t^2$ give the cubic gap. The initial root is $uv>e^3$.
+The first four roots already meet the dyadic requirement, independently of
+the remaining length. In particular $w^2\mid L$.
+
+\heading{Compatibility.} Suppose $D\mid q$ and each indicated $v_p(q)$ is odd.
+Then $D\mid L^2$ and $qS=L^2$ forces $p\mid L$ and $p\mid S$. Reducing $S$
+modulo $p$ leaves exactly the nonzero squares indexed by $U_p$. One or two
+cannot sum to zero. The three largest-level roots give the last height
+inequality by iterating the gap three times. This proves compatibility.
+
+\newpage
+\secname{Counting distinct denominators in one class}
+If $v$ is odd then $w$ is odd. The identity $G(t)^2-1=4t^2(t^2-1)$ gives
+$v^2-1\mid w^2-1$, so $(w,q)=1$. If also $v<u^2$, then
+\[
+ q<u^6,\qquad q<v^4,\qquad q^u<v^{4u}\le w^4 .
+\]
+Thus the conditions of Section~\ref{sec:shape} imply
+$\Hit(q)\Rightarrow q\in\Test_{b,m}$ for $q$ of this form.
+
+\heading{Proof of Theorem~\ref{thm:main}.}
+Use the existence theorem for Pell's equation in Mathlib to take
+$x^2=1+Ay^2$ with $y>0$ and $x>e^3+8$. Arbitrarily large solutions
+follow by replacing $(x,y)$ with $(1+2Ay^2,2xy)$. Put $d=Ay^2$ and
+$B=x+1+2d+2xd$. Starting at $(v_0,t_0)=(x,1)$ use
+\[
+ v_{k+1}=(1+2d)v_k+2xd t_k,\qquad
+ t_{k+1}=2xv_k+(1+2d)t_k .
+\]
+These are the odd powers of $x+\sqrt d$ in coordinates. Direct multiplication
+gives $v_k^2=1+d t_k^2$. The $t_k$ are odd and strictly increasing, and
+$t_k\le v_k$. Consequently $v_k\ge x$, $4^k\le v_k\le B^{k+1}$.
+
+Take $n\le k<2n$ and $0\le l<n$. With $r_k=\lfloor\log_4 v_k\rfloor$ choose
+\[
+ j=r_k+1+l,\qquad q_{k,l}=4^j(v_k^2-1)=A(2^j y t_k)^2 .
+\]
+Since $r_k\ge n$, we have $j\le2r_k$ and $2^j\le v_k<(2^j)^2$.
+Also $v_k$ is odd because $4\mid A$. The required prime parities follow from
+the displayed square-class identity. Each hit supplies a witness in $\Test_{b,m}$.
+Equality of two denominators implies equality of $2^j t_k$ after cancellation.
+Oddness determines $j$ and then strict increase determines $k$, hence $l$.
+Finally $4^n\le q_{k,l}<v_k^4\le B^{8n}$. Take $C=B^8$. \hfill$\square$
+
+\heading{The exact counting threshold.}
+Write $M_A(n,C)$ for the number of members of $\Test_{b,m}$ of the form
+$Ah^2$ in $[4^n,C^n]$. For the constructed family, at least
+$\max(0,n^2-M_A(n,C))$ inputs have no hit. Thus it suffices that for
+each integer $C\ge2$ there be one $n\ge 2b+4$ with $M_A(n,C)<n^2$.
+Here $C$ can be large because it depends on a Pell solution, but it is
+independent of $n$.
+
+\heading{A second consequence in the same class.}
+For every $H$ there is a $q=Ah^2>H$ such that, simultaneously for all
+$i\ge0$ with $256^i\le q$,
+\[
+ \Hit(4^i q)\quad\Longrightarrow\quad 4^i q\in\Test_{b,m}.
+\]
+Take an arbitrarily large Pell solution $v^2=1+Ay^2$ and let
+$r=\lfloor\log_4 v\rfloor\ge2b+8$, $j=r+1$, $q=4^j(v^2-1)$.
+Now $256^i\le q<2^{6j}$ implies $j+i\le2r$. Hence the same $v$ works
+at every one of the indicated scales. A single missing member in every such
+run beyond a threshold, on one allowed class, would suffice for a disproof.
+
+\newpage
+\secname{A squarefree sieve across several scales}\label{sec:sieve}
+We next vary $v$ along an ordinary progression. This gives many different
+square classes at comparable sizes. Take an integer $N\ge2592D^2$, put
+$V=D^2N\ge e^3$, and choose any nonempty finite $J$ with
+$2b+4\le j$ and $2^j\le V$ for each $j\in J$. For $N\le k<2N$ let
+\[
+ a_k=1+Dk,\qquad f_k=1+(D/2)a_k,\qquad
+ c_k=a_k f_k,\qquad v_k=1+Da_k .
+\]
+Then $V<v_k\le2V$, $v_k^2-1=2Dc_k$, $(c_k,D)=1$, and $(a_k,f_k)=1$.
+The $c_k$ are strictly increasing and at most $V^2$.
+
+For an indicated prime $p$, if $p$ divides $t-1$ exactly once then it
+divides $G(t)-1=2(t-1)(t+1)$ exactly once. Hence $p$ divides $z-1$
+exactly once, and $z\equiv e\equiv1\pmod p$. Thus $v_p(D)=1$. It follows
+that $v_p(v_k^2-1)=1$. This also works at $k=0$, giving the promised
+allowed representative $A=(1+D)^2-1$, strictly between consecutive squares.
+
+\begin{lemma}\label{lem:sieve}
+At least $N/18$ indices in the progression have $c_k$ squarefree.
+\end{lemma}
+\begin{proof}
+Each positive linear factor is at most $2V$ and is coprime to its own
+slope. Both factors are odd. At a prime $p\ge3$ the bad indices for
+one factor lie in at most one class modulo $p^2$. There are at most
+$\lfloor N/p^2\rfloor+1$ of them. Sum over $p\le U=\lfloor\sqrt{2V}\rfloor$,
+enlarging the range to all integers from $3$ to $U+2$. The sum of the
+floor terms is at most $N/9+N/3$, by isolating $3$ and using
+\[
+ \left\lfloor N/a^2\right\rfloor+\lfloor N/a\rfloor
+ \le \lfloor N/(a-1)\rfloor\qquad(a\ge4).
+\]
+The total loss for two factors is at most $8N/9+2U$. Since $36U\le N$,
+at least $N/18$ remain. Coprimality makes the product squarefree.
+\end{proof}
+
+\heading{The endpoint radical inequality.}
+At any hit in this family, $qS=L^2$ implies $LS\mid L^3$, so
+$R=\rad(L)$. Write $L=w^2 h$. Then $R\mid wh$ and $wR\le L$. Since
+$q<v^4\le v^u$ the full word satisfies
+\begin{equation}\label{eq:quality}
+  \frac{S}{R^2}\ge \frac{w^2}{q}\ge \frac{v^{2u}}{q}> v^u>V^u .
+\end{equation}
+The gain comes from the forced square in the lcm. This estimate is
+uniform over all possible lengths and terminal heights.
+
+\newpage
+\secname{Joint counting and the pointwise hypothesis}
+Write $Q_j(c)=4^j\cdot2Dc$. Let $E_J$ consist of the squarefree integers
+$c\in[1,V^2]$ coprime to $D$ such that for every $j\in J$ some compatible
+$s$ satisfies
+\begin{equation}\label{eq:intersection}
+ Q_j(c) S=L^2,\qquad S>V^{2^j}R^2 .
+\end{equation}
+The witnesses for different $j$ may be entirely different. There is no
+progression condition on $c$ and no restriction on the sizes of the lcms.
+
+\begin{theorem}[Finite intersection bound]\label{thm:joint}
+Let $I$ be the indices retained by Lemma~\ref{lem:sieve}. Then
+\[
+ \#\{k\in I : \Hit(Q_j(c_k))\text{ for every }j\in J\}\le |E_J|.
+\]
+In particular, universal termination implies $18|E_J|\ge N$.
+\end{theorem}
+\begin{proof}
+For any index on the left, apply the full word argument with $v=v_k$
+at each scale. Compatibility and \eqref{eq:quality} put $c_k$ in the
+intersection. Strict increase proves injectivity.
+\end{proof}
+
+For a fixed $j$, all selected denominators lie in
+$[(2^j V)^2,4(2^j V)^2]$. Taking $2^j$ comparable to $V$ gives
+$\gg_D X^{1/4}$ candidates at scale $X=(2^j V)^2$ with
+$\log(S/R^2)\gg X^{1/4}\log X$ at a hit. With several scales a deficit
+of the intersection suffices even if each separate count is large.
+
+\heading{The comparison is direct.}
+The earlier \code{SqSparse.SparseRadical} asks for unbounded parameter
+pairs with a uniform additive constant $K$ and a pointwise upper bound
+on $\log S$ in terms of $\log R$, with exponent below $342/275$ in
+general and below $1314/761$ on a particular terminal Pell locus.
+Every such estimate gives, at one fixed pair,
+\[
+                    \log S\le 2\log R+K\quad\text{for all compatible }s .
+\]
+This weaker ceiling already makes $E_J$ empty for $V>\exp K$.
+It also bounds every $q\in\Test_{b,m}$ by $\exp K$, because
+\eqref{eq:spike} gives $w>q$ and $S/R^2\ge w^2/q>q$.
+
+The new tests allow exceptions. Theorem~\ref{thm:joint} needs
+$18|E_J|<N$ in one box. Theorem~\ref{thm:main} needs fewer than $n^2$
+exceptional denominators in one interval $[4^n,C^n]$ for each $C\ge2$
+on one class. It suffices that the count up to $X$ be $o((\log X)^2)$,
+by taking $X=C^n$. Neither test requires control on all compatible sets.
+These are quantitative relaxations. The Lean implications compare
+the arithmetic hypotheses directly, without using a disproof to infer
+one from another.
+
+\newpage
+\secname{Where the divisor count loses the saving}
+Replace $S$ by a free positive integer $B$ in $qB=L^2$ and retain
+\eqref{eq:spike}. Call the resulting predicate $\mathcal A(q,L)$.
+Every exceptional denominator has such a witness. The following two
+statements give quite different counts for the two coordinates.
+
+\begin{proposition}\label{prop:projection}
+For integers $T_0\ge2$ and $Y\ge1$,
+\[
+ \#\{1\le L\le Y:\exists q\ge T_0^6,\ \mathcal A(q,L)\}
+ \le \left\lfloor Y/T_0^{T_0}\right\rfloor .
+\]
+Yet every positive $q$ has arbitrarily large $L$ with $\mathcal A(q,L)$.
+\end{proposition}
+\begin{proof}
+If $q\ge T_0^6$, then $u>T_0$ and $w>T_0^{T_0}$ by
+\eqref{eq:spike}. For a square divisor $w^2$ there are at most
+$\lfloor Y/w^2\rfloor$ multiples. The floor inequality of
+Lemma~\ref{lem:sieve} telescopes over $w>T_0^{T_0}$ to give the result.
+For any $q$ take $u>q+3$, $w=1+q^{u+1}$, $L=q w^2 r$ and
+$B=q w^4 r^2$ with $r$ arbitrarily large. All the displayed
+arithmetic conditions hold.
+\end{proof}
+
+For $Y$ unrestricted, the projected count in the interval of
+Theorem~\ref{thm:main} is exactly
+\[
+ \left\lfloor\sqrt{C^n/A}\right\rfloor-
+ \left\lceil\sqrt{4^n/A}\right\rceil+1
+ \qquad (C\ge4).
+\]
+For the constructed $C>4$ this grows exponentially in $n$. Even if
+we restrict to the $n^2$ selected inputs, all $n^2$ pass, against the
+required upper bound $n^2-1$.
+
+\heading{An obstruction with actual spaced roots (paper argument).}
+Keep the forced prefix through $w^2$ and let $M$ be its product.
+Append four roots
+\[
+       a,\quad ah,\quad ah^3,\quad ah^7,\qquad a=4qM,\quad h=a+1 .
+\]
+Since $M$ contains $w^2$ and $w$, we have $a>w^3$, which gives the
+first new cubic gap $w^6<4a^2$. Each of the last three roots exceeds
+the square of its predecessor. The lcm is $ah^7$. At each prime of $q$ exactly
+the four appended roots attain the maximum. Hence all compatibility
+conditions hold, as do $q\mid L^2$ and the forced square-divisor test
+when $v<u^2$.
+The leftover fraction before appending is $1/[w^4(w^2-1)]$. The added
+mass is at most $4/a^2$ and is strictly smaller. Consequently
+\[
+               0<1- qS/L^2 < 2q/w^6 .
+\]
+This relaxation, even with very small relative error and the original
+prefix, still covers every candidate. The added roots need not follow
+the greedy rule, and no assertion about the radical of the modified
+sum is used. The missing estimate must exploit more than these tests.
+
+\newpage
+\secname{Verification and scope}
+All eight local Lean modules compile against
+\code{FormalConjectures.ErdosProblems.282} at revision
+\code{9097e2f90e66d2f6244209cb1c07f7120d17ec53} under Lean 4.33.1.
+The upstream research declaration is referenced for its type only.
+The dependency audit checks each local definition and proof and the
+declarations in the support modules. The audit covers 282 declarations including 61 local proofs.
+The only logical dependencies reported are \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lp{0.65\textwidth}@{}}
+\toprule
+Module & Main contribution \\
+\midrule
+\code{Amplify} & Recover the full word with the forced square and dyadic count.\\
+\code{Progression} & Preserve all simple inert primes and prove \eqref{eq:quality}.\\
+\code{Sieve} & Count squarefree products with all floor terms included.\\
+\code{Count} & Joint count, disproof criterion and comparison of hypotheses.\\
+\code{Classes} & Pell solutions and the coprime square-divisor test.\\
+\code{Runs} & Long geometric runs on one square class.\\
+\code{Rectangle} & The $n^2$ denominators, their injectivity and the class count.\\
+\code{Projection} & Both projections in Proposition~\ref{prop:projection}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\heading{Provenance.}
+The previous \code{Departure} module supplies \code{strip}, \code{collect},
+\code{peel} and the growth lemmas. The earlier \code{Inert} and
+\code{TerminalLCM} modules supply the inert maximum tests and denominator
+clearing. The definition of compatibility uses the predicates from
+\code{Sparse}. Mathlib supplies the existence of a positive Pell solution.
+The complete paths and hashes are recorded in \code{verification/lean.log}.
+No conditional disproof from an earlier project is invoked.
+
+\heading{Exact checks.}
+For $b=3,m=1$ one gets $z=2081028097$ and a 343-bit $D$.
+At $N=2592D^2$, $k=N$, $j=10$, an independent integer replay checks
+12 forced roots through $w^2$ with a 1,415,520-bit $w$. This is a test
+before the squarefree filter. Smaller auxiliary moduli check the sieve
+directly. The Pell rectangles with $x=1+D$ at $n=10,20$ produce 100
+and 400 distinct denominators. These tests verify parameters and finite
+identities. They do not determine whether any full orbit terminates.
+
+\heading{What remains open.}
+The asymptotic readings of the finite bounds, the padded-word argument
+and the numerical checks are outside the Lean audit. The finite reductions
+are unconditional. No upper bound establishing a deficit in the integer
+solution sets is known from these arguments. In particular, the universal
+squares statement has neither been proved nor disproved here.
+\end{document}

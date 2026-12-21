@@ -1,0 +1,486 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.04in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\definecolor{ink}{HTML}{163C54}
+\usepackage[colorlinks=true,linkcolor=ink,urlcolor=ink,
+  pdftitle={Four consecutive roots in the greedy square algorithm}]{hyperref}
+\pagestyle{myheadings}
+\markright{\textsc{Erd\H{o}s 282}\quad\textit{Four consecutive roots}}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\height}{\mathrm{H}}
+\newcommand{\den}{\operatorname{den}}
+\newcommand{\ev}[2]{[#1]_{#2}}
+\newcommand{\leans}[1]{\texttt{\small #1}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Four consecutive roots in the\\[4pt]greedy square algorithm\par}
+\vspace{7pt}
+{\large Rational reconstruction, switching and boundary hits}\\[6pt]
+{\small 21 December 2026 \quad$\cdot$\quad Partial results on Erd\H{o}s problem 282}
+\end{center}
+\begin{abstract}
+At arbitrary increasing sample times, suppose four consecutive roots of a
+positive greedy run are given by fixed rational functions of a rational
+parameter. We recover the incoming remainder as a single rational function
+at all sufficiently late samples. The parameters need no recurrence.
+For a finite list of such descriptions covering all late starts, we prove
+a uniform upper bound on growth, even under arbitrary switching. For
+a fixed rational block recurrence, a boundary hit recurring infinitely
+often must already occur in block zero. This reduces a sufficient test on
+an inert-prime orbit to a finite prefix \emph{given} the recurrence.
+We prove these results in Lean 4. Existence of a nonterminating rational
+input remains open here.
+\end{abstract}
+
+\section{The orbit and the main statements}
+At a positive rational remainder, ordinary greedy subtraction takes the
+largest available reciprocal square that fits. The question asks for
+termination on every rational input in
+$[0,\pi^2/6-1)\cup[1,\pi^2/6)$. We use the strict continuation of
+\emph{InertStrictOrbit}, starting with positive integers $A_0,M_0$ and
+$n_0\ge6$,
+\begin{equation}\label{eq:strict}
+ r_i=\frac{A_i}{M_i^2},\qquad n_i=1+\left\lfloor\sqrt{M_i^2/A_i}\right\rfloor,
+ \qquad (A_{i+1},M_{i+1})=(A_i n_i^2-M_i^2,M_i n_i).
+\end{equation}
+A \emph{hit} is $r_i=1/(n_i-1)^2$. At a hit ordinary greedy takes
+$n_i-1$ as its root and finishes, while \eqref{eq:strict} uses $n_i$.
+Here successive strict roots differ by at least two, so used denominators
+do not interfere. If the strict orbit has finitely many hits, restarting
+after the last one gives an admissible positive rational input on which
+ordinary greedy never finishes. This restart implication and the spacing
+facts for \eqref{eq:strict} are prior results.
+
+Our analytic statements apply to any \emph{run}, meaning strictly increasing
+positive integers $n_i$ and positive rationals $r_i$ with
+\begin{equation}\label{eq:run}
+ r_{i+1}=r_i-n_i^{-2},\qquad r_i n_i^2\le4,\qquad
+ n_i^3\le 8n_{i+1}^2 .
+\end{equation}
+Both \eqref{eq:strict} and infinite greedy runs with increasing roots
+$n_i\ge2$ and $r_i(n_i-1)^2<1$ satisfy these conditions. We use index zero
+for the incoming seed. The upstream function at time zero already records
+the first subtraction.
+
+\begin{theorem}[Four-root reconstruction]\label{thm:recover}
+Let $j_s$ be any strictly increasing sequence of nonnegative indices.
+Suppose $n_{j_s+k}=F_k(x_s)$ for $0\le k<4$, with fixed $F_k\in\Q(X)$
+and $x_s\in\Q$. Put $a=\deg F_0$, the maximum of the two reduced degrees.
+There exists $R\in\Q(X)$ of degree strictly less than $5a$ with
+$r_{j_s}=R(x_s)$ for every sufficiently large $s$.
+\end{theorem}
+A description of a window consists of the four functions $F_k$.
+All evaluations are at regular points. The next result permits any choice
+of description and rational parameter separately at each starting index.
+
+\begin{theorem}[Arbitrary switching]\label{thm:switch}
+Suppose a list of $L$ descriptions covers every sufficiently late
+four-root window of a run. Let $D$ be a positive integer at least five
+times the largest first degree. Write
+\[
+ H_i=\height(r_i),\quad T_i=8H_i,\quad M=L+3,\quad B=2^M D-1,
+ \qquad \height(b/c)=\max(|b|,c)
+\]
+for reduced fractions with $c>0$. Then for some $i_0$,
+\begin{equation}\label{eq:iter}
+ T_{i+Mk}^{\,D^k}\le T_i^{\,B^k}\qquad(i\ge i_0,\ k\ge0).
+\end{equation}
+There is a $K>0$ depending only on $L,D$ such that eventually
+\begin{equation}\label{eq:digits}
+                  n_{i+K}^{\,2}<n_i^{\,2^K}.
+\end{equation}
+\end{theorem}
+In particular, the existence of arbitrarily late violations for every
+$K$ excludes every finite list. This includes runs having arbitrarily long
+late intervals of $n_{i+1}\ge n_i^{2-\varepsilon}$ for each
+$\varepsilon>0$, by choosing $2(2-\varepsilon)^K\ge 2^K$ for fixed $K$.
+Finite lists also arise from switching between finitely many rational
+transitions with rational block outputs of positive bounded length.
+A starting phase and the finitely many transitions crossed by four outputs
+give a finite list by composition. Theorem~\ref{thm:switch} itself
+requires no transitions.
+
+\section{Recovering the incoming remainder}
+For $x=b/c$ in lowest terms with $c>0$ and a polynomial $P$ of degree
+at most $d$, write $\ev{P}{d}(x)=c^dP(x)$. We call $d$ the weight, which
+may exceed the degree. Fixed rational coefficients give a fixed integer
+$N>0$ such that $N\ev{P}{d}(x)\in\Z$, and
+$|\ev{P}{d}(x)|\ll\height(x)^d$. Implicit constants below are independent
+of the sample index. We use the rational height estimate from the earlier
+\emph{Height} and \emph{Projective} proofs,
+\[
+ \height(F(x))\asymp \height(x)^d,\qquad
+ F=A/B,\quad (A,B)=1,\quad d=\max(\deg A,\deg B).
+\]
+For clarity, the upper bound comes from evaluation after clearing
+coefficients. For the lower bound, the two degree-$d$ homogeneous forms
+have no common projective zero. B\'ezout identities in the two affine
+charts bound their common integer divisor by a fixed constant, using
+$\gcd(b,c)=1$. On the compact real locus $\max(|b|,|c|)=1$ the maximum
+of their absolute values has a positive minimum. Scaling gives the estimate.
+Consequently if $F(x)$ is a positive integer,
+\begin{equation}\label{eq:forms}
+ |\ev{B}{d}(x)|\asymp1,\qquad
+ |\ev{A}{d}(x)|\asymp\height(x)^d .
+\end{equation}
+Indeed the numerator has the general upper bound and the quotient is
+$\asymp\height(x)^d$. The nonzero denominator has a fixed lower bound
+from its integer multiple. This argument allows $x$ to approach a finite
+irrational pole.
+
+\begin{lemma}\label{lem:small}
+For a run we have $n_i^2\le4H_i$, $H_{i+1}\le2H_in_i^2\le8H_i^2$ and
+\[
+ (i+1)H_i\ll n_i^5,\qquad r_{i+4}\ll n_i^{-10}.
+\]
+\end{lemma}
+\begin{proof}
+Use $r_i\ge1/H_i$ and subtract $1/n_i^2$ over a common denominator.
+Eventually $4 n_i^7\le n_{i+1}^5$ by \eqref{eq:run}, since it suffices that
+$n_i\ge16\cdot8^5$. The bound for $(i+1)H_i$ now propagates by induction
+using $i+2\le2(i+1)$. Four iterations of the spacing inequality give
+$n_i^{81}\ll n_{i+4}^{16}$. Since $80<81$, the size bound at $i+4$
+gives the last assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:recover}]
+Write $F_k=A_k/B_k$ in reduced form and $d_k=\deg F_k$. Suppress the
+sample index and put $x=x_s$, $X_0=\height(x)$, $i=j_s$,
+$m=5a$, $\ell=2\sum_k d_k$. The values $x_s$ are distinct since
+$n_{j_s}$ increases. Thus $X_0\to\infty$ and $a>0$. Set
+\[
+ y=\sum_{k=0}^3 n_{i+k}^{-2}=r_i-r_{i+4},\quad
+ V=A_0^5\prod_{k=0}^3 A_k^2,\quad
+ U=\sum_{k=0}^3 B_k^2\,V/A_k^2,\quad W=B_0^{10}.
+\]
+The factors in $U$ cancel polynomially. The padding by $A_0^5$ gives
+$U,V$ weight $m+\ell$, with $y=U(x)/V(x)$. By \eqref{eq:forms},
+\[
+ |\ev{V}{m+\ell}(x)|\asymp X_0^{m+\ell},
+ \qquad |\ev{W}{2m}(x)|\ll1.
+\]
+Use the homogeneous Pad\'e relation
+\begin{equation}\label{eq:pade}
+ PU+QV=WZ,\qquad \deg P,\deg Q\le m,\quad\deg Z\le\ell .
+\end{equation}
+The coefficient space has dimension $2(m+1)+\ell+1$, while the target
+has dimension $2m+\ell+1$. A nonzero kernel vector exists, and $P,Q$
+cannot both vanish because $W\ne0$. Evaluate at weight $2m+\ell$ and
+divide by $\ev{V}{m+\ell}(x)$ to get
+\[
+ |\ev{P}{m}(x)y+\ev{Q}{m}(x)|\ll X_0^{-m}.
+\]
+By Lemma~\ref{lem:small} and $n_i\asymp X_0^a$ we have
+$|r_i-y|\ll X_0^{-2m}$ and $H_i=o(X_0^m)$. We can therefore replace
+$y$ by $r_i$ in the displayed bound. Multiplication by a fixed positive
+integer times $\den(r_i)$ gives an integer tending to zero. Hence
+$P(x)r_i+Q(x)=0$ eventually. If $P=0$, then $Q$ has infinitely many
+zeros, a contradiction. Reducing $-Q/P$ gives $R$, discarding finitely
+many exceptional samples. The lower height estimate for $R$, together
+with $H_i=o(X_0^m)$, forces $\deg R<m$.
+\end{proof}
+
+\section{A uniform growth restriction}
+\begin{proof}[Proof of Theorem~\ref{thm:switch}]
+Ignore descriptions that occur finitely often. For each remaining one,
+enumerate its starts in increasing order and apply
+Theorem~\ref{thm:recover}. Discard finitely many samples per description.
+Both $r_i$ and $r_{i+3}$ are now rational functions of its parameter, the
+latter by subtracting three terms. Let their degrees be $f,e$ respectively.
+In particular $0<f<D$, since $r_i$ decreases strictly. We divide the
+starts of each description into two cases according to these fixed degrees.
+
+\smallskip
+\noindent\textbf{Case 1.} If $e<8f$, then $eD+f<8fD$.
+The height estimate at distinct parameters implies, eventually,
+\begin{equation}\label{eq:loss}
+                     H_{i+3}^{D}H_i\le H_i^{8D}.
+\end{equation}
+The strict inequality between exponents absorbs any fixed height constants.
+
+\smallskip
+\noindent\textbf{Case 2.} If $e\ge8f$, then $H_i^8\ll H_{i+3}$.
+Since $T_{j+1}\le T_j^2$, each of the three steps satisfies
+$H_j^2\ll H_{j+1}$ for $j=i,i+1,i+2$. Indeed, with
+$\rho_j=T_j^2/T_{j+1}\ge1$ the product
+$\rho_i^4\rho_{i+1}^2\rho_{i+2}=T_i^8/T_{i+3}$ is bounded.
+By Lemma~\ref{lem:small}, $H_j\asymp n_j^2$ at these three positions.
+It follows that $n_j^2\ll n_{j+1}$ for $j=i,i+1$.
+
+Consider the gaps at these first two positions,
+\[
+             g_j=n_j^2-\frac1{r_j}=\frac{n_j^2r_{j+1}}{r_j}>0 .
+\]
+They are bounded since $1/r_j<n_j^2$ and $r_{j+1}\le4/n_{j+1}^2$.
+Their denominators divide the numerators of $r_j$, which are bounded by
+$4H_j/n_j^2$. Thus each gap has finitely many values. Each is also a
+rational function of the common parameter, so a value attained infinitely
+often is an identity. Call the two constants $k,l>0$. The outputs
+$s=n_i$, $t=n_{i+1}$ now satisfy the identity
+\[
+                         k t^2=s^4-ks^2+kl .
+\]
+We use the earlier quartic lemma \leans{SqQuartic.dropGap}, which gives
+$4l\le k$. Its key point is that if $4l>k$, writing $s=A/B$ in lowest
+terms makes $U=t B^2$ polynomial and forces
+$kU^2=A^4-kA^2B^2+klB^4$. The right side has degree
+$4\max(\deg A,\deg B)$ by positivity of its leading form.
+The polynomial $U$ is coprime to $A(2A^2-kB^2)$, as follows by reducing
+the identity and its completed square. Differentiation forces $U$ to
+divide the nonzero Wronskian of $B,A$, which has smaller degree.
+In particular, every start of this second kind has one fixed initial gap
+per description and the gap strictly decreases at the next step.
+
+\smallskip
+If \eqref{eq:loss} fails at $L+1$ consecutive sufficiently late starts,
+the $L+1$ starting gaps form a strictly decreasing sequence in a set of
+size at most $L$. This is impossible. Thus for each sufficiently large $i$
+there exists $0\le u\le L$ for which \eqref{eq:loss} holds at $j=i+u$.
+There $T_{j+3}^D\le T_j^{8D-1}$. On all other steps use $T_{v+1}\le T_v^2$,
+which yields
+\[
+ T_{i+M}^{D}\le T_i^{\,2^u(8D-1)2^{L-u}}
+                   \le T_i^{\,2^M D-1}.
+\]
+Iteration proves \eqref{eq:iter}, uniformly in $k$. Choose a positive
+integer $k$ so that $5B^k<(2^MD)^k$ and set $K=Mk$.
+Eventually $n_i^2\le T_i\le n_i^5$ by Lemma~\ref{lem:small}.
+If \eqref{eq:digits} failed, then
+$n_i^{2^K D^k}\le T_{i+K}^{D^k}\le T_i^{B^k}\le n_i^{5B^k}$, impossible
+for $n_i>1$.
+\end{proof}
+
+The implied bound on the exponential growth rate of $\log T_i$ is
+$(B/D)^{1/M}<2$. The conclusion allows root growth near the exponent
+$3/2$ in \eqref{eq:run}. In particular, spacing alone does not force
+a conflict with \eqref{eq:digits}.
+
+\section{Rational blocks and the inert-prime test}
+Let $h>0$. A rational block model has parameters $x_i\in\Q$, a rational
+transition $G$ and rational outputs $F_0,\ldots,F_{h-1}$, satisfying
+\begin{equation}\label{eq:block}
+ x_{i+1}=G(x_i),\qquad n_{hi+j}=F_j(x_i)
+             \quad(i\ge0,\ 0\le j<h).
+\end{equation}
+This is a hypothesis on the entire root sequence. The model has no
+prescribed remainder function.
+
+\begin{theorem}[All phases, including block zero]\label{thm:block}
+In a run satisfying \eqref{eq:block}, each sequence $r_{hi+j}$ for
+fixed $j\ge0$ is given by a rational function of $x_i$ for every $i$.
+In a strict continuation \eqref{eq:strict}, each phase either hits in
+every block or hits in only finitely many blocks. If block zero has no
+hits, the square variant of problem 282 is false.
+\end{theorem}
+\begin{proof}
+Composing outputs with iterates of $G$ gives rational expressions for all
+fixed offsets, including windows crossing block boundaries.
+Theorem~\ref{thm:recover} at starts $hi+j$ gives a rational expression
+$R$ valid for $i\ge b$. For all $i\ge0$ use
+\[
+ r_{hi+j}=R(G^{\circ b}(x_i))+
+             \sum_{v=0}^{hb-1}\frac1{n_{hi+j+v}^{2}} .
+\]
+Every term is regular at every sample. The $x_i$ are distinct because
+$n_{hi}$ increases. Equality with $1/(n_{hi+j}-1)^2$ infinitely often
+forces equality of rational functions, hence equality even at $i=0$.
+If no phase hits in block zero, there are finitely many hits in each of
+the $h$ phases. Apply the restart implication for \eqref{eq:strict}.
+\end{proof}
+For ordinary positive greedy runs this supplies the missing remainder
+hypothesis of the earlier rational-block classification. Subtraction over
+a block gives the required telescope. The proof of
+\leans{SqBlocks.classifyOutputs} then invokes the degree and pole
+classification from the earlier \leans{SqReduction} module.
+
+\begin{corollary}[Inert prefix]\label{cor:inert}
+Let $p\ge31$ be prime, $p\equiv3\bmod 4$, and start
+\eqref{eq:strict} with $A_0=M_0=p$. Suppose \eqref{eq:block} holds.
+If at most one of the roots at indices $0\le i<h-1$ is divisible by $p$,
+there exists an admissible nonterminating rational input. For $h\le4$
+the divisibility hypothesis is automatic.
+\end{corollary}
+\begin{proof}
+Index zero is clear since $p$ is nonsquare. At a hit $j>0$ the expansion
+of $1/p$ uses the $j$ previous strict roots and $n_j-1$. At least three
+roots have maximal positive $p$-adic valuation. Indeed after multiplication
+by the squared common denominator and reduction modulo $p$, one or two
+nonzero squares cannot sum to zero. This is the prior inert collision
+lemma. At least two of these roots precede $j$, excluding hits at $j<h$
+under the prefix hypothesis. Apply Theorem~\ref{thm:block}.
+
+To check the short case put $n=n_0\ge6$. We have
+$(n-1)^2\le p<n^2$ and $n^2-p\ge2$ because $p=(n-1)(n+1)$ is impossible.
+Also $2n^2\le3(n-1)^2\le3p$, so $n<p$. If $n_1\ge p$, then
+\[
+ 2(p-1)^2\le(n^2-p)(n_1-1)^2\le pn^2\le3p^2/2,
+\]
+contrary to $p\ge31$. Thus $n_0,n_1<p$, leaving only index two as a
+possible multiple among the first three.
+\end{proof}
+Unconditionally, the actual upstream remainders at $1/p$ are positive
+through time three by the same prefix estimate. The corollary allows
+arbitrarily many subsequent multiples of $p$ and finitely many subsequent
+hits. In that case its counterexample comes from a restart and need
+not equal $1/p$.
+
+\section{An attempted return and exact finite tests}
+\begin{proposition}[Failure of a four-step return]\label{prop:trial}
+For every integer $t\ge10$, the seed $1/(324(t^2-1))$ has four strict
+greedy cuts with roots
+\begin{align*}
+ n_0&=18t, &n_1&=18t^2-9,\\
+ n_2&=36t^4-36t^2+5, &n_3&=216t^6-324t^4+63t^2+23 .
+\end{align*}
+The remainder $r_4$ after these four cuts is never $1/k$ for any positive
+integer $k$.
+\end{proposition}
+\begin{proof}
+The first two gaps are $324$ and $81$. At the next step the gap is
+$n_2+20$, leaving the constant-gap pattern. Direct subtraction gives
+$r_4=P(t)/Q(t)$ with
+\begin{align*}
+ P(t)&=7776t^{10}-464940t^8+910332t^6-515799t^4+61506t^2+13225,\\
+ Q(t)&=324t^2(t^2-1)(2t^2-1)^2(6t^2-5)^2(6t^2-1)^2n_3^2 .
+\end{align*}
+For each incoming fraction $a/b$, the two quantities
+$b-a(n_i-1)^2$ and $an_i^2-b$ are positive by expansion in $u=t-10$.
+More explicitly, starting at $a=1$, $b=324(t^2-1)$, take the next pair
+to be $(an_i^2-b,bn_i^2)$ divided by the successive factors
+$324,81,1,1$. In these coordinates both inequalities have nonnegative
+coefficients and positive constant terms, and the last pair is $(P,Q)$.
+
+The extended Euclidean algorithm over $\Q[t]$ gives integer polynomials
+$U,V$ with
+\[
+                 UP+VQ=313186606132021803130478760000=:d .
+\]
+The identity is checked in \leans{SqTrial.bezout}, with positive and
+negative parts separated. A unit exit would imply $P(t)\mid Q(t)$ and
+hence $P(t)\mid d$. For $u\ge500$ we have $P(u+10)\ge7776u^{10}>d$.
+For $0\le u<500$, exact division gives $d\bmod P(u+10)\ne0$ in each
+case, checked by kernel reduction in \leans{SqTrial.small}.
+\end{proof}
+The proposition rules out a return to any reciprocal-integer seed
+at this particular exit. It gives no conclusion about later exits.
+As an independent check of reconstruction, the four-term sum in this
+example gives a $10$ by $12$ linear system after eliminating $Z$ and
+using the unpadded denominator. In the parameter $t$, require the
+top ten coefficients of $PU+QV$ to vanish. In $z=1/t$, reverse the
+input polynomials at the denominator degree and require the bottom ten
+coefficients to vanish. In each chart the nullity is four and every
+computed basis vector recovers the stated input by $-Q/P$.
+
+\subsection*{Testing the inert seeds}
+For each inert prime $31\le p<5\,000\,000$ we iterated
+\eqref{eq:strict} by integer square roots through index eight. There
+were $174\,314$ primes, no boundary equalities and just two multiples,
+\[
+ (p,i,(n_i/p)\bmod p)=(1483,6,1472),\qquad(700811,7,291132).
+\]
+For the 17 such primes below 180, through index 34, the only pairs
+$(p,i)$ with $p\mid n_i$ were $(59,10),(79,24),(83,15),(127,14)$.
+There were no hits. Even a single multiple invalidates the simpler
+strategy of avoiding $p$ altogether for that seed.
+
+We also tested \eqref{eq:block} from block zero, using only the first
+two output functions. If their degrees are bounded by $a,b$, their
+values $X,Y$ satisfy a nonzero relation of bidegree at most $(b,a)$.
+Indeed, take the resultant in the parameter of $A-XB,C-YD$ for
+reduced pairs. It is nonzero because over $\Q(X)$ the roots of the
+first polynomial are algebraic and cannot solve the second for
+independent $Y$, by coprimality of $C,D$. Both outputs are nonconstant.
+Form the square evaluation matrix with columns
+$X^uY^v$, $0\le u\le b$, $0\le v\le a$, evaluated at the first
+$(b+1)(a+1)$ pairs $(n_{hi},n_{hi+1})$. The following are the residues
+for the first seed in the test, modulo $1\,000\,000\,007$.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$h$ & $a$ & $b$ & Rows & Determinant for $p=31$\\
+\midrule
+2 & 2 & 4 & 15 & 165274258\\
+3 & 2 & 3 & 12 & 2456973\\
+4 & 1 & 3 &  8 & 765607207\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every determinant for the 17 seeds and three degree ranges is nonzero
+modulo this prime. Thus all 51 combinations exclude the corresponding
+classes of rational outputs, irrespective of transition degree. The
+finite searches, determinant calculations and two parameter-chart checks
+are separate Python calculations, outside the formal proofs.
+
+\clearpage
+\section{What increasing the local precision can detect}
+To isolate the obstruction to proving the inert multiplicity hypothesis,
+suppose a representation of $1/p$ uses roots of maximal valuation $e>0$.
+Multiply the equation by $p^{2e}$. The target is $p^{2e-1}$, and roots
+below the maximum contribute multiples of $p^2$ in the local ring.
+Each root $p^e u$ at the maximum contributes the unit square $u^{-2}$.
+After fixing the lower terms, the residue to be supplied by these squares
+is divisible by $p$. The following elementary lifting statement is
+formalized in \leans{SqLocal.threeUnits}.
+
+\begin{proposition}\label{prop:lift}
+For each prime $p\equiv3\bmod4$ there are fixed integers $a,b$ prime to
+$p$ such that for every $z\in p\Z$ and every $s\ge1$ there exists an integer
+$c\equiv1\bmod p$ with
+\[
+                        a^2+b^2+c^2\equiv z\pmod{p^s}.
+\]
+\end{proposition}
+\begin{proof}
+Choose $a^2+b^2\equiv-1\bmod p$. The sets of squares and $-1$ minus
+squares have $(p+1)/2$ elements each and therefore intersect. Neither
+$a$ nor $b$ vanishes modulo $p$ since $-1$ is a nonsquare. Start with
+$c=1$ at $s=1$. Given $a^2+b^2+c^2-z=p^s w$, write $p=2m+1$ and put
+$c'=c+p^s m w$. Then
+\[
+        \frac{a^2+b^2+(c')^2-z}{p^s}
+          = w(1+2cm)+p^s m^2 w^2 \equiv 0\pmod p .
+\]
+The residue of $c$ modulo $p$ is preserved.
+\end{proof}
+Taking inverses of these three units modulo $p^s$ gives possible unit
+parts of three maximal roots. Positive representatives can be taken
+arbitrarily far apart, even subject to any prescribed lower bound on
+each successive root in terms of its predecessor. This addresses the
+local equation and one-sided spacing alone. The floor in
+\eqref{eq:strict} fixes the actual next root and leaves no such freedom.
+The lift makes no assertion that the chosen representatives occur in
+a greedy orbit.
+
+\subsection*{Verification and remaining obstruction}
+The local Lean files prove Theorems~\ref{thm:recover}, \ref{thm:switch}
+and \ref{thm:block}, Lemma~\ref{lem:small}, Corollary~\ref{cor:inert}
+and Propositions~\ref{prop:trial} and \ref{prop:lift}.
+Proposition~\ref{prop:trial} uses the expanded
+polynomials in $u$ and proves the four cut inequalities, exact updates
+and failure of a unit exit. Our files \leans{verification/refs.py} and
+\leans{verification/verify.log} identify the source paths and hashes for
+the previous height, gap, quartic, rational-block and inert-orbit proofs.
+The build uses Lean 4.33.1 and the upstream problem statement at commit
+\leans{9097e2f90e66d2f6244209cb1c07f7120d17ec53}.
+Only the type of the open assertion enters the conclusions. No proof
+of the open assertion is used.
+
+Neither route here supplies an infinite witness. The valuation argument
+permits three or more roots tied at the highest valuation. The available
+spacing and height inequalities do not preclude two earlier multiples of
+a fixed prime. The finite-prefix criterion depends on realizing the
+entire strict sequence by rational blocks, which the finite tests exclude
+in the specified ranges. The growth theorem leaves slower orbits and
+orbits without a finite rational description untreated. Extending any
+finite census to all times would require an additional invariant.
+\end{document}
