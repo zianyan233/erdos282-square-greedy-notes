@@ -1,6 +1,6 @@
 # Erdős Problem #282 (Greedy Squares): Fixed-Height Obstructions, Prime-Slice Counting & Conditional Vojta Notes
 
-> **Status: `OPEN_PARTIAL` (Updated 2026-12-21).** [Erdős Problem #282 — squares variant](https://www.erdosproblems.com/282) (`Erdos282.erdos_282.variants.sq`) is **not solved** here. This repository records unconditional algebraic/rational telescoping obstructions, stopping height explosions, prime-slice counting bounds, Lean 4 formalizations, Python verification scripts, and conditional geometric notes.
+> **Status: `OPEN_PARTIAL` (Updated 2026-12-22).** [Erdős Problem #282 — squares variant](https://www.erdosproblems.com/282) (`Erdos282.erdos_282.variants.sq`) is **not solved** here. This repository records unconditional algebraic/rational telescoping obstructions, stopping height explosions, prime-slice counting bounds, Lean 4 formalizations, Python verification scripts, and conditional geometric notes.
 
 ## Summary of Results
 
@@ -64,3 +64,11 @@ An additional **685 audited Lean 4 declarations/theorems** (`0 sorry`, `0 native
 An additional **208 audited local Lean 4 declarations** (`135` local theorems/proofs across `20` new Lean files, `0 sorry`, `0 native_decide`, standard axioms `[propext, Classical.choice, Quot.sound]`) are archived under `updates/2026-12-21/`:
 - [`round2-averaged-lcm-sparsity/`](updates/2026-12-21/round2-averaged-lcm-sparsity/) (`8` Lean files, `93` local declarations, `61` local proofs): unconditional family-counting disproof reductions (`Rectangle.lean` `disproof_of_class`, `Sieve.lean`/`Count.lean` `disproof_of_joint`, `Runs.lean`), strictly relaxing pointwise Higher-ABC radical bounds (`prior_implies_class`, `prior_implies_deficit`), plus exact free-`B` projection obstruction (`Projection.lean` `sparse_lcms` & `full_projection`).
 - [`round2-height-loss-and-inert-prefix/`](updates/2026-12-21/round2-height-loss-and-inert-prefix/) (`12` Lean files, `115` local declarations, `74` theorems/lemmas): automatic remainder recovery at every phase (`Blocks.lean`), uniform height-loss & gap-switching growth bounds across arbitrary finite lists of 4-step rational templates (`HeightLoss.lean`, `Menu.lean`, `Uniform.lean`, `NoFast.lean`), failed 4-step reciprocal-return family `1/[324(t²-1)]` (`Trial.lean`), unconditional positive remainders through index 3 for `1/p` (`p ≡ 3 mod 4`, `p ≥ 31`) (`Inert.lean`), and all-precision local lift obstruction (`Lift.lean`). Erdős #282 (squares) remains open.
+
+
+## 2026-12-22 — additional partial results
+
+- [Fixed-denominator prefixes and two real crossings](updates/2026-12-22/square-crossings/): exact grid obstruction, finite crossing results, and four standalone replays.
+- [First-threshold norms and lift obstructions](updates/2026-12-22/square-source-norms/): scoped integer and polynomial conditions, paper arguments, and six standalone replays.
+
+These studies do not prove eventual termination or nontermination. No new Lean verification is claimed.
