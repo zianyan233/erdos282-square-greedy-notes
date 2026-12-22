@@ -70,5 +70,6 @@ An additional **208 audited local Lean 4 declarations** (`135` local theorems/pr
 
 - [Fixed-denominator prefixes and two real crossings](updates/2026-12-22/square-crossings/): exact grid obstruction, finite crossing results, and four standalone replays.
 - [First-threshold norms and lift obstructions](updates/2026-12-22/square-source-norms/): scoped integer and polynomial conditions, paper arguments, and six standalone replays.
+- [Squareclass independence, polynomial-probe obstruction, and adelic distance post-mortem](updates/2026-12-22/squareclass-gap-and-probe-obstructions/): paper-level polynomial square-gap independence above `λ* ≈ 1.7549`, simultaneous Laurent-polynomial probe obstruction at exponent `3/2`, and profinite residue-distance post-mortem.
 
 These studies do not prove eventual termination or nontermination. No new Lean verification is claimed.
